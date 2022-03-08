@@ -8,7 +8,7 @@
 [problem]: https://github.com/simonNolf/Admin2/wiki/Probl%C3%A8mes-rencontr%C3%A9es
 [plan Simon]: https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Simon
 [plan Séverin]: https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Séverin
-[plan Magnes]:https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Simon_Magnes
+[plan Magnes]:https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Simon-Magnes
 [répart]:https://github.com/simonNolf/Admin2/wiki
 
 
