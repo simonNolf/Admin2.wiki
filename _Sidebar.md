@@ -54,13 +54,9 @@
 [Mail]:https://github.com/simonNolf/Admin2/wiki/Analyse-mail
 [#]: https://github.com/simonNolf/Admin2/wiki/
 
-# Database/services internes
+# Services internes
 * [Analyse des services internes][SI]
-* [Installation][#]
 * [Configuration][#]
-* [Maintenance][#]
-* [Validation][#]
-* [Troubleshooting][#]
 * [Security][#]
 
 [SI]:https://github.com/simonNolf/Admin2/wiki/Analyse-des-services-internes
