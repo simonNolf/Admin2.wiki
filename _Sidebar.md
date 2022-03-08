@@ -1,8 +1,8 @@
 # Home
-* [plan de travail de Simon][https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Simon]
-* [plan de travail de Séverin][https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Séverin]
-* [plan de travail de Simon Magnes][https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Simon-Magnes]
-* [répartition du travail][https://github.com/simonNolf/Admin2/wiki]
+* [plan de travail de Simon](https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Simon)
+* [plan de travail de Séverin](https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Séverin)
+* [plan de travail de Simon Magnes](https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Simon-Magnes)
+* [répartition du travail](https://github.com/simonNolf/Admin2/wiki)
 
 
 # Schéma
