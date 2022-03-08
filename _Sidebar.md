@@ -85,14 +85,6 @@
 
 [Proto]:https://github.com/simonNolf/Admin2/wiki/Analyse-gestion-du-proto
 
-# Firewall
-* [Installation][#]
-* [Configuration][#]
-* [Troubleshooting][#]
-
-[#]: https://github.com/simonNolf/Admin2/wiki/
-
-
 # Rapports
 * [Rapport Client][repartition]
 * [Rapport Technique][#]
