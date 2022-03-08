@@ -19,17 +19,6 @@
 [link]: https://github.com/simonNolf/Admin2/wiki/Schema-logique
 [prototype]: https://github.com/simonNolf/Admin2/wiki/Schema-prototype
 
-# VOIP
-* [Analyse du service VOIP][VOIP]
-* [Installation][#]
-* [Configuration][confVOIP]
-* [Troubleshooting][debugVOIP]
-
-[VOIP]:https://github.com/simonNolf/Admin2/wiki/Analyse-VOIP
-[confVOIP]:https://github.com/simonNolf/Admin2/wiki/Configuration-du-serveur-ASTERISK
-[debugVOIP]: https://github.com/simonNolf/Admin2/wiki/VOIP-troubleshooting
-[#]: https://github.com/simonNolf/Admin2/wiki/
-
 # Service DNS
 * [Analyse du service DNS][analyse]
 * [Installation][inst]
@@ -44,7 +33,6 @@
 [soaINTERN]: https://github.com/simonNolf/Admin2/wiki/
 [soaEXTERN]: https://github.com/simonNolf/Admin2/wiki/
 [troubleDNS]: https://github.com/simonNolf/Admin2/wiki/Troubleshooting-DNS
-
 
 # Service Web
 * [Analyse du service Web][WEB]
@@ -83,6 +71,16 @@
 [#]: https://github.com/simonNolf/Admin2/wiki/
 [#]: https://github.com/simonNolf/Admin2/wiki/
 
+# VOIP
+* [Analyse du service VOIP][VOIP]
+* [Installation][#]
+* [Configuration][confVOIP]
+* [Troubleshooting][debugVOIP]
+
+[VOIP]:https://github.com/simonNolf/Admin2/wiki/Analyse-VOIP
+[confVOIP]:https://github.com/simonNolf/Admin2/wiki/Configuration-du-serveur-ASTERISK
+[debugVOIP]: https://github.com/simonNolf/Admin2/wiki/VOIP-troubleshooting
+[#]: https://github.com/simonNolf/Admin2/wiki/
 
 
 
