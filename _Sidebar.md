@@ -3,7 +3,7 @@
 * [plan de travail de Simon][plan Simon]
 * [plan de travail de Séverin][plan Séverin]
 * [plan de travail de Wassim][plan Wassim]
-* [répartition du travail [répart]
+* [répartition du travail] [répart]
 
 [problem]: https://github.com/simonNolf/Admin2/wiki/Probl%C3%A8mes-rencontr%C3%A9es
 [plan Simon]: https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Simon
