@@ -98,7 +98,7 @@
 
 
 # Rapports
-* [Rapport Client][repartation]
+* [Rapport Client][repartition]
 * [Rapport Technique][#]
 * [Analyse de sécurité][#]
 
@@ -107,8 +107,8 @@
 
 # Conclusion
 * [Répartitions des taches][#]
-* [Conclusion personnels][#]
+* [Conclusion personnelles][#]
 * [Sources][sources]
 
 [sources]: https://github.com/simonNolf/Admin2/wiki/sources
-[repartation]: https://docs.google.com/spreadsheets/d/1sKPDWzb2YGPPc3t_nViwhy3jG5QtjGaptEzbiSdrsEE/edit#gid=1720253515
+[repartition]: #
