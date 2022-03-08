@@ -100,10 +100,10 @@ C'est un logiciel libre7, open source8, développé sous double licence selon qu
 Nous allons configurer des utilisateurs selon le plan d'adressage suivant:
 | Département | sous réseau |
 | -- | -- |
-| Direction | 172.17.10.0/24 |
-| Administration | 172.17.11.0/24 |
-| Commerciaux | 172.17.12.0/24 |
-| Production | 172.17.13.0/24 |
+| Direction | 192.198.10.0/24 |
+| Administration | 192.168.11.0/24 |
+| Commerciaux | 192.168.12.0/24 |
+| Production | 192.168.13.0/24 |
 
 Les appareils de chaque département possède une ip selon leurs sous réseau. _ex: le pc du directeur aura l'ip 172.17.10.1_
 
