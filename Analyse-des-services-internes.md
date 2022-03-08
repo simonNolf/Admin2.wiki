@@ -66,35 +66,35 @@ C'est un logiciel libre7, open source8, développé sous double licence selon qu
 
 ## Etape de configuration
 ### SOA interne 
-* [x] Créer le Dockerfile
-* [x] Installer les différents services nécessaire dans le Dockerfile (Bind9, dnsutils, bind9utils, bind9-doc)
-* [x] Activation de l'ipv4 grâce à la commande 'sed'
-* [x] Création d'un répertoire contenant les fichiers de configurations, éditing de ces fichiers pour que la configuration corresponde aux besoins.
-* [x] Création d'un fichier de zone pour le domaine "woodytoys.local"
-* [x] Ajout des ressources record pour le ns, web (intranet)
-* [x] Rendre le NS joignable sur le port 53 TCP et UDP.
-* [x] Faire répondre le NS aux requêtes DNS interne du réseau.
-* [x] Ne pas répondre aux requêtes venant de l'extérieur du réseau
-* [x] Pas de délégation pour le SOA interne
-* [x] Copier les fichier de configuration dans le container docker.
-* [x] Lancer le container docker.
+* [ ] Créer le Dockerfile
+* [ ] Installer les différents services nécessaire dans le Dockerfile (Bind9, dnsutils, bind9utils, bind9-doc)
+* [ ] Activation de l'ipv4 grâce à la commande 'sed'
+* [ ] Création d'un répertoire contenant les fichiers de configurations, éditing de ces fichiers pour que la configuration corresponde aux besoins.
+* [ ] Création d'un fichier de zone pour le domaine "woodytoys.local"
+* [ ] Ajout des ressources record pour le ns, web (intranet)
+* [ ] Rendre le NS joignable sur le port 53 TCP et UDP.
+* [ ] Faire répondre le NS aux requêtes DNS interne du réseau.
+* [ ] Ne pas répondre aux requêtes venant de l'extérieur du réseau
+* [ ] Pas de délégation pour le SOA interne
+* [ ] Copier les fichier de configuration dans le container docker.
+* [ ] Lancer le container docker.
 
 ### Intranet
-* [x] Créer un Dockerfile dans le répertoire web
-* [x] Installer les différents service avec le Dockerfile (apache2, php, php-mysql)
-* [x] Créer les fichers de configurations, les éditer pour que la configuration convienne aux besoins
-* [x] Créer une page HTML pour intranet.
-* [x] Configurer le "virtualhost" sur le port 80 avec le serveur name et le "documentRoot" de la page HTML.
-* [x] Ajouter ces fichier de configuration dans le répertoire "site-available"
-* [x] faire le lien entre "site-available" et "site enable"
-* [x] Lancer le container docker
+* [ ] Créer un Dockerfile dans le répertoire web
+* [ ] Installer les différents service avec le Dockerfile (apache2, php, php-mysql)
+* [ ] Créer les fichers de configurations, les éditer pour que la configuration convienne aux besoins
+* [ ] Créer une page HTML pour intranet.
+* [ ] Configurer le "virtualhost" sur le port 80 avec le serveur name et le "documentRoot" de la page HTML.
+* [ ] Ajouter ces fichier de configuration dans le répertoire "site-available"
+* [ ] faire le lien entre "site-available" et "site enable"
+* [ ] Lancer le container docker
 
 ### Base de données
-* [x] Installation de mysql
-* [x] Création de la base de données
-* [x] Ajout de User 
-* [x] ajout de table et de données dans la db
-* [x] Connecter la DB à la page php du site b2b
+* [ ] Installation de mysql
+* [ ] Création de la base de données
+* [ ] Ajout de User 
+* [ ] ajout de table et de données dans la db
+* [ ] Connecter la DB à la page php du site b2b
 
 ### Postes utilisateurs
 Nous allons configurer des utilisateurs selon le plan d'adressage suivant:
