@@ -9,7 +9,7 @@
 [plan Simon]: https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Simon
 [plan Séverin]: https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Séverin
 [plan Wassim]:https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Wassim
-[répart]:
+[répart]:https://github.com/simonNolf/Admin2/wiki
 
 
 # Schéma
