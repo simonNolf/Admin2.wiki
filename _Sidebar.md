@@ -6,7 +6,7 @@
 
 [problem]: https://github.com/simonNolf/Admin2/wiki/Probl%C3%A8mes-rencontr%C3%A9es
 [plan Simon]: https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Simon
-[plan Morgan]: https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Morgan
+[plan Séverin]: https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Séverin
 [plan Wassim]:https://github.com/simonNolf/Admin2/wiki/plan-de-travail-Wassim
 
 
