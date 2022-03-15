@@ -25,7 +25,7 @@
 
 
 # Mail
-* [Analyse service Mail](https://github.com/simonNolf/Admin2/wiki/Analyse-service-Mail)
+* [Analyse service Mail](https://github.com/simonNolf/Admin2/wiki/Analyse-mail)
 * [Configuration service Mail](https://github.com/simonNolf/Admin2/wiki/Configuration-service-Mail)
 * [Documentation service Mail](https://github.com/simonNolf/Admin2/wiki/Documentation-service-Mail)
 * [Sécurisation service Mail](https://github.com/simonNolf/Admin2/wiki/Sécurisation-service-Mail)
