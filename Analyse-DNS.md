@@ -24,5 +24,8 @@ Nous avons choisi de travailler avec Bind9 pour les raisons suivantes;
 * Il possède aussi différentes fonctionnalités avancées comme les transferts IPv6, DNSSEC, TIG,... .
 * Grâce aux nombreuses évolutions, BIND est utilisables sur de nombreuses plates-formes.
 
+### Intégration du service
+Comme le montre le schéma ci-dessous, le serveur DNS public se trouvera dans la zone DMZ car il doit être accessible de l'extérieur afin de recevoir les requêtes DNS des clients
+
 
 
