@@ -34,27 +34,5 @@ Nous avons choisit d'utiliser Postfix car il permet une forte sécurisation. Gr�
 Postfix ne s'occupant que du protocole SMTP, il nous faut également un service pour s'occuper des protocoles IMAP et POP.<br>
 Pour ceux-ci nous avons choisit de travailler avec Dovecot car il complète bien le service Postif. Très populaire, sa sécurité comprend plusieurs protocoles dont SSL.
 
-## Eléments de configuration
-* [ ] Ajout d'une ressource record de type MX dans le SOA donnant sur le service mail.
-* [ ] Créer un Dockerfile.
-* [ ] Créer un dossier postfix au niveau du Dockerfile qui contiendra les fichiers de configuration correspondant aux besoins de l'entreprise.
-* [ ] Créer un dossier dovecot au niveau du Dockerfile qui contiendra les fichiers de configuration correspondant aux besoins de l'entreprise.
-* [ ] Modification des fichiers de configuration postfix et dovecot nécessaires pour répondre aux besoins de l'entreprise.
-* [ ] Installation des différents services nécessaires (postfix, dovecot).
-* [ ] Copie des fichiers des configurations créées précédemment afin de remplacer ceux par défaut.
-* [ ] Création des mails employés ainsi que de l'adresse contact@wtX.ephec-ti.be
-* [ ] Les boites mail sont consultable depuis le serveur
-* [ ] Il est possible d'envoyer un mail vers l'extérieur
-* [ ] Il est possible d'envoyer un mail depuis n'importe quelle adresse vers une adresse de l'entreprise
-* [ ] Lancement du container Docker.
-
-## Sources:
-* https://fr.wikipedia.org/wiki/Postfix
-* https://doc.ubuntu-fr.org/postfix
-* https://fr.wikipedia.org/wiki/Sendmail
-* https://www.proofpoint.com/fr/products/email-protection/open-source-email-solution
-* https://www.exim.org/
-* https://fr.wikipedia.org/wiki/Exim
-* https://www.dovecot.org/
-* https://fr.wikipedia.org/wiki/Dovecot
-* https://techno.firenode.net/article.sh?id=d20190323192829416
+## Intégration du service
+Le serveur mail se trouvera dans la zone DMZ car il doit être accessible de l'extérieur. 
