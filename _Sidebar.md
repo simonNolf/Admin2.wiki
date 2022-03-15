@@ -32,7 +32,7 @@
 
 
 # Services internes
-* [Analyse service internes](https://github.com/simonNolf/Admin2/wiki/Analyse-service-internes)
+* [Analyse service internes](https://github.com/simonNolf/Admin2/wiki/Analyse-des-services-internes)
 * [Configuration service internes](https://github.com/simonNolf/Admin2/wiki/Configuration-service-internes)
 * [Documentation service internes](https://github.com/simonNolf/Admin2/wiki/Documentation-service-internes)
 * [Sécurisation service internes](https://github.com/simonNolf/Admin2/wiki/Sécurisation-service-internes)
