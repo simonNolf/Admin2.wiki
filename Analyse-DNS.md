@@ -24,18 +24,5 @@ Nous avons choisi de travailler avec Bind9 pour les raisons suivantes;
 * Il possède aussi différentes fonctionnalités avancées comme les transferts IPv6, DNSSEC, TIG,... .
 * Grâce aux nombreuses évolutions, BIND est utilisables sur de nombreuses plates-formes.
 
-## Eléments de configuration
-### Pour le SOA externe
-* [ ] Créer le Dockerfile
-* [ ] Installer les différents services nécessaire dans le Dockerfile (Bind9, dnsutils, bind9utils, bind9-doc)
-* [ ] Activation de l'ipv4 grâce à la commande 'sed'
-* [ ] Création d'un répertoire contenant les fichiers de configurations, éditing de ces fichiers pour que la configuration corresponde aux besoins.
-* [ ] Création d'un fichier de zone pour le domaine "lXXX.ephec-ti.be"
-* [ ] Ajout des ressources record pour le ns, web (www,b2b), mail, et VoIP.
-* [ ] Rendre le NS joignable sur le port 53 TCP et UDP.
-* [ ] Faire répondre le NS aux requêtes DNS de la zone l1-5.ephec-ti.be. mais pas d'autres zones
-* [ ] Configurer la délégation pour le SOA externe.
-* [ ] Copier les fichier de configuration dans le container docker.
-* [ ] Activer le Glue Record grâce au nom de domaine, au nsRecord et à l'adresse ip
-* [ ] Lancer le container docker.
+
 
