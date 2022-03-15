@@ -36,3 +36,5 @@ Pour ceux-ci nous avons choisit de travailler avec Dovecot car il complète bien
 
 ## Intégration du service
 Le serveur mail se trouvera dans la zone DMZ car il doit être accessible de l'extérieur. 
+![Schema_Logique_admin](https://user-images.githubusercontent.com/63592563/158430132-c1ee04c4-6a66-4006-b226-03070e4e9c4d.png)
+
