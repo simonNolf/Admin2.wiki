@@ -11,7 +11,7 @@
 
 
 # Service DNS
-* [Analyse service DNS](https://github.com/simonNolf/Admin2/wiki/Analyse-service-DNS)
+* [Analyse service DNS](https://github.com/simonNolf/Admin2/wiki/Analyse-DNS)
 * [Configuration service DNS](https://github.com/simonNolf/Admin2/wiki/Configuration-service-DNS)
 * [Documentation service DNS](https://github.com/simonNolf/Admin2/wiki/Documentation-service-DNS)
 * [Sécurisation service DNS](https://github.com/simonNolf/Admin2/wiki/Sécurisation-service-DNS)
