@@ -18,7 +18,7 @@
 
 
 # Service Web
-* [Analyse service Web](https://github.com/simonNolf/Admin2/wiki/Analyse-service-Web)
+* [Analyse service Web](https://github.com/simonNolf/Admin2/wiki/Analyse-Web)
 * [Configuration service Web](https://github.com/simonNolf/Admin2/wiki/Configuration-service-Web)
 * [Documentation service Web](https://github.com/simonNolf/Admin2/wiki/Documentation-service-Web)
 * [Sécurisation service Web](https://github.com/simonNolf/Admin2/wiki/Sécurisation-service-Web)
