@@ -105,10 +105,10 @@ Nous allons configurer des utilisateurs selon le plan d'adressage suivant:
 | Commerciaux | 192.168.12.0/24 |
 | Production | 192.168.13.0/24 |
 
-Les appareils de chaque département possède une ip selon leurs sous réseau. _ex: le pc du directeur aura l'ip 172.17.10.1_
+Les appareils de chaque département possèdent une ip selon leurs sous-réseau. _ex: le pc du directeur aura l'ip 172.17.10.1_
 
 Pour chacun de ces département, il faut:
 * [ ] Créer le poste utilisateur
-* [ ] lui attribuer une adresse IP dans le sous réseau du département
+* [ ] lui attribuer une adresse IP dans le sous-réseau du département
 * [ ] Installer des outils pour les mails
 
