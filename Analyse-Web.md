@@ -48,4 +48,4 @@ https://linuxhint.com/best_open_source_web_servers_linux/
 ## Choix, descriptif et justification de la solution
 
 ### Notre Choix
-Nous avons choisis d'utiliser Apache comme serveur Web car il est encore très utilisé a l'heure actuelle, bien qu'il soit en concurrence avec Nginx actuellement, la documentation est encore très utile. Son indépendance vis-à-vis de module complémentaire le rend plus intéressant car il faudrait alors savoir les différents modules proposés et choisir parmi ceux proposés.
+Nous avons choisi d'utiliser Apache comme serveur Web car il est encore très utilisé à l'heure actuelle, bien qu'il soit en concurrence avec Nginx actuellement, la documentation est encore très utile. Son indépendance vis-à-vis de module complémentaire le rend plus intéressant car il faudrait alors savoir les différents modules proposés et choisir parmi ceux-ci.
