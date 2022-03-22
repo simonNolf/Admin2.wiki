@@ -28,6 +28,8 @@ Suite à l'analyse, nous choisissons d'utiliser Apache, car même si Nginx dépa
 
 ## Emplacement
 
+![Schéma Entreprise](https://github.com/simonNolf/Admin2/blob/main/Schema_entreprise.png)
+
 nous aurons le serveur web qui se trouvera dans la DMZ afin qu'elle soit accessible de l'extérieur sans compromettre la sécurité de l'entreprise woddytoys. 
 
 ## Eléments de configuration
