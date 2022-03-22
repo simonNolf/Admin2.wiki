@@ -6,7 +6,7 @@
 
 
 # Schéma
-* [Logique](https://github.com/simonNolf/Admin2/wiki/Schema-logique)
+* [Entreprise](https://github.com/simonNolf/Admin2/wiki/Schema-logique)
 * [Prototype](https://github.com/simonNolf/Admin2/wiki/Schema-prototype)
 
 
