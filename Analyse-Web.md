@@ -11,8 +11,8 @@ Les besoins technique sont les suivants:
 * B. Nginx : Logiciel de serveur web plus populaire qu'Apache actuellement ( avant, utilisé en simple complément à Apache )
 * C. Lighttpd : Logiciel de serveur Web sécurisé, rapide et flexible
 ## Comparatif
-Solution |	Utilisation |	Autres
-| | |
+Solution | Utilisation | Autres
+-------- | ----------- | ------ |
 Apache	|Utilisation d'apache en parallèle avec Nginx	|Configuration rapide. Alimente environ 46% des sites web, un des services web les plus fiables et ancien. Apache utilise une approche axée sur les processus et crée un nouveau thread pour chaque requête. Configuration de sécurité assez simple et protection contre DDOS et attaque de force brute intégré au lancement du serveur
 Nginx |	Avant, Nginx était un complément à Apache, maintenant c'est un serveur web complet |	Utilise une approche évènementielle, donc plus rapide car traite plus de requête en même temps (environ 2 fois plus rapide selon les tests). Nginx est considéré comme plus sécurisé que Apache.
 Lighttpd | Configuration simple pour des pages statiques | Rapide et sécurisé , peu de documentation, problème de stabilité
