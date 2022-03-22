@@ -1,5 +1,5 @@
 ## Besoins techniques
-Le client a besoin d'un serveur Web pour la revente de ses produits, d'un outil ERP Web accessible via le réseau interne , ainsi qu'un site web public pour la présentation des produits en vente.
+Le client a besoin d'un serveur Web pour la revente de ses produits, d'un outil ERP Web accessible via le réseau interne , ainsi qu'un site web public pour la présentation des produits en vente de même qu'un service B2B pour les autres entreprises.
 
 Les besoins technique sont les suivants:
 
