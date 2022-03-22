@@ -1,17 +1,12 @@
-## Besoins Techniques
+# Besoins Techniques
 
 La société Woodytoys possède deux adresses mail de références.
-* L'adresse mail du secrétariat: contact@wtXXX.ephec-ti.be
-* L'adresse mail des commerciaux: b2b@wtXXX.ephec-ti.be
+* L'adresse mail du secrétariat: contact@tl2-2.ephec-ti.be
+* L'adresse mail des commerciaux: b2b@wtl2-2.ephec-ti.be
 
-En plus de ces deux adresses mail, chaque employé se voit attribuer une adresse mail professionnelle: nom.prenom@woodytoys.be. <br>
+En plus de ces deux adresses mail, chaque employé se voit attribuer une adresse mail professionnelle: nom.prenom@woodytoys.be
 
-Pour implémenter le service mail de l'entreprise, nous devons
-* Implémenter un serveur SMTP, IMAP et POP.
-* Configurer les adresses mails de références ainsi que les adresses professionnelles des employés.
-* Configurer le SOA externe
-
-## Solutions possibles
+# Solutions possibles
  * **Postfix :** Il se charge de la livraison de courriers électroniques et a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail. Il est le serveur de courriel par défaut dans plusieurs systèmes de type UNIX, comme Mac OS X, NetBSD3, diverses distributions GNU/Linux, etc. Postfix permet de gérer presque tous les cas d'une utilisation professionnelle. Il permet d'éviter bon nombre de spams sans même devoir scanner les contenus de message.
 
 * **Sendmail :** Sendmail est un serveur de messagerie électronique dont le code source est ouvert. Il se charge de la livraison et de l'envoi de courriers électroniques. Sendmail est très critiqué pour sa lenteur, sa complexité et sa maintenance difficile en comparaison d'autres Mail Transfer Agents (MTA) tels que Postfix. Toutefois, il est longtemps resté le MTA le plus populaire sur Internet.
@@ -34,7 +29,15 @@ Nous avons choisit d'utiliser Postfix car il permet une forte sécurisation. Gr�
 Postfix ne s'occupant que du protocole SMTP, il nous faut également un service pour s'occuper des protocoles IMAP et POP.<br>
 Pour ceux-ci nous avons choisit de travailler avec Dovecot car il complète bien le service Postif. Très populaire, sa sécurité comprend plusieurs protocoles dont SSL.
 
-## Intégration du service
-Le serveur mail se trouvera dans la zone DMZ car il doit être accessible de l'extérieur. 
-![Schema_Logique_admin](https://user-images.githubusercontent.com/63592563/158430132-c1ee04c4-6a66-4006-b226-03070e4e9c4d.png)
+# Eléments de configuration
+* Installation et configuration du serveur mail Postfix (SMTP) et Dovecot (POP3/IMAP)
+* Définir un nom de domaine pour le service mail.
+* Attribution des adresses mails pour les employés et les différents services.
+* Stocker les informations d'accès des utilisateurs dans la base de données (adresses mail, mots de passe cryptés,..).
+* Tester l'envoi et la bonne réception d'un mail en local et en externe.
+* Chiffrement du mail lors de l'envoi et de sa réception.
+*Mettre en place un filtre anti-spam (SpamAssassin).
 
+# Intégration du service
+Le serveur mail se trouvera dans la zone DMZ car il doit être accessible de l'extérieur. 
+![Schéma Entreprise](https://github.com/simonNolf/Admin2/blob/main/Schema_entreprise.png)
