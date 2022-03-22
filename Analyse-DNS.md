@@ -36,6 +36,5 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 ### Intégration du service
 Comme le montre le schéma ci-dessous, le serveur DNS public se trouvera dans la zone DMZ car il doit être accessible de l'extérieur afin de recevoir les requêtes DNS des clients
 
-
-![Schema_Logique_admin](https://user-images.githubusercontent.com/63592563/158430045-eb85b03c-563d-4f3a-b2a1-241dc8d182c2.png)
+![Schéma Entreprise](https://github.com/simonNolf/Admin2/blob/main/Schema_entreprise.png)
 
