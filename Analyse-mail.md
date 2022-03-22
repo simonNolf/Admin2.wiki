@@ -39,5 +39,6 @@ Pour ceux-ci nous avons choisit de travailler avec Dovecot car il complète bien
 *Mettre en place un filtre anti-spam (SpamAssassin).
 
 # Intégration du service
-Le serveur mail se trouvera dans la zone DMZ car il doit être accessible de l'extérieur. 
+Le serveur mail se trouvera dans la zone DMZ car il doit être accessible de l'extérieur.
+ 
 ![Schéma Entreprise](https://github.com/simonNolf/Admin2/blob/main/Schema_entreprise.png)
