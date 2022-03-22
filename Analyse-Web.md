@@ -1,51 +1,40 @@
 ## Besoins techniques
-Il faut un serveur Web capable de stocker le code source des 3 sites de l'entreprise WoodyToys(ERP, le site vitrine et le site de vente). Ce serveur doit être capable de comprendre le protocole HTTP.
+Le client a besoin d'un serveur Web pour la revente de ses produits, d'un outil ERP Web accessible via le réseau interne , ainsi qu'un site web public pour la présentation des produits en vente.
 
-Le portail ainsi que le site de vente doit être accessible publiquement. Alors que l'ERP aura besoin d'une création d'accès liste car il ne peux être accessible que dans le réseau interne.
+Les besoins technique sont les suivants:
 
-Une base de donnée afin de gérer les requêtes api
-
+* Mise en place d'un serveur Web qui sera utilisé pour la vente des produits WoodyToys
+* Base de donnée MySql et backend en PHP.
+# Identification et comparaison des solutions possibles
+## Descriptif des solutions possibles
+* A. Apache : Logiciel de serveur web open-source avec sa première version sortie il y a plus de 20 ans
+* B. Nginx : Logiciel de serveur web plus populaire qu'Apache actuellement ( avant, utilisé en simple complément à Apache )
+* C. Lighttpd : Logiciel de serveur Web sécurisé, rapide et flexible
 ## Comparatif
-###  Apache
-* **Avantages**
-1. gratuit et open-source
-2. très puissant 
-3. facilement configurable même pour des configuration complexe
-4. très bonne documentation
-* **Inconvénients**
-1. gestion des requêtes sur base de processus : 1 thread par requête  
-2. grosse utilisation des ressources système 
+Solution |	Utilisation |	Autres
+| | |
+Apache	|Utilisation d'apache en parallèle avec Nginx	|Configuration rapide. Alimente environ 46% des sites web, un des services web les plus fiables et ancien. Apache utilise une approche axée sur les processus et crée un nouveau thread pour chaque requête. Configuration de sécurité assez simple et protection contre DDOS et attaque de force brute intégré au lancement du serveur
+Nginx |	Avant, Nginx était un complément à Apache, maintenant c'est un serveur web complet |	Utilise une approche évènementielle, donc plus rapide car traite plus de requête en même temps (environ 2 fois plus rapide selon les tests). Nginx est considéré comme plus sécurisé que Apache.
+Lighttpd | Configuration simple pour des pages statiques | Rapide et sécurisé , peu de documentation, problème de stabilité
 
-###  Nginx 
-* **Avantages**
-1. gratuit et open-source
-2. faible utilisation des ressource système (ram/cpu)
-3. facilement configurable
-4. rapide et évolutif
-5. cache et load-balancing
-6. gestion des requêtes sur base d’événements 
-7. bonne documentation
-* **Inconvénients**
-1. nécessite des modules supplémentaires pour certaines fonctionnalités plus complexes
+# Choix, descriptif précis et justification de la solution
 
-###  Lighttpd
-* **avantages ** *
-1. gratuit et open-source
-2. très simple  à  configurer  pour  des pages statique
-3. rapide et évolutif
-* ** Inconvénients ** *
-1. documentation moyenne 
-2. problème de stabilité
+Suite à l'analyse, nous choisissons d'utiliser Apache, car même si Nginx dépasse Apache en terme de traitement de requêtes par seconde, la documentation d'Apache est extrêmement complète suite au fait que celui-ci soit utilisé depuis beaucoup plus de temps, et de plus, sa fiabilité est excellente selon les avis utilisateurs. De plus, le fait qu'apache dispose d'une communauté assez importante facilite le fait de trouver rapidement une solution à un problème.
 
-### sources
+## Eléments de configuration
+Pour installer la solution, voici les étapes qu'il faudra suivre :
 
-* Nginx vs Apache: Web Server Showdown, Kinsta (Tonino Jankov, Janvier 28, 2021)
-https://kinsta.com/blog/nginx-vs-apache/
+* Voir si la pré-configuation du serveur convient
+* Installation de Apache
+* Configurer les différents fichiers
+* Mise en place de https
+* Intégrer une base de donnée Mysql
+* Configurer un backend en PHP pour la communication site web/db
+## Risques
+La configuration d'un serveur Apache comprend certains risques d'attaques
 
-* Best Open Source Web Servers for Linux, Linushint (Nucuta - 2019)
-https://linuxhint.com/best_open_source_web_servers_linux/
+-Piratage (redirection des requêtes vers sites pirates) -Man in the middle => fuite d'information
 
-## Choix, descriptif et justification de la solution
-
-### Notre Choix
-Nous avons choisi d'utiliser Apache comme serveur Web car il est encore très utilisé à l'heure actuelle, bien qu'il soit en concurrence avec Nginx actuellement, la documentation est encore très utile. Son indépendance vis-à-vis de module complémentaire le rend plus intéressant car il faudrait alors savoir les différents modules proposés et choisir parmi ceux-ci.
+## Solutions
+* Utilisation de HTTPS pour sécuriser le serveur Web
+* Limiter le serveur interne (intranet) à certaines adresses IP
