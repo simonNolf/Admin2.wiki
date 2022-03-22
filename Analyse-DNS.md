@@ -1,4 +1,4 @@
-## Besoin Technique
+# Besoin Technique
 * Mise en place d'un DNS externe ( Le service DNS externe répond aux requêtes Internet externes concernant les noms et adresses d'hôtes externes de votre société )
 
 # Identification et comparaison des solutions possibles
@@ -24,7 +24,7 @@ Nous avons choisi de travailler avec Bind9 pour les raisons suivantes;
 * Il possède aussi différentes fonctionnalités avancées comme les transferts IPv6, DNSSEC, TIG,... .
 * Grâce aux nombreuses évolutions, BIND est utilisables sur de nombreuses plates-formes.
 
-## Eléments de configuration
+# Eléments de configuration
 Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 * Installer le package Bind9 ( sudo apt-get install bind9 dnsutils )
