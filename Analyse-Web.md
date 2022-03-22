@@ -5,22 +5,28 @@ Les besoins technique sont les suivants:
 
 * Mise en place d'un serveur Web qui sera utilisé pour la vente des produits WoodyToys
 * Base de donnée MySql et backend en PHP.
+
 # Identification et comparaison des solutions possibles
+
 ## Descriptif des solutions possibles
+
 * A. Apache : Logiciel de serveur web open-source avec sa première version sortie il y a plus de 20 ans
 * B. Nginx : Logiciel de serveur web plus populaire qu'Apache actuellement ( avant, utilisé en simple complément à Apache )
 * C. Lighttpd : Logiciel de serveur Web sécurisé, rapide et flexible
+
 ## Comparatif
+
 Solution | Utilisation | Autres
--------- | ----------- | ------ |
-Apache	|Utilisation d'apache en parallèle avec Nginx	|Configuration rapide. Alimente environ 46% des sites web, un des services web les plus fiables et ancien. Apache utilise une approche axée sur les processus et crée un nouveau thread pour chaque requête. Configuration de sécurité assez simple et protection contre DDOS et attaque de force brute intégré au lancement du serveur
+-------- | ----------- | ------ 
+Apache	| Utilisation d'apache en parallèle avec Nginx	|Configuration rapide. Alimente environ 46% des sites web, un des services web les plus fiables et ancien. Apache utilise une approche axée sur les processus et crée un nouveau thread pour chaque requête. Configuration de sécurité assez simple et protection contre DDOS et attaque de force brute intégré au lancement du serveur
 Nginx |	Avant, Nginx était un complément à Apache, maintenant c'est un serveur web complet |	Utilise une approche évènementielle, donc plus rapide car traite plus de requête en même temps (environ 2 fois plus rapide selon les tests). Nginx est considéré comme plus sécurisé que Apache.
 Lighttpd | Configuration simple pour des pages statiques | Rapide et sécurisé , peu de documentation, problème de stabilité
 
 # Choix, descriptif précis et justification de la solution
 
 Suite à l'analyse, nous choisissons d'utiliser Apache, car même si Nginx dépasse Apache en terme de traitement de requêtes par seconde, la documentation d'Apache est extrêmement complète suite au fait que celui-ci soit utilisé depuis beaucoup plus de temps, et de plus, sa fiabilité est excellente selon les avis utilisateurs. De plus, le fait qu'apache dispose d'une communauté assez importante facilite le fait de trouver rapidement une solution à un problème.
-## emplacement
+
+## Emplacement
 
 nous aurons le serveur web qui se trouvera dans la DMZ afin qu'elle soit accessible de l'extérieur sans compromettre la sécurité de l'entreprise woddytoys. 
 
