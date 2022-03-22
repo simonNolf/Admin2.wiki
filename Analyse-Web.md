@@ -20,6 +20,10 @@ Lighttpd | Configuration simple pour des pages statiques | Rapide et sécurisé 
 # Choix, descriptif précis et justification de la solution
 
 Suite à l'analyse, nous choisissons d'utiliser Apache, car même si Nginx dépasse Apache en terme de traitement de requêtes par seconde, la documentation d'Apache est extrêmement complète suite au fait que celui-ci soit utilisé depuis beaucoup plus de temps, et de plus, sa fiabilité est excellente selon les avis utilisateurs. De plus, le fait qu'apache dispose d'une communauté assez importante facilite le fait de trouver rapidement une solution à un problème.
+## emplacement
+![Schema_Logique_admin](https://user-images.githubusercontent.com/63592563/158429904-feb5e7a3-0619-4181-a974-71d996564e93.png)
+
+nous aurons le serveur web qui se trouvera dans la DMZ afin qu'elle soit accessible de l'extérieur sans compromettre la sécurité de l'entreprise woddytoys. 
 
 ## Eléments de configuration
 Pour installer la solution, voici les étapes qu'il faudra suivre :
