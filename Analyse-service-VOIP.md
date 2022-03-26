@@ -22,7 +22,7 @@ Au niveau du service téléphonique, il faut concevoir un nouveau plan d’adres
 * Connexion entre différents départements
 * Connexion du réseau interne vers Internet et inversément
 * Configuration du SOA-externe afin de permettre les connnexions du réseau publique vers certaines lignes internes (Ajout RR SRV dans le fichier de zones)
-* Configuration d'un PBAX qui permet de relier des lignes interne au réseau publique
+* Configuration d'un PABX qui permet de relier des lignes interne au réseau publique
 
 ## Solutions possibles
 ### Descriptions des solutions 
@@ -101,7 +101,19 @@ Comme solution nous avons choisis Asterisk :
  * Documentation extrêmement riche.
  * Excellente stabilité.
 
+
 # Éléments de configuration
+
+## Etapes de configuration 
+Pour le serveur VOIP : 
+
+- [ ] Ajout du serveur VOIP dans le réseau externe
+- [ ] Installation du logiciel asterisk
+- [ ] Création et configuration des fichiers de bases : sip.conf , users.conf ,extensions.conf, voicemail.conf,rtp.conf
+- [ ] Attributions d'un identifiant SIP à chaque poste
+- [ ] Mise en liens de chaque département pour une communication interne
+
+
 ## Plan d'adressage 
 
 Chaque département est séparé dans des groupes différents, cela nous permettra de gérer les différentes communications plus facilement.
@@ -167,14 +179,3 @@ Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement co
 </tbody>
 
 </table>
-
-
-## Etapes de configuration 
-Pour le serveur VOIP : 
-
-- [ ] Ajout du serveur VOIP dans le réseau externe
-- [ ] Installation du logiciel asterisk
-- [ ] Création et configuration des fichiers de bases : sip.conf , users.conf ,extensions.conf, voicemail.conf,rtp.conf
-- [ ] Attributions d'un identifiant SIP à chaque poste
-- [ ] Mise en liens de chaque département pour une communication interne
-
