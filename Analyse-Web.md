@@ -49,3 +49,9 @@ La configuration d'un serveur Apache comprend certains risques d'attaques
 ## Solutions
 * Utilisation de HTTPS pour sécuriser le serveur Web
 * Limiter le serveur interne (intranet) à certaines adresses IP
+
+## Sources
+* Comparatif Apache vs Nginx 2020 Points Forts et Faibles. Lequel choisir. (n.d.). Tophebergeur Blog. https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/
+* Lighttpd vs Nginx: What You Need to Know. (n.d.). Developers, Designers & Freelancers – FreelancingGig. https://www.freelancinggig.com/blog/2017/05/25/lighttpd-vs-nginx-need-know/
+
+* The Battle of the Web Servers: Apache Vs Nginx Vs Lighttpd. (n.d.). Detechter. https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/
