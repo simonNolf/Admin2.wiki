@@ -12,7 +12,7 @@ En plus de ces deux adresses mail, chaque employé se voit attribuer une adresse
 
 # Solutions possibles
 ## SMTP
- * **Postfix :** Il se charge de la livraison de courriers électroniques et a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail. Il est le serveur de courriel par défaut dans plusieurs systèmes de type UNIX, comme Mac OS X, NetBSD3, diverses distributions GNU/Linux, etc. Postfix permet de gérer presque tous les cas d'une utilisation professionnelle. Il permet d'éviter bon nombre de spams sans même devoir scanner les contenus de message.
+ * **Postfix :** Il se charge de la livraison de courriers électroniques et a été conçu comme une alternative plus rapide, plus facile à administrer et plus sécurisée que l'historique Sendmail. Il est le serveur de courriel par défaut dans plusieurs systèmes de type UNIX, comme Mac OS X, NetBSD3, diverses distributions GNU/Linux, etc. Postfix permet de gérer presque tous les cas d'une utilisation professionnelle. 
 
 * **Sendmail :** Sendmail est un serveur de messagerie électronique dont le code source est ouvert. Il se charge de la livraison et de l'envoi de courriers électroniques. Sendmail est très critiqué pour sa lenteur, sa complexité et sa maintenance difficile en comparaison d'autres Mail Transfer Agents (MTA) tels que Postfix. Toutefois, il est longtemps resté le MTA le plus populaire sur Internet.
 
@@ -42,7 +42,7 @@ Pour ceux-ci nous avons choisit de travailler avec Dovecot car il complète bien
 * Stocker les informations d'accès des utilisateurs dans la base de données (adresses mail, mots de passe cryptés,..).
 * Tester l'envoi et la bonne réception d'un mail en local et en externe.
 * Chiffrement du mail lors de l'envoi et de sa réception.
-*Mettre en place un filtre anti-spam (SpamAssassin).
+* Mettre en place un filtre anti-spam (SpamAssassin).
 
 # Intégration du service
 Le serveur mail se trouvera dans la zone DMZ car il doit être accessible de l'extérieur.
