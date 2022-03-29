@@ -3,10 +3,10 @@
 
 # Identification et comparaison des solutions possibles
 ## Descriptif des solutions possibles
-* A. Bind9 : le serveur DNS le plus utilisé sur Internet
-* B. CoreDNS : serveur dns rapide
-* C. PowerDNS : serveur dns de qualité et utilisé par des entreprises du monde entier
-* D. DNSmasq : serveur dns léger conçu pour fournir des services dns
+* A. Bind9 : le serveur DNS le plus utilisé sur Internet [1]
+* B. CoreDNS : serveur dns rapide [2]
+* C. PowerDNS : serveur dns de qualité et utilisé par des entreprises du monde entier [3]
+* D. DNSmasq : serveur dns léger conçu pour fournir des services dns [4]
 ### Comparatif
 Solution | Licence | Fonction(s) | Autre
  ------- | ------- | ----------- | ----- |
