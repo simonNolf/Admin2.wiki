@@ -42,3 +42,14 @@ Pour ceux-ci nous avons choisit de travailler avec Dovecot car il complète bien
 Le serveur mail se trouvera dans la zone DMZ car il doit être accessible de l'extérieur.
  
 ![Schéma Entreprise](https://github.com/simonNolf/Admin2/blob/main/Schema_entreprise.png)
+
+# Sources
+* https://fr.wikipedia.org/wiki/Postfix
+* https://doc.ubuntu-fr.org/postfix
+* https://fr.wikipedia.org/wiki/Sendmail
+* https://www.proofpoint.com/fr/products/email-protection/open-source-email-solution
+* https://www.exim.org/
+* https://fr.wikipedia.org/wiki/Exim
+* https://www.dovecot.org/
+* https://fr.wikipedia.org/wiki/Dovecot
+* https://techno.firenode.net/article.sh?id=d20190323192829416
