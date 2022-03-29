@@ -2,7 +2,7 @@
 
 La société Woodytoys possède deux adresses mail de références.
 * L'adresse mail du secrétariat: contact@tl2-2.ephec-ti.be
-* L'adresse mail des commerciaux: b2b@wtl2-2.ephec-ti.be
+* L'adresse mail des commerciaux: b2b@tl2-2.ephec-ti.be
 
 En plus de ces deux adresses mail, chaque employé se voit attribuer une adresse mail professionnelle: nom.prenom@woodytoys.be
 
