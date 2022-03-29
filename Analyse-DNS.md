@@ -43,4 +43,4 @@ Comme le montre le schéma ci-dessous, le serveur DNS public se trouvera dans la
 * Documentation officielle de CoreDNS: https://coredns.io/manual/toc/ [2]
 * Documentation officielle de PowerDNS: https://doc.powerdns.com/ [3]
 * Documentation de DNSMasq: https://thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html [4]
-* Save Time and Improve your Marks with CiteThisForMe, The No. 1 Citation Tool. (n.d.). Cite This For Me. https://www.citethisforme.com/harvard/source-type [5]
+* https://www.citethisforme.com/harvard/source-type [5]
