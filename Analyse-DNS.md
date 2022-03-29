@@ -11,7 +11,7 @@
 Solution | Licence | Fonction(s) | Autre
  ------- | ------- | ----------- | ----- |
 Bind9  [1]| ISC | SOA externe, SOA interne, Résolveur | Le plus utilisé actuellement et mis à jour régulièrement, documentation complète, solution à certains problème facilement trouvable suite à la communauté d'utilisateurs très large
-CoreDNS  [2]| Licence sous Apache | SOA interne, SOA externe | Moins utilisé en général car cela demande des connaissances en GO.
+CoreDNS  [2]| Licence sous Apache | SOA interne, SOA externe | Moins utilisé en général car cela demande des connaissances en GO (language) [5].
 PowerDNS  [3]| Licence sous GNU GPL | SOA interne, SOA externe | Un des premiers fournisseur DNS et mis à jour régulièrement, fais également office d'API et d'outil de débogage. Mais pas d'hébergement DNS
 DNSmasq  [4]| Licence sous GNU | Résolveur seulement | Assez simple à configurer, de plus il n'y a qu'un seul fichier de configuration, mais technologie ancienne et impossible d'utiliser le service en tant que SOA, fournit que en IPV6
 
@@ -43,4 +43,4 @@ Comme le montre le schéma ci-dessous, le serveur DNS public se trouvera dans la
 * Documentation officielle de CoreDNS: https://coredns.io/manual/toc/ [2]
 * Documentation officielle de PowerDNS: https://doc.powerdns.com/ [3]
 * Documentation de DNSMasq: https://thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html [4]
-
+* Save Time and Improve your Marks with CiteThisForMe, The No. 1 Citation Tool. (n.d.). Cite This For Me. https://www.citethisforme.com/harvard/source-type [5]
