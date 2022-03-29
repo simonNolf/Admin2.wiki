@@ -38,3 +38,9 @@ Comme le montre le schéma ci-dessous, le serveur DNS public se trouvera dans la
 
 ![Schéma Entreprise](https://github.com/simonNolf/Admin2/blob/main/Schema_entreprise.png)
 
+# Sources
+* https://doc.ubuntu-fr.org/bind9
+* https://coredns.io/manual/toc/
+* https://doc.powerdns.com/
+* https://thekelleys.org.uk/dnsmasq/docs/dnsmasq-man.html
+
