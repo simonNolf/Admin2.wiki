@@ -35,12 +35,12 @@ nous aurons le serveur web qui se trouvera dans la DMZ afin qu'elle soit accessi
 ## Eléments de configuration
 Pour installer la solution, voici les étapes qu'il faudra suivre :
 
-* Voir si la pré-configuation du serveur convient
-* Installation de Apache
-* Configurer les différents fichiers
-* Mise en place de https
-* Intégrer une base de donnée Mysql
-* Configurer un backend en PHP pour la communication site web/db
+[ ] Voir si la pré-configuation du serveur convient
+[ ] Installation de Apache
+[ ] Configurer les différents fichiers
+[ ] Mise en place de https
+[ ] Intégrer une base de donnée Mysql
+[ ] Configurer un backend en PHP pour la communication site web/db
 ## Risques
 La configuration d'un serveur Apache comprend certains risques d'attaques
 
