@@ -19,7 +19,8 @@ DNSmasq  [4]| Licence sous GNU | Résolveur seulement | Assez simple à configur
 ### Choix de la solution
 Nous avons choisi de travailler avec Bind9 pour les raisons suivantes;
 
-* Étant encore considéré comme l'un des meilleurs logiciels de serveur DNS avec une grande communauté, nous avons accès à de nombreux documents pour nous aider à la configuration.
+* Serveur DNS qui est encore dans les plus utilisez à l'échelle mondiale actuellement.
+* Les serveurs BIND9 peuvent être récursifs, c’est-à-dire interroger tour à tour les serveurs DNS nécessaires jusqu'à obtenir la réponse, et la transmettre à leur client. Dans le cas contraire (par défaut), le serveur DNS délègue la résolution du nom de domaine à un autre serveur DNS. [1]
 * BIND, contrairement à beaucoup d'autres logiciels qui sépare les deux services, il peut être utilisé à la fois comme serveur de noms faisant autorité et comme serveur de noms récursif. 
 * Il possède aussi différentes fonctionnalités avancées comme les transferts IPv6, DNSSEC, TIG,... .
 * Grâce aux nombreuses évolutions, BIND est utilisables sur de nombreuses plates-formes.
