@@ -27,7 +27,7 @@ En plus de ces deux adresses mail, chaque employé se voit attribuer une adresse
 |---|---|---|---|---|---|
 | Postfix| Oui | Linux <br> MacOS | SMTP |  serveur de messagerie orienté sécurité <br> Bonne documentation <br> configuration simple | Personnalisation difficile |
 | Sendmail | Oui | Linux | SMTP | Configuration simple <br> flexible | Faiblement sécurisé |
-| Exim | Oui | Linux <br> MacOS <br> Windows | SMTP <br> IMAP <br> POP3 | hautement configurable <br> Performant| Faible documentation <br> Plus difficile à mettre en place |
+| Exim | Oui | Linux <br> MacOS <br> Windows | SMTP <br> | hautement configurable <br> Performant| Faible documentation <br> Plus difficile à mettre en place |
 | Dovecot| Oui | Linux <br> MacOS | IMAP <br> POP3| Utilisé en complément de Postfix <br> Axé sur la sécurité|  |
 
 ## Choix technologique
