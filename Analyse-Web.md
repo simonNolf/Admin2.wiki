@@ -22,13 +22,27 @@ Nginx |	1 | 2 | 3 | 4
 
 # Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous choisissons d'utiliser Apache, car même si Nginx dépasse Apache en terme de traitement de requêtes par seconde, la documentation d'Apache est extrêmement complète suite au fait que celui-ci soit utilisé depuis beaucoup plus de temps, et de plus, sa fiabilité est excellente selon les avis utilisateurs. De plus, le fait qu'apache dispose d'une communauté assez importante facilite le fait de trouver rapidement une solution à un problème.
+### site vitrine
+
+Comme demandé  par le client, le site vitrine sera créé avec les langages HTML et CSS
+
+### site de vente en ligne
+
+le langage utilisé pour le développement de celui-ci sera le PHP car c'est imposé dans le cahier des charge.
+
+### base de données
+
+la base de donnée sera faite en MySQL comme cela est inposé par le cahier des charges
+
+### serveur web
+
+Apache 2 sera utilisé car elle est suffisante pour les besoin de notre client que ce soit au niveau traffic  ainsi que au niveau des performances. la configuration de Apache est également facile. De plus, la documentation est assez consaquente également. le troubleshooting sera également vachement facilité grace aux différents scripts déja existants.
 
 ## Emplacement
 
 ![Schéma Entreprise](https://github.com/simonNolf/Admin2/blob/main/Schema_entreprise.png)
 
-nous aurons le serveur web qui se trouvera dans la DMZ afin qu'elle soit accessible de l'extérieur sans compromettre la sécurité de l'entreprise woddytoys. 
+nous aurons le serveur web qui se trouvera dans la DMZ afin qu'elle soit accessible de l'intérieur et de l'extérieur sans compromettre la sécurité de l'entreprise. 
 
 ## Eléments de configuration
 Pour installer la solution, voici les étapes qu'il faudra suivre :
