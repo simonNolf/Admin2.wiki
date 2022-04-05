@@ -53,14 +53,8 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 * [ ] Mise en place de https
 * [ ] Intégrer une base de donnée Mysql
 * [ ] Configurer un backend en PHP pour la communication site web/db
-## Risques
-La configuration d'un serveur Apache comprend certains risques d'attaques
 
--Piratage (redirection des requêtes vers sites pirates) -Man in the middle => fuite d'information
 
-## Solutions
-* Utilisation de HTTPS pour sécuriser le serveur Web
-* Limiter le serveur interne (intranet) à certaines adresses IP
 
 ## Sources
 * Comparatif Apache vs Nginx 2020 Points Forts et Faibles. Lequel choisir. (n.d.). Tophebergeur Blog. https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/
