@@ -45,8 +45,9 @@ Fichier contenant la clé permettant d'utiliser le service named en ligne de com
     /etc/bindcd /bind.keys
 
 Fichier contenant les clés nécessaires à la validation de DNSSEC.
-Maintenance
-Procédure pour mettre à jour le(s) logiciel(s) serveur
+
+## Maintenance
+### Procédure pour mettre à jour le(s) logiciel(s) serveur
 
 Commande pour installer le service bind9 :
 
@@ -62,21 +63,21 @@ Connaitre le status du service bind9 en cours :
 
 Commande pour lancer le service bind9 :
 
-    service bind9 start
+* service bind9 start
 
-    named -g (rajouter un -& si nécessité de le lancer en arrière plan)
+* named -g (rajouter un -& si nécessité de le lancer en arrière plan)
 
 Mettre à jour le service bind9 :
 
-    Arrêter le service bind : « service bind9 stop »
+1. Arrêter le service bind : « service bind9 stop »
 
-    Copier ou renommer le dossier de configuration de la version bind9 actuelle pour garder une sauvegarde : « cp/mv /etc/bind [copie/renommage du dossier] »
+2. Copier ou renommer le dossier de configuration de la version bind9 actuelle pour garder une sauvegarde : « cp/mv /etc/bind [copie/renommage du dossier] »
 
-    Mettre à jour le gestionnaire de paquet : « apt-get update » et « apt-get upgrade ».
+3. Mettre à jour le gestionnaire de paquet : « apt-get update » et « apt-get upgrade ».
 
-    Installation du service bind : « apt-get install bind9 »
+Installation du service bind : « apt-get install bind9 »
 
-Procédure en cas d'ajout d'un quelconque service
+## Procédure en cas d'ajout d'un quelconque service
 
 Lors de l'ajout d'un nouveau service, il faut lui attribuer un nom et une adresse IP dans le fichier de zone du SOA externe en fonction de l'emplacement où ce service est hébergé.
 
@@ -86,13 +87,13 @@ Le service est rajouté dans le fichier de zone de la manière suivante :
 
 Quelques Ressources Records (RR) utiles:
 
-    A => définit une adresse IPv4.
-    AAAA => définit une adresse IPv6.
-    SOA => Serveur d'autorité du domaine.
-    CNAME => Définit un nom canonique(Alias).
-    MX => Serveur mail du domaine.
-    SRV => Permet de localiser un service.
-    PTR => Pointeur de résolution inverse.
+* A => définit une adresse IPv4.
+* AAAA => définit une adresse IPv6.
+* SOA => Serveur d'autorité du domaine.
+* CNAME => Définit un nom canonique(Alias).
+* MX => Serveur mail du domaine.
+* SRV => Permet de localiser un service.
+* PTR => Pointeur de résolution inverse.
 
 Exemple de contexte : Nous voulons rajouter un site dédié à un espace client pour WoodyToys sous avec le nom forum.l2-5.ephec-ti.be.
 
@@ -110,12 +111,13 @@ Pour apache2, il faut vérifier que les noms donné dans la configuration du Vir
 
 Les directives importantes pour le dns sont les suivantes :
 
-ServerName forum.l2-5.ephec-ti.be
+ServerName forum.l2-2.ephec-ti.be
 
-ServerAlias www.forum.l2-5.ephec-ti.be
+ServerAlias www.forum.l2-2.ephec-ti.be
 
 Ces directives permettent de pouvoir différencier les différents sites définis avec des virtual hosts sur le même serveurs. Nous pouvons retrouver ces configurations de VirtualHost dans le dossier d'apache suivant : /etc/apache2/sites-available
-Troubleshooting
+
+## Troubleshooting
 Procédures et collecte d'information
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
@@ -150,7 +152,7 @@ Nous pouvons l'utiliser de différentes manières :
 
 Ici nous effectuons la requête et cela devrait nous renvoyer une réponse avec l'emplacement où le site est hébergé et le ressource record utilisé sous la forme :
 
-www.l2-5.ephec-ti.be. [Temps TTL] IN A [adresse ip]
+www.l2-2.ephec-ti.be. [Temps TTL] IN A [adresse ip]
 
     Nous voulons récupérer l'ensemble des Ressource Records du DNS : dig @[adresse ip/nom de domaine] [RR] | exemple : dig @135.125.101.237 A
 
@@ -158,7 +160,7 @@ Procédure de test 3: Tester la connectivité des services contenus dans le fich
 
 Nous pouvons utilisé les l'outil ping qui est un des utilitaires classique en réseau. Nous pouvons donc tester cette connectivité avec le service en lui envoyant des paquets. (apt-get install iputils-ping)
 
-exemple : ping www.l2-5.ephec-ti.be
+exemple : ping www.l2-2.ephec-ti.be
 
 Si le DNS est bien configuré cette commande devrait nous renvoyé que l'ensemble des paquets on été reçus et dans le cas contraires, ceux-ci sont perdus ou bien l'hôte est inconnu et non joignable.
 Erreurs fréquentes
