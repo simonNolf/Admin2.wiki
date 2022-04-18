@@ -16,8 +16,8 @@
 
 critères | Open source | Compatibilité avec PHP | traffic supporté | configuration
 -------- | ----------- | ---------------------- | ---------------- | -------------
-Apache	| 1 | 2 | 3 | 4 
-Nginx |	1 | 2 | 3 | 4 
+Apache	| maintenu par la fondation de Apache et Open source [2] | l'installation pour PHP se fait en 7 étapes [3] | l'optimiation est possible [1] | pour la configuration peu d'étapes sont requises [6]
+Nginx |	oui [5] | nécéssite une manipulation de fichiers au niveau de la source afin de configurer [7] | oui | peu d'étapes également [4]
 
 
 # Choix, descriptif précis et justification de la solution
@@ -57,7 +57,10 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 
 ## Sources
-* Comparatif Apache vs Nginx 2020 Points Forts et Faibles. Lequel choisir. (n.d.). Tophebergeur Blog. https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/
-* Lighttpd vs Nginx: What You Need to Know. (n.d.). Developers, Designers & Freelancers – FreelancingGig. https://www.freelancinggig.com/blog/2017/05/25/lighttpd-vs-nginx-need-know/
-
-* The Battle of the Web Servers: Apache Vs Nginx Vs Lighttpd. (n.d.). Detechter. https://detechter.com/the-battle-of-the-web-servers-apache-vs-nginx-vs-lighttpd-2/
+* [1] Ubiq BI. 2022. How To Increase Apache Requests Per Second - Ubiq BI. [online] Available at: https://ubiq.co/tech-blog/increase-apache-requests-per-second/#:~:text=By%20default%2C%20Apache%20Request%20limit,per%20second%2C%20without%20any%20modification. [Accessed 29 March 2022].
+* [2] Group, D., 2022. Welcome! - The Apache HTTP Server Project. [online] Httpd.apache.org. Available at: https://httpd.apache.org/ [Accessed 29 March 2022].
+* [3] Php.net. 2022. PHP: Apache 2.x sur les systèmes Unix - Manual. [online] Available at: https://www.php.net/manual/fr/install.unix.apache2.php [Accessed 29 March 2022].
+* [4] Ubuntu. 2022. Install and configure Nginx | Ubuntu. [online] Available at: https://ubuntu.com/tutorials/install-and-configure-nginx#1-overview [Accessed 29 March 2022].
+* [5] Fr.wikipedia.org. 2022. NGINX — Wikipédia. [online] Available at: https://fr.wikipedia.org/wiki/NGINX [Accessed 29 March 2022].
+* [6] Ubuntu. 2022. Install and Configure Apache | Ubuntu. [online] Available at: https://ubuntu.com/tutorials/install-and-configure-apache#1-overview [Accessed 29 March 2022].
+* [7] Php.net. 2022. PHP: Nginx 1.4.x sur les systèmes Unix - Manual. [online] Available at: https://www.php.net/manual/fr/install.unix.nginx.php [Accessed 29 March 2022].
