@@ -179,3 +179,7 @@ Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement co
 </tbody>
 
 </table>
+
+## Sources
+- Alternatives to Asterisk - VoIP-Info. (2022). Retrieved 19 April 2022, from [https://www.voip-info.org/asterisk-alternatives/](https://www.voip-info.org/asterisk-alternatives/)
+- 
