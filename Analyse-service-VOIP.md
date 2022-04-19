@@ -105,7 +105,6 @@ Comme solution nous avons choisis Asterisk :
 # Éléments de configuration
 
 ## Etapes de configuration 
-Pour le serveur VOIP : 
 
 - [ ] Ajout du serveur VOIP dans le réseau externe
 - [ ] Installation du logiciel asterisk
