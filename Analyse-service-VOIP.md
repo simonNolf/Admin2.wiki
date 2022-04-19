@@ -145,15 +145,16 @@ Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement co
 <td>Les Comptables</td>
 <td>FIXE</td>
 <td>300</td>
-<tr>
-<tr>
-<td>COMPTABLE 2</td>
-<td>FIXE</td>
-<td>302</td>
+</tr>
 <tr>
 <td>COMPTABLE 1</td>
 <td>FIXE</td>
 <td>301</td>
+</tr>
+<tr>
+<td>COMPTABLE 2</td>
+<td>FIXE</td>
+<td>302</td>
 </tr>
 
 <tr>
