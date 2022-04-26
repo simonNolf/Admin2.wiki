@@ -9,7 +9,7 @@ Au niveau du service téléphonique, il faut concevoir un nouveau plan d’adres
    * Les ouvriers : Ils disposent d’un poste de téléphonie IP dans leur atelier et dans le hangar pour joindre les autres départements internes.
    * La secrétaire : Elle dispose d’un softphone, lui permettant de contacter n’importe qui.
    * Le service comptable : Il dispose d’un numéro unique permettant de joindre le premier comptable disponible, ainsi que d’un numéro spécifique par bureau. Les comptables peuvent joindre l’extérieur et tout le monde en interne à l’exception du directeur.
-   * Les commerciaux : Réunis dans un même bureau, ils peuvent joindre l’extérieur et tout le monde en interne à l’exception dudirecteur. Ils disposent de smartphones avec lesquels ils peuvent téléphoner en déplacement.
+   * Les commerciaux : Réunis dans un même bureau, ils peuvent joindre l’extérieur et tout le monde en interne à l’exception du directeur. Ils disposent de smartphones avec lesquels ils peuvent téléphoner en déplacement.
    * La direction : Un numéro qui peut joindre tous les autres postes internes ainsi que l’extérieur. Ce numéro ne peut pas être joint directement, les appels devant transiter préalablement par la secrétaire.
 
 3. Les employés doivent pouvoir disposer d’une boîte vocale.
@@ -17,11 +17,9 @@ Au niveau du service téléphonique, il faut concevoir un nouveau plan d’adres
 ### Elements techniques
 
 * Mise en place d'un serveur VoIP
-* Mise en place d'un firewall afin de sécuriser le serveur
 * Un plan de numérotation
-* Connexion entre différents départements
+* Connexion entre les différents départements
 * Connexion du réseau interne vers Internet et inversément
-* Configuration du SOA-externe afin de permettre les connnexions du réseau publique vers certaines lignes internes (Ajout RR SRV dans le fichier de zones)
 * Configuration d'un PABX qui permet de relier des lignes interne au réseau publique
 
 ## Solutions possibles
@@ -104,7 +102,7 @@ Comme solution nous avons choisis Asterisk :
 
 # Éléments de configuration
 
-## Etapes de configuration 
+## Étapes de configuration 
 
 - [ ] Ajout du serveur VOIP dans le réseau externe
 - [ ] Installation du logiciel asterisk
@@ -119,7 +117,7 @@ Chaque département est séparé dans des groupes différents, cela nous permett
 
 Nous limitererons les appels en fonction des besoins décrits dans le cahier des charges. Par exemple, n'importe qui voudra contacter la direction devra passer par le secrétariat.
 
-Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement composer le numéro Sip reprit dans le plan.
+Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement composer le numéro SIP reprit dans le plan.
 
 <table border="1">
 <thead>
