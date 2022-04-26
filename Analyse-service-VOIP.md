@@ -184,4 +184,4 @@ Lorsque un utilisateur voudra acceder à sa boite vocale, il devra simplement co
 - Alternatives to Asterisk - VoIP-Info. (2022). Retrieved 19 April 2022, from [https://www.voip-info.org/asterisk-alternatives/](https://www.voip-info.org/asterisk-alternatives/)
 - Home ⋆ Asterisk. (2022). Retrieved 26 April 2022, from [https://www.asterisk.org/](https://www.asterisk.org/)
 - Mumble. (2022). Retrieved 26 April 2022, from [https://www.mumble.info/](https://www.mumble.info/)
-- 
+- Elastix Setup Guide | WhichVoIP. (2022). Retrieved 26 April 2022, from [https://www.whichvoip.com/articles/elastix-setup-guide.htm](https://www.whichvoip.com/articles/elastix-setup-guide.htm)
