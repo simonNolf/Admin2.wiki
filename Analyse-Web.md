@@ -18,6 +18,7 @@ critères | Open source | Compatibilité avec PHP | traffic supporté | configur
 -------- | ----------- | ---------------------- | ---------------- | -------------
 Apache	| maintenu par la fondation de Apache et Open source [2] | l'installation pour PHP se fait en 7 étapes [3] | l'optimiation est possible [1] | pour la configuration peu d'étapes sont requises [6]
 Nginx |	oui [5] | nécéssite une manipulation de fichiers au niveau de la source afin de configurer [7] | oui | peu d'étapes également [4]
+lighttpd | | oui grace a FastCGI [8]| | 
 
 
 # Choix, descriptif précis et justification de la solution
@@ -64,3 +65,5 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 * [5] Fr.wikipedia.org. 2022. NGINX — Wikipédia. [online] Available at: https://fr.wikipedia.org/wiki/NGINX [Accessed 29 March 2022].
 * [6] Ubuntu. 2022. Install and Configure Apache | Ubuntu. [online] Available at: https://ubuntu.com/tutorials/install-and-configure-apache#1-overview [Accessed 29 March 2022].
 * [7] Php.net. 2022. PHP: Nginx 1.4.x sur les systèmes Unix - Manual. [online] Available at: https://www.php.net/manual/fr/install.unix.nginx.php [Accessed 29 March 2022].
+* [8] Contributeurs aux projets Wikimedia. (2006, September 28). lighttpd — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/Lighttpd
+* [9] lighttpd. (n.d.). Download million images for free. https://stringfixer.com/fr/Lighttpd
