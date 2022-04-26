@@ -13,17 +13,54 @@ Dans le dossier VOIP de notre projet se trouve l'arborescence suivante: <br>
 # Ajouter - Modifier - Supprimer un élément dans le service:
 ## Un utilisateur - sip.conf
 Un utilisateur est définit par les lignes suivantes: <br>
-**type=friend** -> Définit le type d'utilisateur (user - si uniquement appelé, peer - si uniquement appelant, friend - appelant et appelé)[1]<br>
-**host=dynamic** ->  IP, domaine ou le nom d'hôte du serveur SIP [2] - dynamique signifie qu'il le trouve via le DHCP<br>
-**fullname=name** -> Définit le nom complet de l'utiliateur <br>
-**username=user** -> Définit le nom d'utilisateur <br>
-**context=contextname** -> Nom du contexte définit dans extensions.conf<br>
-**secret=xxxxxxxxx** -> Mot de passe de l'utilisateur [2]<br>
-**callerid="id"** -> "informations d'identification de l'appelant" [2]<br>
+`type=friend` -> Définit le type d'utilisateur (user - si uniquement appelé, peer - si uniquement appelant, friend - appelant et appelé)[1]<br>
+`host=dynamic` ->  IP, domaine ou le nom d'hôte du serveur SIP [2] - dynamique signifie qu'il le trouve via le DHCP<br>
+`fullname=name `-> Définit le nom complet de l'utiliateur <br>
+`username=user` -> Définit le nom d'utilisateur <br>
+`context=contextname` -> Nom du contexte définit dans extensions.conf<br>
+`secret=xxxxxxxxx `-> Mot de passe de l'utilisateur [2]<br>
+`callerid="id"` -> "informations d'identification de l'appelant" [2]<br>
 
 Ajoute, modifier, supprimer ces lignes permettra d'ajouter modifier ou supprimer un utilisateur.
+
+## Extensions - extensions.sip
+
+Pour ajouter, modifier, supprimer une extension, il faut aller effectuer des modifications sur le code ci-dessous
+
+`; --- extension---`<br>
+`[NomExtension]` <br>
+`exten => 150,1,Answer`  ;--- Définit le numéro de l'extension, <br>
+`same => n,Dial(SIP/${EXTEN},15)     ;Dial(type/identifier, timeout, options, URL)fo` ;--- <br>
+`same => n,VoiceMail(${EXTEN}@comptabilitevm)` ;---<br>
+`same => n,Hangup` ;---<br>
+
+`; --- comptabilite access voicemail` <br>
+`exten => *150,1,VoiceMailMain(150@comptabilitevm);checkvoicemail` ;---<br>
+`same => n,Hangup` <br>
+
+`;--- allow other extensions ` -> Permet d'autoriser d'autres extensions à joindre celle ci-dessus <br>
+`exten => 50,1,Goto(secretariat,${EXTEN},1)**` <br>
+`exten => 100,1,Goto(directeur,${EXTEN},1)**` <br>
+`exten => 200,1,Goto(atelier,${EXTEN},1)` <br>
+
+# Maintenance du service
+`apt-get update && upgrade` Mettre à jour le serveur contenant le service <br>
+`show sip service` Voir le statut du service <br>
+`service asterisk start` Démarrer le service <br>
+`service asterisk stop` Arrêter le service <br>
+`sip reload` relancer le service <br>
+`asterisk -r` Se connecter à la console asterisk <br>
+`sip show peers` Lister les entités existante dans le service [3] <br>
+`core show channels` Voir les communications en cours [3] <br>
+`astérisque -vvvc` Permet de diagnostiquer les problèmes au démarrage du service [4]  <br>
+
+# Erreurs fréquentes
+* Erreur de configuration <br>
+* 
 
 
 # Sources
 * https://www.voip-info.org/asterisk-sip-type/ [1]
 * https://www.voip-info.org/asterisk-config-sipconf/ [2]
+* https://www.provya.net/?d=2015/06/24/08/18/10-asterisk-les-commandes-utiles-pour-asterisk [3]
+https://wiki.asterisk.org/wiki/display/AST/Troubleshooting [4]
