@@ -17,7 +17,7 @@
 critères | Open source | Compatibilité avec PHP | traffic supporté | configuration | chiffrement
 -------- | ----------- | ---------------------- | ---------------- | ------------- | -----------
 Apache	| maintenu par la fondation de Apache et Open source [2] | l'installation pour PHP se fait en 7 étapes [3] | supporte ~10 000 reqêtes pas seconde[1] | pour la configuration peu d'étapes sont requises [6] | un chiffrement fort est possible [12]
-Nginx |	oui [5] | nécéssite une manipulation de fichiers au niveau de la source afin de configurer [7] | oui | peu d'étapes également [4] | let's encrypt est disponible [13]
+Nginx |	oui [5] | nécéssite une manipulation de fichiers au niveau de la source afin de configurer [7] | 512 a 1024 connexions [15] | peu d'étapes également [4] | let's encrypt est disponible [13]
 lighttpd | oui [9] | oui grâce à FastCGI [8]| l'optimisation est possible [10] | peu de modules sont chargés par défaults [11] | l'ajout d'un certificat ssl est possible [14]
 
 
@@ -72,3 +72,4 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 * [12] Apache et le Chiffrement SSL/TLS - Serveur HTTP Apache Version 2.5. (n.d.). Welcome! - The Apache HTTP Server Project. https://httpd.apache.org/docs/trunk/fr/ssl/
 * [13] Ludovic. (2015, November 28). Let's Encrypt: Configurez votre serveur NGINX pour activer le HTTPS. Geeek. https://www.geeek.org/https-configuration-nginx-letsencrypt-083/
 * [14] Comment configurer SSL dans Lighttpd Server. (n.d.). Linuxteaching | Une collection d informations utiles sur le système d exploitation Linux et les nouvelles technologies. https://fr.linuxteaching.com/article/how_to_configure_ssl_in_lighttpd_server
+* [15] How to fix NGINX : worker connections are not enough - Ubiq BI. (n.d.). Ubiq BI. https://ubiq.co/tech-blog/how-to-fix-nginx-worker-connections-are-not-enough/
