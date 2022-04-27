@@ -1,6 +1,6 @@
 # Organisation des configurations
 
-Les fichiers de configuration du service DNS Public se trouvent [ici](https://github.com/simonNolf/Admin2/tree/main/DMZ).
+Les fichiers de configuration du service Web se trouvent [ici](https://github.com/simonNolf/Admin2/tree/main/DMZ).
 
 Ils sont organisés de la manière suivante :
 
