@@ -98,71 +98,13 @@ Mettre à jour le service mysqld :
 ##
 
 ## Troubleshooting
-Procédures et collecte d'information
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
-    Nous pouvons retrouver les logs de apache2 à l'emplacement par défaut : `/var/log/apache2`
+Nous pouvons retrouver les logs de apache2 à l'emplacement par défaut : `/var/log/apache2` avec les fichiers `access.log`, `error.log` et `other_vhosts_access.log` ou lancer la commande `journalctl -u apache2.service --since today --no-pager` (`apt install systemd`) pour voir les logs généré par systemd pour le service apache2 durant la dernière journée.
 
-    Procédure de test 1 : La première commande de test à utiliser lors de la finalisation, de la modification, suppression ou de l'ajout d'un site web sont les commandes `apachectl configtest` ou `apache -t` qui vont pouvoir nous assurer qu'il n'y a pas d'erreurs de syntaxe ou de mauvaises utilisation de directives. (apt-get install bind9utils)
+* Tester la configuration : les commandes `apachectl configtest` ou `apache2ctl configtest` affichent les erreurs éventuelles de syntaxe dans les fichier de configuration apache.
 
-Nous les utilisons de la manière suivante :
+* Vérifier que le port 80 et/ou 443 sont ouvert et utilisé par apache : `netstat -nltpu` (`apt install net-tools`) affiche tous les port utilisés et ouverts, en mode su (`sudo netstat -nltpu`) la commande affiche aussi le PID et le nom du programme qui utilise le port.
 
-    named-checkzone [fichier de zone] [fichier de zone]
-
-Cela permet de tester un fichier de zone en particulier.
-
-Celle-ci nous renvoit " zone [nom de la zone]/IN : loaded [numéro de série] OK " lorsque la configuration est correcte.
-
-    named-checkconf -z
-
-Cela permet de tester l'ensemble des zones maîtres utilisés dans le fichier /etc/bind/named.conf avec le paramètre "-z"
-
-Celle-ci nous renvoit " zone [nom de la zone]/IN : loaded [numéro de série]" lorsque la configuration est correcte.
-
-    Procédure de test 2 : La deuxième commande à utiliser pour pouvoir tester notre fichier de zone et donc notre SOA Externe est le logiciel DIG. Ce logiciel s'effectue en ligne de commande à l'aide de la commande dig.
-
-Le logiciel s'installe grâce à la commande suivant : apt-get install dnsutils
-
-Le logiciel dig renvoit un rapport avec les sections (Requête, Réponses, autorité et informations additionnelles) contenant diverses informations sur cette requête tels que par exemple le serveur qui effectue cette requête, le temps pour l'effectuer, quel serveur est définit comme "autoritaire", la réponse de la requête,...
-
-Nous pouvons l'utiliser de différentes manières :
-
-    Nous voulons atteindre un élément du SOA externe: dig [élément à atteindre] | exemple : dig www.l2-5.ephec-ti.be
-
-Ici nous effectuons la requête et cela devrait nous renvoyer une réponse avec l'emplacement où le site est hébergé et le ressource record utilisé sous la forme :
-
-www.l2-2.ephec-ti.be. [Temps TTL] IN A [adresse ip]
-
-    Nous voulons récupérer l'ensemble des Ressource Records du DNS : dig @[adresse ip/nom de domaine] [RR] | exemple : dig @135.125.101.237 A
-
-Procédure de test 3: Tester la connectivité des services contenus dans le fichier de zone du DNS public :
-
-Nous pouvons utilisé les l'outil ping qui est un des utilitaires classique en réseau. Nous pouvons donc tester cette connectivité avec le service en lui envoyant des paquets. (apt-get install iputils-ping)
-
-exemple : ping www.l2-2.ephec-ti.be
-
-Si le DNS est bien configuré cette commande devrait nous renvoyé que l'ensemble des paquets on été reçus et dans le cas contraires, ceux-ci sont perdus ou bien l'hôte est inconnu et non joignable.
-Erreurs fréquentes
-
-    Oubli de l'ouverture des ports UDP et TCP du port 53 pour le container DNS du service bind9
-
-=> le service n'est pas joignable car le port est fermé et donc inaccessible.
-
-Pour ouvrir les ports il faut les définir dans le docker-compose à l'aide de la directive: ports: - "53:53/tcp" - "53:53/udp" ou bien dans le dockerfile avec : expose 53/udp et expose 53/tcp
-
-    La délégation du DNS n'est pas effectué sur la zone mère
-
-=> Le service ne peut être opérationnel en ligne et est donc inutilisable.
-
-Il faut donc le rajouter à la zone mère sous la forme suivante :
-
-[sous domaine] IN NS [ns.(nomdedomaine)].
-
-[ns.(nomdedomaine)]. IN A [adresse IP où est situé le SOA externe]
-
-    Mauvaise utilisation de la variable $ORIGIN qui permet de définir un alias
-
-=> Rend la configuration du fichier de zone hors zone et ne fournit pas le résultat attendu
-
-L'ORIGIN n'est pas une directive indispensable, elle sert à définir un ALIAS pour nommer SOA du DNS et réutiliser ce nommage facilement dans le fichier de zone à l'aide d'un « @ ». Ici nous avons fait le choix de ne pas l'utiliser.
+* Vérifier que le site est accéssible : `curl [lien]` renvoit l'html du site indiquer dans [lien].
