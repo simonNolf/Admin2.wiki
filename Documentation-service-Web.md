@@ -102,9 +102,9 @@ Procédures et collecte d'information
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug :
 
-    Nous pouvons retrouver les logs de bind9 à l'emplacement par défaut : /var/log/syslog
+    Nous pouvons retrouver les logs de apache2 à l'emplacement par défaut : `/var/log/apache2`
 
-    Procédure de test 1 : Les premières commandes de tests à utiliser lors de la finalisation, de la modification, suppression ou de l'ajout de directives au fichier de zone du SOA externe sont les commandes « named-checkconf » et « named-checkzone » qui vont pouvoir nous assurer qu'il n'y a pas d'erreurs de syntaxe ou de mauvaises utilisation de directives. (apt-get install bind9utils)
+    Procédure de test 1 : La première commande de test à utiliser lors de la finalisation, de la modification, suppression ou de l'ajout d'un site web sont les commandes `apachectl configtest` ou `apache2ctl configtest` qui vont pouvoir nous assurer qu'il n'y a pas d'erreurs de syntaxe ou de mauvaises utilisation de directives. (apt-get install bind9utils)
 
 Nous les utilisons de la manière suivante :
 
