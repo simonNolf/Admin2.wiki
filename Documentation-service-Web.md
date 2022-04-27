@@ -1,5 +1,4 @@
-# Documentation du service DNS public
-## Organisation des configurations
+# Organisation des configurations
 
 Les fichiers de configuration du service DNS Public se trouvent [ici](https://github.com/simonNolf/Admin2/tree/main/DMZ).
 
@@ -25,14 +24,14 @@ database
 
 Les fichiers de configuration sont séparés en deux parties : ceux pour le web et ceux pour la base de données.
 
-### Web
+## Web
 * [config](https://github.com/simonNolf/Admin2/tree/main/DMZ/Web-public/config) : définit les différents VirtualHost pour les sites www et b2b.
 
 * [www](https://github.com/simonNolf/Admin2/tree/main/DMZ/Web-public/www) : contient les fichiers html et php des sites www et b2b
 
 * [Dockerfile](https://github.com/simonNolf/Admin2/tree/main/DMZ/Web-public/Dockerfile) : permet de créer le container web.
 
-### Base de données
+## Base de données
 * [config](https://github.com/simonNolf/Admin2/tree/main/DMZ/database/config) : contient le ficher sql permettant de créer la base de données.
 
 * [Dockerfile](https://github.com/simonNolf/Admin2/tree/main/DMZ/database/Dockerfile) : permet de créer le container pour la base de données.
@@ -66,11 +65,11 @@ Commande pour lancer le service apache2 :
 
 Mettre à jour le service apache2 :
 
-1. Arrêter le service apache2 : « service apache2 stop »
+1. Arrêter le service apache2 : `service apache2 stop`
 
-2. Copier ou renommer le dossier de configuration de la version apache2 actuelle pour garder une sauvegarde : « cp/mv /etc/apache2 [copie/renommage du dossier] »
+2. Copier ou renommer le dossier de configuration de la version apache2 actuelle pour garder une sauvegarde : `cp/mv /etc/apache2 [copie/renommage du dossier]`
 
-3. Mettre à jour le gestionnaire de paquet : « apt-get update » et « apt-get upgrade ».
+3. Mettre à jour le gestionnaire de paquet : `apt-get update` et `apt-get upgrade`.
 
 ### Base de données
 Commande pour installer le service mysql :
@@ -91,11 +90,9 @@ Commande pour lancer le service mysqld :
 
 Mettre à jour le service mysqld :
 
-1. Arrêter le service mysqld : « service mysqld stop »
+1. Arrêter le service mysqld : `service mysqld stop`
 
-2. Mettre à jour le gestionnaire de paquet : « apt-get update » et « apt-get upgrade ».
-
-##
+2. Mettre à jour le gestionnaire de paquet : `apt-get update` et `apt-get upgrade`.
 
 ## Troubleshooting
 
