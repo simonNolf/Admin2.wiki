@@ -39,3 +39,7 @@ Une attaque bruteforce sur la base de données pourrait compromettre les donnée
 
 ## Base de données accéssible par Internet
 * Passer la base de données dans la Trusted Zone
+* Paramètres par défault `sudo ufw default deny incoming` `sudo ufw default allow outgoing`
+* Ouvrir les ports utiles `sudo ufw allow 22` `sudo ufw allow from 176.96.231.179 to any port 3306` `sudo ufw allow from 127.0.0.1 to any port 3306`
+* Lancer le firewall `sudo ufw enable`
+
