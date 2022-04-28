@@ -105,3 +105,6 @@ Nous pouvons retrouver les logs de apache2 à l'emplacement par défaut : `/var/
 * Vérifier que le port 80 et/ou 443 sont ouvert et utilisé par apache : `netstat -nltpu` (`apt install net-tools`) affiche tous les port utilisés et ouverts, en mode su (`sudo netstat -nltpu`) la commande affiche aussi le PID et le nom du programme qui utilise le port.
 
 * Vérifier que le site est accéssible : `curl [lien]` renvoit l'html du site indiquer dans [lien].
+
+Si le php renvoi une erreur `MySQL Error: : 'Erreur de connection'` 
+* Vérifier que les information de connection à la DB sont correctes dans le `mysqli(ip,username,password,db_name)`
