@@ -69,7 +69,7 @@ Mettre à jour le service apache2 :
 
 2. Copier ou renommer le dossier de configuration de la version apache2 actuelle pour garder une sauvegarde : `cp/mv /etc/apache2 [copie/renommage du dossier]`
 
-3. Mettre à jour le gestionnaire de paquet : `apt-get update` et `apt-get upgrade`.
+3. Mettre à jour le gestionnaire de paquet : `apt-get update` et `apt-get install apache2`.
 
 ### Base de données
 Commande pour installer le service mysql :
@@ -92,7 +92,7 @@ Mettre à jour le service mysqld :
 
 1. Arrêter le service mysqld : `service mysqld stop`
 
-2. Mettre à jour le gestionnaire de paquet : `apt-get update` et `apt-get upgrade`.
+2. Mettre à jour le gestionnaire de paquet : `apt-get update` et `apt-get install mysql`.
 
 ## Troubleshooting
 
