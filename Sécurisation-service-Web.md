@@ -30,12 +30,43 @@ Une attaque bruteforce sur la base de données pourrait compromettre les donnée
 
 ## Man in the middle
 
+* Créer les certificats ssl dans le dossier `/etc/ssl/certs/` : 
+    * Générer une clef `openssl genrsa -out www.key 2048`
+    * Générer une requête de certificat signé `openssl req -new -sha256 -key www.key -out www.csr -subj "/C=BE/ST=Brabant-wallon/L=Louvain-La-Neuve/O=Ephec/OU=IT/CN=www.l2-2.ephec-ti.be"`
+    * Générer le certificat signé `openssl x509 -req -days 365 -in www.csr -signkey www.key -out www.crt`
+
+* Configurer le fichier de configuration du site `/etc/apache2/sites-available/www.l2-2.ephec-ti.be.conf` : 
+    * Ajouter le VirtualHost sur le port 443 : 
+```<VirtualHost *:443>
+	#Adresse mail de l'administrateur
+	ServerAdmin he201558@students.ephec.be
+	#Nom du serveur
+	ServerName www.l2-2.ephec-ti.be
+	DocumentRoot /var/www/www.l2-2.ephec-ti.be/
+
+	ErrorLog ${APACHE_LOG_DIR}/error.log              
+	CustomLog ${APACHE_LOG_DIR}/access.log combined
+	
+	SSLEngine on
+	SSLCertificateFile /etc/ssl/certs/www.crt
+	SSLCertificateKeyFile /etc/ssl/certs/www.key
+</VirtualHost>```
+    * Rediriger les requêtes du port 80 vers le 443 : 
+Dans le `<VirtualHost *:80>` supprimer la ligne `DocumentRoot /var/www/html/b2b.l2-2.ephec-ti.be/` et ajouter `Redirect permanent / https://www.l2-2.ephec-ti.be`.
+
+* Activer ssl avec apache `a2enmod ssl` et appliquer les changements `service apache2 reload`
 
 ## Attaque DDos
 
 
 ## Injection SQL
-
+Les instructions ajoutées ci-dessous permettent de formatter les données reçues pour éviter que SQL n'interprète un code donné par l'utilisateur.
+```
+$sql = "INSERT INTO objet (nom, prix) VALUES (?,?)";      # Requête SQL
+$stmt= $db->prepare($sql);
+$stmt->bind_param("si", $nom, $prix);                     # "si" indique le type des variables dans l'ordre, string et integer
+$stmt->execute();					  # Execute la requête SQL
+```
 
 ## Base de données accéssible par Internet
 * Passer la base de données dans la Trusted Zone (server 176.96.231.179)
