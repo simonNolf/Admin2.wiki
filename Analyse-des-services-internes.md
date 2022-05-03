@@ -1,7 +1,7 @@
 ## Besoins Techniques
 Pour les services internes, nous devons mettre en place:
 * Un serveur DNS pour un SOA interne et un résolveur
-* Un serveur web pour un site intranet
+* un gestionnaire de fichier afin de partager les fichiers entre les employés.
 * Un serveur de base de données qui sera lié à la page php b2b et également à la page intranet.
 * Des postes utilisateurs
 
@@ -24,25 +24,16 @@ Nous avons choisi de travailler avec Bind9 pour les raisons suivantes;
 
 * Étant encore considéré comme l'un des meilleurs logiciels de serveur DNS avec une grande communauté, nous avons accès à de nombreux documents pour nous aider à la configuration, contrairement à Unbound parc son existence plus récente et Powerdns par son manque de documentation.
 * BIND, contrairement à beaucoup d'autres logiciels qui sépare les deux services, peut être utilisé à la fois comme serveur de noms faisant autorité et comme serveur de noms récursif. Comme énoncé dans les comparaisons, Powerdns en est capable aussi mais demandé l'achat de logiciels supplémentaire.
-* Il possède aussi différentes fonctionnalités avancées comme les transferts IPv6, DNSSEC, TIG,... .
+* Il possède aussi différentes fonctionnalités avancées comme les transferts IPv6(utilie pour le futur), DNSSEC(utile pour éviter les attaques ARP cache poisonning), TSIG, .
 * Grâce aux nombreuses évolutions, BIND est utilisables sur de nombreuses plates-formes.
 
 
-## WEB INTERNE
-### Solutions possibles
-* **Nginx**: Selon Wikipedia, le logiciel Nginx est un serveur http ainsi qu'un proxy reverse développé par Nginx Inc et Igor Sysoev l'un des créateur. Son développement a commencé en 2002 pour un site russe à fort trafic, ce qui expliquerait son besoin prioritaire de performance. La première version est apparu en 2004 et il est devenu le serveur Web le plus utilisé en 2019. [4]
-* **Apache**: Selon Wikipedia, Le logiciel apache est un serveur HTTP créé par Apache Software Foundation et maintenu au sein de la fondation Apache. Il existe depuis 1995 et jusqu'en 2019, fut le plus populaire du Worl Wide Web. [5]
-
-### Comparatif
-* **Architecture**: Apache possède une structure basé sur une approche multithread. Pour chaque requête, apache créé un nouveau thread ce qui peut amener à une consommation conséquente de ressources, cela pouvant mener à des ralentissements ou encore des bugs. Nginx possède une architecture plus légère et rapide parce qu'il se base sur le principe d'évènement, ce qui veut dire  qui traitera plusieurs requêtes dans un seul thread.
-* **Contenu statique**: Bien que les deux technologie sont capables de faire tourner du contenu statique, il a été prouvé que Nginx est 2 à 2.5 fois plus rapide que Apache et consomme moins de mémoire.
-* **Contenu dynamique**: Si un traitement de contenu dynamique est nécessaire, Apache possède les outils de base permettant de le faire alors que Nginx lui est obliger de passer par un processeur externe. En terme de performance, les deux sont équivalent.
-* **Le support du système d'exploitation**: Le deux supportes les systèmes UNIX mais seul Apache prend totalement en charge Windows la où Nginx le supporte mal.
-* **Configuration**: Nginx ne permet pas de configuration additionnelle et peut  donc servir les fichiers plus vite qu'Apache. Ce dernier lui permets des configurations additionnelles sur la base de répertoire via un fichier .htaccess .
-* **Interprétation des requêtes**: Nginx passe par URI pour interpréter les requêtes ce qui le rend plus rapide et donc meilleur que Apache qui lui traite les requêtes comme des File System Location.
+## partage de fichiers
+* **Samba** : Samba permet d'avoir accès à d'autre machines tant qu'elle sont dans le même groupe. il est possible de le sécurisé.[4]
+* **Syncthing** : Syncting est opensource, permet le cryptage, l'autentification, est mis a jour régulièrement.[5]
 
 ### Choix de la solution
-Apache permet de traiter du PHP. Apache est parfaitement adéquat pour la gestion du trafic sur le site de Woodytoys. Il fournira un hébergement stable, rapide d'accès et performant. Enfin, Apache est très bien sécurisé ce qui en fait aujourd'hui l'hébergeur web le plus utilisé au monde.  
+Nous allons utiliser Syncting car il permet de sécuriser plus facilement les données des fichers. De pus, il est également possible d'accéder aux fichiers partagé depuis son smartphone. les fichiers partagé ne sont pas mis sur un serveur a part, tout se stock et se synchronise en temps réel sur les machines.
 
 
 ### Base de données
@@ -117,8 +108,8 @@ Pour chacun de ces département, il faut:
 * [1] Welcome to PowerDNS. (n.d.). Welcome to PowerDNS. https://www.powerdns.com/
 * [2] Contributeurs aux projets Wikimedia. (2018, May 4). Unbound — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/Unbound
 * [3 BIND 9 Administrator Reference Manual — BIND 9 9.18.2 documentation. (n.d.). BIND 9 Administrator Reference Manual — BIND 9 9.18.2 documentation. https://bind9.readthedocs.io/en/v9_18_2/
-* [4 Contributeurs aux projets Wikimedia. (2007, November 14). NGINX — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/NGINX
-* [5] Contributeurs aux projets Wikimedia. (2004, May 20). Apache HTTP Server — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/Apache_HTTP_Server
+* [4] samba [Wiki ubuntu-fr]. (n.d.). accueil [Wiki ubuntu-fr]. https://doc.ubuntu-fr.org/samba
+* [5] Syncthing. (n.d.). Syncthing. https://syncthing.net/
 * [6] MySQL :: Pourquoi MySQL? (n.d.). MySQL. https://www.mysql.com/fr/why-mysql/
 * [7] Contributeurs aux projets Wikimedia. (2009, July 7). MariaDB — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/MariaDB
 * [8] SQLite Home Page. (n.d.). SQLite Home Page. https://www.sqlite.org/index.html
