@@ -22,7 +22,6 @@ Pour les services internes, nous devons mettre en place:
 ### Choix de la solution
 Nous avons choisi de travailler avec Bind9 pour les raisons suivantes;
 
-* Étant encore considéré comme l'un des meilleurs logiciels de serveur DNS avec une grande communauté, nous avons accès à de nombreux documents pour nous aider à la configuration, contrairement à Unbound parc son existence plus récente et Powerdns par son manque de documentation.
 * BIND, contrairement à beaucoup d'autres logiciels qui sépare les deux services, peut être utilisé à la fois comme serveur de noms faisant autorité et comme serveur de noms récursif. Comme énoncé dans les comparaisons, Powerdns en est capable aussi mais demandé l'achat de logiciels supplémentaire.
 * Il possède aussi différentes fonctionnalités avancées comme les transferts IPv6(utilie pour le futur), DNSSEC(utile pour éviter les attaques ARP cache poisonning), TSIG, .
 * Grâce aux nombreuses évolutions, BIND est utilisables sur de nombreuses plates-formes.
