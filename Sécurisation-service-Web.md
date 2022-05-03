@@ -1,15 +1,15 @@
 # Validations
 
-- [ ] L’analyse de sécurité est bien rédigée (clarté, mise en page, orthographe)
+- [x] L’analyse de sécurité est bien rédigée (clarté, mise en page, orthographe)
 - [x] Le texte liste les risques de sécurité auxquels le service est vulnérable
-- [ ] Sur base des risques identifiés, le texte liste les contre-mesures possibles pour sécuriser le service
-- [ ] Le texte détaille et justifie les contre-mesures qui ont été mises en place
-- [ ] Le texte présente les configurations des contre-mesures mises en place
-- [ ] Les deux sites publics ne sont accessibles qu’en HTTPS avec des certificats valides
+- [x] Sur base des risques identifiés, le texte liste les contre-mesures possibles pour sécuriser le service
+- [x] Le texte détaille et justifie les contre-mesures qui ont été mises en place
+- [x] Le texte présente les configurations des contre-mesures mises en place
+- [x] Les deux sites publics ne sont accessibles qu’en HTTPS avec des certificats valides
 - [ ] Les fichiers des sites web sont adéquatement protégés (configuration des utilisateurs, droits d’accès etc.)
 - [ ] La base de données n’est pas accessible, à part par l’administrateur et par le site web.
 - [ ] Les permissions d’accès du serveur web à la base de données sont minimales
-- [ ] Les formulaires du site dynamique sont sécurisés (SQL Injection etc.)
+- [x] Les formulaires du site dynamique sont sécurisés (SQL Injection etc.)
 - [ ] L'étudiant démontre qu'il comprend bien les concepts mis en oeuvre dans cette étape. 
 
 # Risques de sécurité et contre-mesures
@@ -59,7 +59,7 @@ Dans le `<VirtualHost *:80>` supprimer la ligne `DocumentRoot /var/www/html/b2b.
 * Activer ssl avec apache `a2enmod ssl` et appliquer les changements `service apache2 reload`
 
 ## Attaque DDos
-
+Pour se proteger des attaques DDos on pourrait utiliser AWS Shield, une solution proposée par Amazon. Ou encore on pourrait utiliser un serveur proxy filtrant les requêtes vers notre serveur web.
 
 ## Injection SQL
 Les instructions ajoutées ci-dessous permettent de formatter les données reçues pour éviter que SQL n'interprète un code donné par l'utilisateur.
