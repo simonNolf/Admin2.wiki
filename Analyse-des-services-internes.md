@@ -8,9 +8,9 @@ Pour les services internes, nous devons mettre en place:
 ## Identification et comparaison des solution possible.
 ## DNS
 ### Solutions possibles
-* **Powerdns**: Powerdns est un produit divisé en trois logiciels open source vendu séparément les uns des autres. Nous avons un serveur dans récursif et celui-ci faisant autorité ainsi qu'un logiciel DNSDIST(améliorant la circulation). La société Powerdns fut fondée dans les années 90 et fait depuis 2015 parties d'Open-Xchange, une société de développement existant depuis 2005.
-* **Unbound**: résolveur DNS récursif, Unbound a été développé par "NLnet Labs, Verisign Inc., Nominet et Kire" et est apparu en 2007. Il est distribué sous licence BSD
-* **Bind**: selon Wikipédia, bind est apparu en 1984 et est actuellement développé par l'internet Systems Consortium. Il est le serveur DNS le plus utilisé sur internet (79% des serveurs en 2008).
+* **Powerdns**: Powerdns est un produit divisé en trois logiciels open source vendu séparément les uns des autres. Nous avons un serveur dans récursif et celui-ci faisant autorité ainsi qu'un logiciel DNSDIST(améliorant la circulation). La société Powerdns fut fondée dans les années 90 et fait depuis 2015 parties d'Open-Xchange, une société de développement existant depuis 2005. [1]
+* **Unbound**: résolveur DNS récursif, Unbound a été développé par "NLnet Labs, Verisign Inc., Nominet et Kire" et est apparu en 2007. Il est distribué sous licence BSD [2]
+* **Bind**: selon Wikipédia, bind est apparu en 1984 et est actuellement développé par l'internet Systems Consortium. Il est le serveur DNS le plus utilisé sur internet (79% des serveurs en 2008).[3]
 
 ### Comparatif 
 * Les trois logiciels sont Open Source et gratuit
@@ -30,8 +30,8 @@ Nous avons choisi de travailler avec Bind9 pour les raisons suivantes;
 
 ## WEB INTERNE
 ### Solutions possibles
-* **Nginx**: Selon Wikipedia, le logiciel Nginx est un serveur http ainsi qu'un proxy reverse développé par Nginx Inc et Igor Sysoev l'un des créateur. Son développement a commencé en 2002 pour un site russe à fort trafic, ce qui expliquerait son besoin prioritaire de performance. La première version est apparu en 2004 et il est devenu le serveur Web le plus utilisé en 2019.
-* **Apache**: Selon Wikipedia, Le logiciel apache est un serveur HTTP créé par Apache Software Foundation et maintenu au sein de la fondation Apache. Il existe depuis 1995 et jusqu'en 2019, fut le plus populaire du Worl Wide Web.
+* **Nginx**: Selon Wikipedia, le logiciel Nginx est un serveur http ainsi qu'un proxy reverse développé par Nginx Inc et Igor Sysoev l'un des créateur. Son développement a commencé en 2002 pour un site russe à fort trafic, ce qui expliquerait son besoin prioritaire de performance. La première version est apparu en 2004 et il est devenu le serveur Web le plus utilisé en 2019. [4]
+* **Apache**: Selon Wikipedia, Le logiciel apache est un serveur HTTP créé par Apache Software Foundation et maintenu au sein de la fondation Apache. Il existe depuis 1995 et jusqu'en 2019, fut le plus populaire du Worl Wide Web. [5]
 
 ### Comparatif
 * **Architecture**: Apache possède une structure basé sur une approche multithread. Pour chaque requête, apache créé un nouveau thread ce qui peut amener à une consommation conséquente de ressources, cela pouvant mener à des ralentissements ou encore des bugs. Nginx possède une architecture plus légère et rapide parce qu'il se base sur le principe d'évènement, ce qui veut dire  qui traitera plusieurs requêtes dans un seul thread.
@@ -47,11 +47,11 @@ Apache permet de traiter du PHP. Apache est parfaitement adéquat pour la gestio
 
 ### Base de données
 * Mysql: MySQL est un serveur de bases de données relationnelles SQL développé dans un souci de performances élevées en lecture, ce qui signifie qu'il est davantage orienté vers le service de données déjà en place que vers celui de mises à jour fréquentes et fortement sécurisées. Il est multi-thread et multi-utilisateur.<br>
-C'est un logiciel libre7, open source8, développé sous double licence selon qu'il est distribué avec un produit libre ou avec un produit propriétaire. Dans ce dernier cas, la licence est payante, sinon c'est la licence publique générale GNU (GPL) qui s'applique. Un logiciel qui intègre du code MySQL ou intègre MySQL lors de son installation devra donc être libre ou acquérir une licence payante. Cependant, si la base de données est séparée du logiciel propriétaire qui ne fait qu'utiliser des API tierces (par exemple en C# ou php), alors il n'y a pas besoin d'acquérir une licence payante MySQL. Ce type de licence double est utilisé par d'autres produits comme le framework de développement de logiciels Qt (pour les versions antérieures à la 4.5).
+C'est un logiciel libre, open source, développé sous double licence selon qu'il est distribué avec un produit libre ou avec un produit propriétaire. Dans ce dernier cas, la licence est payante, sinon c'est la licence publique générale GNU (GPL) qui s'applique. Un logiciel qui intègre du code MySQL ou intègre MySQL lors de son installation devra donc être libre ou acquérir une licence payante. Cependant, si la base de données est séparée du logiciel propriétaire qui ne fait qu'utiliser des API tierces (par exemple en C# ou php), alors il n'y a pas besoin d'acquérir une licence payante MySQL. Ce type de licence double est utilisé par d'autres produits comme le framework de développement de logiciels Qt (pour les versions antérieures à la 4.5).[6]
 
-* MariaDB est un système de gestion de base de données édité sous licence GPL. Il s'agit d'un fork communautaire de MySQL : la gouvernance du projet est assurée par la fondation MariaDB4, et sa maintenance par la société Monty Program AB, créateur du projet5. Cette gouvernance confère au logiciel l’assurance de rester libre.
+* MariaDB est un système de gestion de base de données édité sous licence GPL. Il s'agit d'un fork communautaire de MySQL : la gouvernance du projet est assurée par la fondation MariaDB4, et sa maintenance par la société Monty Program AB, créateur du projet5. Cette gouvernance confère au logiciel l’assurance de rester libre. [7]
 
-* SQLite est une bibliothèque en langage C qui implémente un petit , rapide , autonome , haute fiabilité , complet , moteur de base de données SQL. SQLite est le moteur de base de données le plus utilisé au monde. SQLite est intégré à tous les téléphones mobiles et à la plupart des ordinateurs et est intégré à d'innombrables autres applications que les gens utilisent chaque jour. Plus d'information.<br> 
+* SQLite est une bibliothèque en langage C qui implémente un petit , rapide , autonome , haute fiabilité , complet , moteur de base de données SQL. SQLite est le moteur de base de données le plus utilisé au monde. SQLite est intégré à tous les téléphones mobiles et à la plupart des ordinateurs et est intégré à d'innombrables autres applications que les gens utilisent chaque jour. Plus d'information.[8]<br> 
 
 | Solution | Utilisation | Sécurité | Prix |
 | --- | --- | --- | --- |
@@ -111,4 +111,15 @@ Pour chacun de ces département, il faut:
 * [ ] Créer le poste utilisateur
 * [ ] lui attribuer une adresse IP dans le sous-réseau du département
 * [ ] Installer des outils pour les mails
+
+## Sources
+
+* [1] Welcome to PowerDNS. (n.d.). Welcome to PowerDNS. https://www.powerdns.com/
+* [2] Contributeurs aux projets Wikimedia. (2018, May 4). Unbound — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/Unbound
+* [3 BIND 9 Administrator Reference Manual — BIND 9 9.18.2 documentation. (n.d.). BIND 9 Administrator Reference Manual — BIND 9 9.18.2 documentation. https://bind9.readthedocs.io/en/v9_18_2/
+* [4 Contributeurs aux projets Wikimedia. (2007, November 14). NGINX — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/NGINX
+* [5] Contributeurs aux projets Wikimedia. (2004, May 20). Apache HTTP Server — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/Apache_HTTP_Server
+* [6] MySQL :: Pourquoi MySQL? (n.d.). MySQL. https://www.mysql.com/fr/why-mysql/
+* [7] Contributeurs aux projets Wikimedia. (2009, July 7). MariaDB — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/MariaDB
+* [8] SQLite Home Page. (n.d.). SQLite Home Page. https://www.sqlite.org/index.html
 
