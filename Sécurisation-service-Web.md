@@ -59,7 +59,7 @@ Dans le `<VirtualHost *:80>` supprimer la ligne `DocumentRoot /var/www/html/b2b.
 * Activer ssl avec apache `a2enmod ssl` et appliquer les changements `service apache2 reload`
 
 ## Attaque DDos
-Pour se proteger des attaques DDos on pourrait utiliser AWS Shield, une solution proposée par Amazon. Ou encore on pourrait utiliser un serveur proxy filtrant les requêtes vers notre serveur web.
+Pour se proteger des attaques DDos on pourrait utiliser AWS Shield, une solution proposée par Amazon. Ou encore on pourrait utiliser un reverse proxy filtrant les requêtes vers notre serveur web.
 
 ## Injection SQL
 Les instructions ajoutées ci-dessous permettent de formatter les données reçues pour éviter que SQL n'interprète un code donné par l'utilisateur.
