@@ -49,7 +49,7 @@ Les fichiers de configuration sont séparés en deux parties : ceux pour le web 
 ### Web
 Commande pour installer le service apache2 :
 
-    apt-get install apache2
+    apt-get upgrade apache2
 
 Lors de tout type de modification, d'ajout ou de suppression il faut relancer le service apache2 pour que celles-ci prennent effet :
 
@@ -74,7 +74,7 @@ Mettre à jour le service apache2 :
 ### Base de données
 Commande pour installer le service mysql :
 
-    apt-get install mysql
+    apt-get upgrade mysql
 
 Lors de tout type de modification, d'ajout ou de suppression il faut relancer le service mysqld pour que celles-ci prennent effet :
 
