@@ -11,7 +11,7 @@ Le DDoS consiste à envoyer une grande quantité de requêtes vers une cible afi
  Les attaques par amplification ajoutent plus de puissance. Plutôt que d’envoyer le trafic directement d’un botnet à une victime, le botnet envoie des demandes à d’autres systèmes. Ces systèmes répondent en envoyant des volumes de trafic encore plus importants à la victime. [4]
 ### Contres mesures
 Afin d'éviter de subir du DDoS, on peut tout simplement augmenter les capacités du serveur DNS. Cette solution est simple mais coûteuse, elle n'empêche pas de se faire attaquer, mais permet au serveur d'être plus résistant aux attaques. <br>
-Certains pare-feu peuvent être configurés pour reconnaître et arrêter les attaques DDoS au fur et à mesure qu’elles se produisent en supprimant des paquets artificiels essayant d’inonder les systèmes sur le réseau. [3]
+Certains pare-feu peuvent être configurés pour reconnaître et arrêter les attaques DDoS au fur et à mesure qu’elles se produisent en supprimant des paquets artificiels essayant d’inonder les systèmes sur le réseau. [3] <br>
 Une bonne répartition de l'architecture réseau permet aussi de se défendre contre les attaques. Si nos différents services tournent chacun sur un serveur différents, om empêche le fait que tout le réseau soit down si un seul serveur est attaqué.
 
 # Contre mesure mise en place
