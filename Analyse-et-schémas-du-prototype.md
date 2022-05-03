@@ -6,5 +6,7 @@ La répartition dans nos VPS est celle-ci :
 * VPS Simon M. : Zone Client
 * VPS Simon N. : Zone Interne
 
+# Transposition du prototype dans la réalité
+
 # Schéma du prototype
 ![schéma prototype](https://github.com/simonNolf/Admin2/blob/main/Prototype/Sch%C3%A9ma%20prototype.png)
