@@ -76,3 +76,10 @@ $stmt->execute();					  # Execute la requête SQL
 * Ouvrir les ports utiles `sudo ufw allow 22` `sudo ufw allow from 176.96.231.179 to any port 3306` `sudo ufw allow from 127.0.0.1 to any port 3306`
 * Lancer le firewall `sudo ufw enable`
 
+# Source
+* How to Protect Against DDoS Attacks. (2022). Retrieved 3 May 2022, from https://www.freecodecamp.org/news/protect-against-ddos-attacks/
+* PHP mysqli prepare() Function. (2022). Retrieved 3 May 2022, from https://www.w3schools.com/php/func_mysqli_prepare.asp
+* How To Set Up a Firewall with UFW on Ubuntu 20.04 | DigitalOcean. (2022). Retrieved 3 May 2022, from https://www.digitalocean.com/community/tutorials/how-to-set-up-a-firewall-with-ufw-on-ubuntu-20-04
+* Tutorial - Enable HTTPS on Apache [ Step by step ]. (2022). Retrieved 3 May 2022, from https://techexpert.tips/apache/enable-https-apache/
+* How to enable HTTPS protocol with Apache 2 on Ubuntu 20.04. (2022). Retrieved 3 May 2022, from https://www.arubacloud.com/tutorial/how-to-enable-https-protocol-with-apache-2-on-ubuntu-20-04.aspx
+*  (2022). Retrieved 3 May 2022, from https://www.youtube.com/watch?v=Ei-ah2ruEkM
