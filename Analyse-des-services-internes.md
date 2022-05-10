@@ -43,7 +43,8 @@ Nous allons utiliser Samba car il permet de sécuriser plus facilement les donn�
 
 ## schéma réseau
 ![](https://github.com/simonNolf/Admin2/raw/main/Schema_entreprise.png)
-le serveur de partage de fichier se trouvera dans la trusted zone afin de pouvoir y accéder depuis l'entreprise.
+
+le serveur de partage de fichier se trouvera dans l'intranet afin de pouvoir y accéder depuis l'entreprise.
 
 ### Postes utilisateurs
 Nous allons configurer des utilisateurs selon le plan d'adressage suivant:
