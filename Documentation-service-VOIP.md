@@ -54,7 +54,7 @@ Pour ajouter, modifier, supprimer une extension, il faut aller effectuer des mod
 `core show channels` Voir les communications en cours [3] <br>
 `astérisque -vvvc` Permet de diagnostiquer les problèmes au démarrage du service [4]  <br>
 
-#TroubleShouting
+# TroubleShouting
 ## Troubleshooting des applications SIP [5]
 * Vérifier les ports d'écoute dans la configuration
 * Utilisez `netstat -an` pour voir les ports d'écoute.
