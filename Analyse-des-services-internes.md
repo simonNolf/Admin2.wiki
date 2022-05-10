@@ -39,6 +39,11 @@ Nous allons utiliser Samba car il permet de sécuriser plus facilement les donn�
 ## Solution utilisée
 * **DNS:** La solution utilisée est la même que pour le [SOA externe](https://github.com/MagnesSimon/AdminSystem2021/wiki/Analyse-service-DNS)
 * **Intranet:** La solution utilisée est la même que pour le [site web ](https://github.com/MagnesSimon/AdminSystem2021/wiki/Analyse-service-Web)
+* **partage de fichiers** : La solution choisi est Samba.
+
+## schéma réseau
+![](https://github.com/simonNolf/Admin2/raw/main/Schema_entreprise.png)
+le serveur de partage de fichier se trouvera dans la trusted zone afin de pouvoir y accéder depuis l'entreprise.
 
 ### Postes utilisateurs
 Nous allons configurer des utilisateurs selon le plan d'adressage suivant:
