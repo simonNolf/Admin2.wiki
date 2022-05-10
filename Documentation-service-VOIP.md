@@ -63,11 +63,11 @@ Pour ajouter, modifier, supprimer une extension, il faut aller effectuer des mod
 
 ## Troubleshooting des paquets rejetés [5]
 Lors d'un échange, il arrive que le serveur SIP rejette des paquets. En voici les raisons: <br>
-* Overloaded - Le conteneur SIP est surchargé ou le serveur proxy SIP rejette des paquets car il approche d'une condition de surcharge.
-* InvalidPartitionID – L'ID de partition n'est pas valide.
-* AppServerNotAvailable – Un serveur d'applications n'est pas disponible pour traiter les paquets.
-* NotCompliant - Le message SIP n'est pas conforme au protocole SIP.
-* ConnectionLost: (Inbound/Outbound) - Une connexion réseau a été perdue ou la route réseau n'est pas valide.
+* `Overloaded `- Le conteneur SIP est surchargé ou le serveur proxy SIP rejette des paquets car il approche d'une condition de surcharge.
+* `InvalidPartitionID `– L'ID de partition n'est pas valide.
+* `AppServerNotAvailable `– Un serveur d'applications n'est pas disponible pour traiter les paquets.
+* `NotCompliant `- Le message SIP n'est pas conforme au protocole SIP.
+* `ConnectionLost: (Inbound/Outbound)` - Une connexion réseau a été perdue ou la route réseau n'est pas valide.
 
 
 # Sources
