@@ -15,6 +15,16 @@ Certains pare-feu peuvent être configurés pour reconnaître et arrêter les at
 Une bonne répartition de l'architecture réseau permet aussi de se défendre contre les attaques. Si nos différents services tournent chacun sur un serveur différents, om empêche le fait que tout le réseau soit down si un seul serveur est attaqué.
 
 # Contre mesure mise en place
+Dans le but de se protéger de plusieurs problèmes de sécurité liés au protocole DNS, nous avons mis en place DNSsec ainsi que la désactivation du transfert de zone. <br><br>
+**1. Pour empêcher le transfert de zone avec bind, nous avons ajouté la commande suivante dans le fichier named.conf.options**
+
+> `allow-transfer { none; };`
+
+**2. Dans ce même fichier nous allons ajouter ces trois lignes afin d'activer DNSsec.**
+
+> `dnssec-enable yes;`<br>
+>  `dnssec-validation yes;`<br>
+> `dnssec-lookaside auto;`
 
 
 # Sources
