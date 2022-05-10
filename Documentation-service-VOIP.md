@@ -54,9 +54,20 @@ Pour ajouter, modifier, supprimer une extension, il faut aller effectuer des mod
 `core show channels` Voir les communications en cours [3] <br>
 `astérisque -vvvc` Permet de diagnostiquer les problèmes au démarrage du service [4]  <br>
 
-# Erreurs fréquentes
-* Erreur de configuration <br>
-* 
+#TroubleShouting
+## Troubleshooting des applications SIP [5]
+* Vérifier les ports d'écoute dans la configuration
+* Utilisez `netstat -an` pour voir les ports d'écoute.
+* Vérifiez si les hôtes virtuels sont définis
+* Vérifiez si des alias d'hôte sont définis. 
+
+## Troubleshooting des paquets rejetés [5]
+Lors d'un échange, il arrive que le serveur SIP rejette des paquets. En voici les raisons: <br>
+* Overloaded - Le conteneur SIP est surchargé ou le serveur proxy SIP rejette des paquets car il approche d'une condition de surcharge.
+* InvalidPartitionID – L'ID de partition n'est pas valide.
+* AppServerNotAvailable – Un serveur d'applications n'est pas disponible pour traiter les paquets.
+* NotCompliant - Le message SIP n'est pas conforme au protocole SIP.
+* ConnectionLost: (Inbound/Outbound) - Une connexion réseau a été perdue ou la route réseau n'est pas valide.
 
 
 # Sources
@@ -64,3 +75,4 @@ Pour ajouter, modifier, supprimer une extension, il faut aller effectuer des mod
 * https://www.voip-info.org/asterisk-config-sipconf/ [2]
 * https://www.provya.net/?d=2015/06/24/08/18/10-asterisk-les-commandes-utiles-pour-asterisk [3]
 https://wiki.asterisk.org/wiki/display/AST/Troubleshooting [4]
+https://www.ibm.com/docs/en/was-nd/8.5.5?topic=support-troubleshooting-session-initiation-protocol-sip-applications [5]
