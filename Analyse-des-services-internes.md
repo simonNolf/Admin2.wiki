@@ -29,12 +29,12 @@ Nous avons choisi de travailler avec Bind9 pour les raisons suivantes;
 
 ## partage de fichiers
 * **Samba** : Samba permet d'avoir accès à d'autre machines tant qu'elle sont dans le même groupe. il est possible de le sécurisé.[4]
-* **Syncthing** : Syncting est opensource, permet le cryptage, l'autentification, est mis a jour régulièrement.[5]
+* **Syncthing** : Syncting est opensource, permet le cryptage, l’authentification, est mis a jour régulièrement.[5]
 * **owncloud** : owncloud est opensource, en développement actif donc mis a jour régulièrement et se base sur un cloud public. il possède une version payante. malgré tout, la version gratuite suffit pour les besoins du client. [9]
-* **Nextcloud** : 
+
 
 ### Choix de la solution
-Nous allons utiliser Syncting car il permet de sécuriser plus facilement les données des fichers. De plus, il est également possible d'accéder aux fichiers partagé depuis son smartphone. les fichiers partagé ne sont pas mis sur un serveur a part, tout se stocke et se synchronise en temps réel sur les machines. De plus, 
+Nous allons utiliser Samba car il permet de sécuriser plus facilement les données des fichiers. De plus, il est également possible d'accéder aux fichiers partagé depuis son smartphone. les fichiers partagé sont mis sur un serveur a part, tout se stocke et se synchronise en temps réel sur les machines.
 
 ## Solution utilisée
 * **DNS:** La solution utilisée est la même que pour le [SOA externe](https://github.com/MagnesSimon/AdminSystem2021/wiki/Analyse-service-DNS)
@@ -44,12 +44,12 @@ Nous allons utiliser Syncting car il permet de sécuriser plus facilement les do
 Nous allons configurer des utilisateurs selon le plan d'adressage suivant:
 | Département | sous réseau |
 | -- | -- |
-| Direction | 192.198.1.0/24 |
-| Secrétariat| 192.168.0.0/24 |
+| Direction | 192.198.3.0/24 |
+| Secrétariat| 192.168.1.0/24 |
 | Compta | 192.168.2.0/24 |
-| Atelier | 192.168.3.0/24 |
+| Atelier | 192.168.0.0/24 |
 
-Les appareils de chaque département possèdent une ip selon leurs sous-réseau. _ex: le pc du directeur aura l'ip 172.17.10.1_
+Les appareils de chaque département possèdent une ip selon leurs sous-réseau. _ex: le pc du directeur aura l'ip 192.168.3.1_
 
 Pour chacun de ces département, il faut:
 * [ ] Créer le poste utilisateur
