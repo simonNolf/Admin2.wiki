@@ -41,7 +41,11 @@ La solution choisie est Asterisk. Étant open source et collaboratif, de nombreu
 
 ## Étapes de configuration
 
-* [ ] test
+* [ ] Installer d'Asterisk
+* [ ] Configurer les fichiers sip.conf, extensions.conf, voicemail.conf
+* [ ] Créer les postes utilisateurs
+* [ ] Mettre en place les liaisons entre les départements
+* [ ] Rendre accéssible le service pour l'extérieur
 
 ## Plan de numérotation
 | Département | Numéros |
