@@ -74,5 +74,5 @@ Lors d'un échange, il arrive que le serveur SIP rejette des paquets. En voici l
 * https://www.voip-info.org/asterisk-sip-type/ [1]
 * https://www.voip-info.org/asterisk-config-sipconf/ [2]
 * https://www.provya.net/?d=2015/06/24/08/18/10-asterisk-les-commandes-utiles-pour-asterisk [3]
-https://wiki.asterisk.org/wiki/display/AST/Troubleshooting [4]
-https://www.ibm.com/docs/en/was-nd/8.5.5?topic=support-troubleshooting-session-initiation-protocol-sip-applications [5]
+* https://wiki.asterisk.org/wiki/display/AST/Troubleshooting [4]
+* https://www.ibm.com/docs/en/was-nd/8.5.5?topic=support-troubleshooting-session-initiation-protocol-sip-applications [5]
