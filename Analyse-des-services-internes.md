@@ -50,7 +50,7 @@ le serveur de partage de fichier se trouvera dans l'intranet afin de pouvoir y a
 Nous allons configurer des utilisateurs selon le plan d'adressage suivant:
 | Département | sous réseau |
 | -- | -- |
-| Direction | 192.198.3.0/24 |
+| Direction | 192.168.3.0/24 |
 | Secrétariat| 192.168.1.0/24 |
 | Compta | 192.168.2.0/24 |
 | Atelier | 192.168.0.0/24 |
