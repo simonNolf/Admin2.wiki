@@ -7,7 +7,7 @@ La répartition dans nos VPS est celle-ci :
 * VPS Simon N. : Zone Interne
 
 # Transposition du prototype dans la réalité
-
+Pour transposer les services dans un réseau réel, on lancerai les docker sur les serveurs. Les serveur de la DMZ seraient relié au routeur de l'entreprise, Les serveurs de la Trusted Zone seraient relié au firewall de même que le réseau client.
 
 # Schéma du prototype
 ![schéma prototype](https://github.com/simonNolf/Admin2/blob/main/Prototype/Sch%C3%A9ma%20prototype.png)
