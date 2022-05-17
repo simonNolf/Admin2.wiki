@@ -37,7 +37,7 @@ Un des principaux compétiteurs de Astérisk également sous license libre. Dév
 | SipXecs   | GPL     | Moyenne       | Faible     | Moyenne     | CentOS, RHEL et cloud |
 
 ## Solution choisie
-La solution choisie est Asterisk. Étant open source et collaboratif, de nombreuses fonctionnalités ont été ajoutée au fur et à mesure des années. Il comprend donc toute les fonctionnalitées demandées par notre client. D'ailleurs si un jour l'entreprise aurait besoin d'une nouvelle fonctionnalité il y aura de grandes chances qu'elles soient disponible avec Asterisk. Le logiciel est totalement gratuit et très flexible. Asterisk bénéficie aussi d'une grande documentation et d'une communauté relativement active.
+La solution choisie est Asterisk. Étant open source et collaboratif, de nombreuses fonctionnalités ont été ajoutées au fur et à mesure des années. Il comprend donc toute les fonctionnalitées demandées par notre client. D'ailleurs si un jour l'entreprise aurait besoin d'une nouvelle fonctionnalité il y aura de grandes chances qu'elles soient disponible avec Asterisk. Le logiciel est totalement gratuit et très flexible. Asterisk bénéficie aussi d'une grande documentation et d'une communauté relativement active.
 
 ## Étapes de configuration
 
@@ -64,6 +64,11 @@ La solution choisie est Asterisk. Étant open source et collaboratif, de nombreu
 https://github.com/simonNolf/Admin2/wiki/Sch%C3%A9ma-entreprise
 
 ## Bibliographie
+* Comparaison de différents logiciels VOIP : https://www.voipreview.org/business-voip/best-open-source-pbx-software
 * Github SIPfoundry/sipxecs : https://github.com/SIPfoundry/sipxecs
 * Github Asterisk : https://github.com/asterisk/asterisk
 * Pull request Asterisk : https://gerrit.asterisk.org/q/status:open+-is:wip
+* Wikipedia Asterisk : https://fr.wikipedia.org/wiki/Asterisk_(logiciel)
+* Wikipedia 3CX : https://en.wikipedia.org/wiki/3CX
+* Wikipedia Elastix : https://en.wikipedia.org/wiki/Elastix
+* Wikipedia SipXecs : https://en.wikipedia.org/wiki/SipXecs
