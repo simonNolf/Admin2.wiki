@@ -70,7 +70,7 @@ Pour chacun de ces département, il faut:
 * [4] samba [Wiki ubuntu-fr]. (n.d.). accueil [Wiki ubuntu-fr]. https://doc.ubuntu-fr.org/samba
 * [5] Syncthing. (n.d.). Syncthing. https://syncthing.net/
 * [6] MySQL :: Pourquoi MySQL? (n.d.). MySQL. https://www.mysql.com/fr/why-mysql/
-* [7] Contributeurs aux projets Wikimedia. (2009, July 7). MariaDB — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/wiki/MariaDB
+* [7] Contributeurs aux projets Wikimedia. (2009, July 7). MariaDB — Wikipédia. Wikipédia, l'encyclopédie libre. https://fr.wikipedia.org/w/index.php?title=MariaDB&oldid=192179074
 * [8] SQLite Home Page. (n.d.). SQLite Home Page. https://www.sqlite.org/index.html
 * [9] OwnCloud vs. Nextcloud : comparatif des deux solutions de Cloud collaboratif en ligne. (n.d.). IONOS Digitalguide. https://www.ionos.fr/digitalguide/serveur/outils/owncloud-vs-nextcloud/
 
