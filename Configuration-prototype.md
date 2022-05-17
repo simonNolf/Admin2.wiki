@@ -14,8 +14,8 @@ POur ce qui est du développement des configuration, les configurations se font 
 ## organisation des fichiers
 AU point de vue de l'organisation des fichiers, nous avons créer un dossier `Trusted Zone` pour tout ce qui se trouve dans la trusted zone sur notre schéma [shéma de l'entreprise](https://github.com/simonNolf/Admin2/wiki/Sch%C3%A9ma-entreprise) ainsi que le dossier `DMZ` dans lequel se trouve également tout ce qui doit s'y trouver sur le schéma.
 
-## état d'avancement
-Actuellement (17-05-2022)
+## état d'avancement (17-05-2022)
+
 les analyses DNS, WEB et MAIL sont validées.
 les services WEB, et DNS sont validé et déploiés ausini que documenté.
 Le service VOIP rencontre un problème pour la connexion au softphone.
