@@ -4,7 +4,7 @@ _Rédigée par Simon Magnes_
 Dans le dossier VOIP de notre projet se trouve l'arborescence suivante: <br>
 * Le Dockerfile pour créer le container
 * Le dossier config qui contient les différents fichiers de configuration
-   * extensions.conf - fichier qui permet de gérer les postes de téléphonie
+   * extensions.conf - fichier qui contient le plan d'adressage
    * sip.conf - fichier qui permet de créer des utilisateurs
    * voicemail.conf - Fichier qui permet de paramétrer le répondeur vocal
 
@@ -13,6 +13,7 @@ Dans le dossier VOIP de notre projet se trouve l'arborescence suivante: <br>
 # Ajouter - Modifier - Supprimer un élément dans le service:
 ## Un utilisateur - sip.conf
 Un utilisateur est définit par les lignes suivantes: <br>
+_Identifiant []_
 `type=friend` -> Définit le type d'utilisateur (user - si uniquement appelé, peer - si uniquement appelant, friend - appelant et appelé)[1]<br>
 `host=dynamic` ->  IP, domaine ou le nom d'hôte du serveur SIP [2] - dynamique signifie qu'il le trouve via le DHCP<br>
 `fullname=name `-> Définit le nom complet de l'utiliateur <br>
@@ -30,12 +31,12 @@ Pour ajouter, modifier, supprimer une extension, il faut aller effectuer des mod
 `; --- extension---`<br>
 `[NomExtension]` <br>
 `exten => 150,1,Answer`  ;--- Définit le numéro de l'extension, <br>
-`same => n,Dial(SIP/${EXTEN},15)     ;Dial(type/identifier, timeout, options, URL)fo` ;--- <br>
-`same => n,VoiceMail(${EXTEN}@comptabilitevm)` ;---<br>
-`same => n,Hangup` ;---<br>
+`same => n,Dial(SIP/${EXTEN},15)     ;Dial(type/identifier, timeout, options) <br>
+`same => n,VoiceMail(${EXTEN}@comptabilitevm)`<br>
+`same => n,Hangup`<br>
 
 `; --- comptabilite access voicemail` <br>
-`exten => *150,1,VoiceMailMain(150@comptabilitevm);checkvoicemail` ;---<br>
+`exten => *150,1,VoiceMailMain(150@comptabilitevm);checkvoicemail`<br>
 `same => n,Hangup` <br>
 
 `;--- allow other extensions ` -> Permet d'autoriser d'autres extensions à joindre celle ci-dessus <br>
@@ -54,14 +55,14 @@ Pour ajouter, modifier, supprimer une extension, il faut aller effectuer des mod
 `core show channels` Voir les communications en cours [3] <br>
 `astérisque -vvvc` Permet de diagnostiquer les problèmes au démarrage du service [4]  <br>
 
-# TroubleShouting
+# TroubleShouting  _a retravailler_
 ## Troubleshooting des applications SIP [5]
-* Vérifier les ports d'écoute dans la configuration
+* Vérifier les ports d'écoute dans la configuration _préciser_
 * Utilisez `netstat -an` pour voir les ports d'écoute.
-* Vérifiez si les hôtes virtuels sont définis
+* Vérifiez si les hôtes virtuels sont définis _c'st quoi un hote virtuel_
 * Vérifiez si des alias d'hôte sont définis. 
 
-## Troubleshooting des paquets rejetés [5]
+## Troubleshooting des paquets rejetés [5] _parler des logs_
 Lors d'un échange, il arrive que le serveur SIP rejette des paquets. En voici les raisons: <br>
 * `Overloaded `- Le conteneur SIP est surchargé ou le serveur proxy SIP rejette des paquets car il approche d'une condition de surcharge.
 * `InvalidPartitionID `– L'ID de partition n'est pas valide.
