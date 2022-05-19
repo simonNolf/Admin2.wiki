@@ -1,0 +1,1 @@
+[config VOIP](https://blog.malandra.be/asterisk-configuration/)
