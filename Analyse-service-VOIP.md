@@ -20,24 +20,24 @@ Au niveau du service téléphonique, il nous faudra concevoir un nouveau plan d�
 ## Identification et comparaison des solutions possibles
 * Asterisk
   
- Logiciel libre, il a de nombreuses fonctionnalités comme la messagerie vocale, les files d'attentes, les musiques d'attente ou encore la distribution des appels. Il est le logiciel IPBX libre le plus populaire et contient donc un grand nombre de documentation de source variée (officiel, forum, site, vidéo). Asterisk est aussi à l'origine de nombreux fork comme FreePBX, Elastix et Issabel.
+ Logiciel libre, il a de nombreuses fonctionnalités comme la messagerie vocale, les files d'attentes, les musiques d'attente ou encore la distribution des appels. Il est le logiciel IPBX libre le plus populaire [[3](https://github.com/simonNolf/Admin2/wiki/Analyse-service-VOIP#bibliographie)] et contient donc un grand nombre de documentation de source variée (officiel, forum, site, vidéo)[[9](https://github.com/simonNolf/Admin2/wiki/Analyse-service-VOIP#bibliographie)]. Asterisk est aussi à l'origine de nombreux fork comme FreePBX, Elastix et Issabel.
 
 * Elastix/3cx
 
-Basé sur Astérisk à ses débuts, il a su se démarquer en ajoutant des fonctionnalités notament en terme de drivers pour la compatibilité hardware. Il a 2 versions, Elastix 2.5 sous license GPL et Elastix 5.0 sous license propriétaire développée par 3cx.
+Basé sur Astérisk à ses débuts, il a su se démarquer en ajoutant des fonctionnalités notament en terme de drivers pour la compatibilité hardware. Il a 2 versions, Elastix 2.5 sous license GPL et Elastix 5.0 sous license propriétaire développée par 3cx.[[6](https://github.com/simonNolf/Admin2/wiki/Analyse-service-VOIP#bibliographie)][[7](https://github.com/simonNolf/Admin2/wiki/Analyse-service-VOIP#bibliographie)]
 
 * SipXecs
 
-Un des principaux compétiteurs de Astérisk également sous license libre. Développé par SIPfoundry. Il est fait pour tourner sur CentOS, RHEL ou des solutions cloud.
+Un des principaux compétiteurs de Astérisk également sous license libre. Développé par SIPfoundry. Il est fait pour tourner sur CentOS, RHEL ou des solutions cloud.[[1](https://github.com/simonNolf/Admin2/wiki/Analyse-service-VOIP#bibliographie)]
 
 | Solution  | License | Documentation | Popularité | Flexibilité | Systèmes supportés |
 |-----------|---------|---------------|------------|-------------|--------------------|
 | Astérisk  | GPL     | Élevée        | Élevée     | Élevée      | Linux |
 | Elastix   | GPL(v2.5) et Propiétaire(v5) | Élevée        | Élevée     | Élevée      | Linux |
-| SipXecs   | GPL     | Moyenne       | Faible     | Moyenne     | CentOS, RHEL et cloud |
+| SipXecs   | GPL     | Moyenne       | Faible [[2](https://github.com/simonNolf/Admin2/wiki/Analyse-service-VOIP#bibliographie)] | Moyenne     | CentOS, RHEL et cloud |
 
 ## Solution choisie
-La solution choisie est Asterisk. Étant open source et collaboratif, de nombreuses fonctionnalités ont été ajoutées au fur et à mesure des années. Il comprend donc toute les fonctionnalitées demandées par notre client. D'ailleurs si un jour l'entreprise aurait besoin d'une nouvelle fonctionnalité il y aura de grandes chances qu'elles soient disponible avec Asterisk. Le logiciel est totalement gratuit et très flexible. Asterisk bénéficie aussi d'une grande documentation et d'une communauté relativement active.
+La solution choisie est Asterisk. Étant open source et collaboratif [[4](https://github.com/simonNolf/Admin2/wiki/Analyse-service-VOIP#bibliographie)], de nombreuses fonctionnalités ont été ajoutées au fur et à mesure des années. Il comprend donc toute les fonctionnalitées demandées par notre client. D'ailleurs si un jour l'entreprise aurait besoin d'une nouvelle fonctionnalité il y aura de grandes chances qu'elles soient disponible avec Asterisk. Le logiciel est totalement gratuit et très flexible. Asterisk bénéficie aussi d'une grande documentation et d'une communauté relativement active.[[5](https://github.com/simonNolf/Admin2/wiki/Analyse-service-VOIP#bibliographie)]
 
 ## Étapes de configuration
 
@@ -64,11 +64,12 @@ La solution choisie est Asterisk. Étant open source et collaboratif, de nombreu
 https://github.com/simonNolf/Admin2/wiki/Sch%C3%A9ma-entreprise
 
 ## Bibliographie
-* Comparaison de différents logiciels VOIP : https://www.voipreview.org/business-voip/best-open-source-pbx-software
-* Github SIPfoundry/sipxecs : https://github.com/SIPfoundry/sipxecs
-* Github Asterisk : https://github.com/asterisk/asterisk
-* Pull request Asterisk : https://gerrit.asterisk.org/q/status:open+-is:wip
-* Wikipedia Asterisk : https://fr.wikipedia.org/wiki/Asterisk_(logiciel)
-* Wikipedia 3CX : https://en.wikipedia.org/wiki/3CX
-* Wikipedia Elastix : https://en.wikipedia.org/wiki/Elastix
-* Wikipedia SipXecs : https://en.wikipedia.org/wiki/SipXecs
+* Comparaison de différents logiciels VOIP : https://www.voipreview.org/business-voip/best-open-source-pbx-software [1]
+* Github SIPfoundry/sipxecs : https://github.com/SIPfoundry/sipxecs [2]
+* Github Asterisk : https://github.com/asterisk/asterisk [3]
+* Pull request Asterisk : https://gerrit.asterisk.org/q/status:open+-is:wip [4]
+* Wikipedia Asterisk : https://fr.wikipedia.org/wiki/Asterisk_(logiciel) [5]
+* Wikipedia 3CX : https://en.wikipedia.org/wiki/3CX [6]
+* Wikipedia Elastix : https://en.wikipedia.org/wiki/Elastix [7]
+* Wikipedia SipXecs : https://en.wikipedia.org/wiki/SipXecs [8]
+* Recherche configuration Asterisk : https://duckduckgo.com/?q=asterisk+ipbx+configure&t=newext&atb=v318-1&ia=web [9]
