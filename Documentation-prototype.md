@@ -35,7 +35,9 @@ On peut vérifier que le docker est bien lancé avec `docker ps`.
 
 ## Organisation du groupe
 
-Pour l'organisation on a utiliser discord pour se mettre au courant des avancées de chacun et s'entraider au cas où l'un d'entre nous était bloqué. Au niveau des améliorations de l'organisation du groupe
+Pour l'organisation on a utiliser discord pour se mettre au courant des avancées de chacun et s'entraider au cas où l'un d'entre nous était bloqué. On a chacun mis en place un plan de travail prévoyant quand on compte terminer les étapes du projet.
+
+Pour améliorer l'organisation du groupe on aurait dû mieux respecter le plan de travail et en cas de retard prévoir une seconde dead-line.
 
 
 https://www.linuxtechi.com/upgrade-ubuntu-20-04-to-ubuntu-22-04/
