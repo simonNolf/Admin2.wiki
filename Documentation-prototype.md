@@ -40,4 +40,5 @@ Pour l'organisation on a utiliser discord pour se mettre au courant des avancée
 Pour améliorer l'organisation du groupe on aurait dû mieux respecter le plan de travail et en cas de retard prévoir une seconde dead-line.
 
 
-https://www.linuxtechi.com/upgrade-ubuntu-20-04-to-ubuntu-22-04/
+## Bibliographie
+* Comment mettre à jour Ubuntu : https://www.linuxtechi.com/upgrade-ubuntu-20-04-to-ubuntu-22-04/
