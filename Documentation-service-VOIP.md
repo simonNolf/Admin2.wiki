@@ -24,7 +24,7 @@ _Identifiant []_
 
 Lors de l'ajout d'un utilisateur:
 * il faut aller dans le fichier sip.conf pour définit cet utilisateur avec les différents attribut qui lui sont nécessaire selon ces besoins, voir ci-dessus. Il faut également.
-* Il faut aller dans le fichier extensions.conf, précider pour cet utilisateur les actions qui seront effectuées
+* Il faut aller dans le fichier extensions.conf, préciser pour cet utilisateur les actions qui seront effectuées
 ## Extensions - extensions.sip
 
 `; --- extension---`<br>
