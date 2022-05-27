@@ -23,9 +23,33 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 **2. Dans ce même fichier nous allons ajouter ces trois lignes afin d'activer DNSsec.**
 
 > `dnssec-enable yes;`<br>
->  `dnssec-validation yes;`<br>
-> `dnssec-lookaside auto;`
+> `dnssec-validation yes;`<br>
 
+3. Génération des clé KSK et ZSK dans un fichier /etc/bind/keys/
+> `mkdir /etc/bind/keys` si le dossier n'existe pas
+> `dnssec-keygen -f KSK -a RSASHA256 -b 2048 -n ZONE m1-3.ephec-ti.be`<br>
+> `dnssec-keygen -a RSASHA256 -b 2048 -n ZONE m1-3.ephec-ti.be`<br>
+> Renommer les fichier selon la convention de nommage "l2-2.ephec-ti.be.ksk.key"
+
+4. Dans le fichier de zone db.l2-2.ephec-ti.be, ajouter les lignes suivantes:
+
+> `$INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.zsk.key" ;`<br>
+> `$INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.ksk.key" ;`<br>
+
+5. Signer la zone, dans le répertoire /etc/bind/ exécuter la commande suivante:
+
+`dnssec-signzone -e20221020030000 -t -g -k ./l2-2.ephec-ti.be.ksk.key -o l2-2.ephec-ti.be ../db.l2-2.ephec-ti.be ./l2-2.ephec-ti.be.zsk.key`
+
+6. Dans le fichier named.conf.local faire pointer le fichier signer
+
+> `file "/etc/bind/db.l2-2.ephec-ti.be.signed";`
+
+7. relancer le service
+
+> `systemctl restart bind9.service`
+
+8. Vérification avec supertool
+[https://mxtoolbox.com/SuperTool.aspx](https://mxtoolbox.com/SuperTool.aspx)
 
 # Sources
 * https://www.imperva.com/learn/application-security/dns-spoofing/ [1]
