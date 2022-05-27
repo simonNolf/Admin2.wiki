@@ -22,27 +22,16 @@ _Identifiant []_
 `secret=xxxxxxxxx `-> Mot de passe de l'utilisateur [2]<br>
 `callerid="id"` -> "informations d'identification de l'appelant" [2]<br>
 
-Ajoute, modifier, supprimer ces lignes permettra d'ajouter modifier ou supprimer un utilisateur.
-
+Lors de l'ajout d'un utilisateur:
+* il faut aller dans le fichier sip.conf pour définit cet utilisateur avec les différents attribut qui lui sont nécessaire selon ces besoins, voir ci-dessus. Il faut également.
+* Il faut aller dans le fichier extensions.conf, précider pour cet utilisateur les actions qui seront effectuées
 ## Extensions - extensions.sip
-
-Pour ajouter, modifier, supprimer une extension, il faut aller effectuer des modifications sur le code ci-dessous
 
 `; --- extension---`<br>
 `[NomExtension]` <br>
-`exten => 150,1,Answer`  ;--- Définit le numéro de l'extension, <br>
-`same => n,Dial(SIP/${EXTEN},15)     ;Dial(type/identifier, timeout, options) <br>
-`same => n,VoiceMail(${EXTEN}@comptabilitevm)`<br>
-`same => n,Hangup`<br>
-
-`; --- comptabilite access voicemail` <br>
-`exten => *150,1,VoiceMailMain(150@comptabilitevm);checkvoicemail`<br>
-`same => n,Hangup` <br>
-
-`;--- allow other extensions ` -> Permet d'autoriser d'autres extensions à joindre celle ci-dessus <br>
-`exten => 50,1,Goto(secretariat,${EXTEN},1)**` <br>
-`exten => 100,1,Goto(directeur,${EXTEN},1)**` <br>
-`exten => 200,1,Goto(atelier,${EXTEN},1)` <br>
+`exten => 150,1,Answer`=> Pour décrocher, <br>
+`exten=> n,Dial(SIP/<utilisateur>,<numéro de poste>)`=> permet le transfert d'un appel <br>
+`exten=> n,Hangup`=> Permet de terminer l'appel<br>
 
 # Maintenance du service
 `apt-get update && upgrade` Mettre à jour le serveur contenant le service <br>
@@ -51,19 +40,30 @@ Pour ajouter, modifier, supprimer une extension, il faut aller effectuer des mod
 `service asterisk stop` Arrêter le service <br>
 `sip reload` relancer le service <br>
 `asterisk -r` Se connecter à la console asterisk <br>
-`sip show peers` Lister les entités existante dans le service [3] <br>
+`sip show peers` Lister les entités existantes dans le service [3] <br>
 `core show channels` Voir les communications en cours [3] <br>
 `astérisque -vvvc` Permet de diagnostiquer les problèmes au démarrage du service [4]  <br>
 
-# TroubleShouting  _a retravailler_
+# TroubleShouting 
 ## Troubleshooting des applications SIP [5]
-* Vérifier les ports d'écoute dans la configuration _préciser_
-* Utilisez `netstat -an` pour voir les ports d'écoute.
-* Vérifiez si les hôtes virtuels sont définis _c'st quoi un hote virtuel_
-* Vérifiez si des alias d'hôte sont définis. 
+* Vérifier les logs:
+   * `/var/log/asterisk` contient tout les logs
+   * `/var/log/asterisk/cdr-csv` contient les logs des erreurs rencontré
+* Utilisez `netstat -an` pour voir les ports d'écoute et vérifier si ces ports sont ouvert sur le serveur `netstat -plnut`.
+* Vérifier les utilisateur connecter grâce à la commande `asterisk -rx 'sip show peers'`. Cette commande donnes les informations suivantes
+   * le poste des utilisateurs
+   * l'adresse IP des utilisateurs
+   * L'état de l'utilisateur (si il est en communication ou non) 
+   * La latence
+* La commande `asterisk -rx core show channels` permet d'obtenir les informations suivantes sur les appels en cours
+   * Qui est l'appelant
+   * qui est l'appelé
+   * Le nombre d'appel en cours
+   * Le nombre d'appel qui a été effectué depuis que le service est UP
+* La commande `asterisk -rx sip show channelstats` permet de savoir le nombre de paquets envoyés/reçus ainsi que le taux de pertes
 
-## Troubleshooting des paquets rejetés [5] _parler des logs_
-Lors d'un échange, il arrive que le serveur SIP rejette des paquets. En voici les raisons: <br>
+## Troubleshooting des paquets rejetés [5] 
+Lors d'un échange, il arrive que le serveur SIP rejette des paquets en indiquant un message d'erreur. En voici les raisons: <br>
 * `Overloaded `- Le conteneur SIP est surchargé ou le serveur proxy SIP rejette des paquets car il approche d'une condition de surcharge.
 * `InvalidPartitionID `– L'ID de partition n'est pas valide.
 * `AppServerNotAvailable `– Un serveur d'applications n'est pas disponible pour traiter les paquets.
