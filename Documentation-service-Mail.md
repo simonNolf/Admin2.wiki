@@ -40,7 +40,7 @@ Les fichiers de configurations pour dovecot se trouve dans le répertoire /DMZ/m
 # TroubleShooting
 
 Que ce soit pour postfix ou dovecot, un fichier reprenant la totalité des logs existe pour chacun des deux services.<br>
-Pour lire le fichier nous allons souvent utiliser "tail /var/log/mail.info" afin de seulement les 10 dernières entrées du fichier de logs. Question de lisibilité.
+Pour lire le fichier nous allons souvent utiliser "tail /var/log/mail.info" afin d'afficher seulement les 10 dernières entrées du fichier de logs. Question de lisibilité.
 
 ## Postfix
 Fichier logs = /var/log/mail.info
@@ -48,7 +48,26 @@ Fichier logs = /var/log/mail.info
 ## Dovecot
 Fichier logs = /var/log/dovecot.log
 
+En plus de ces fichiers logs, nous pouvons utiliser les commandes suivantes:
+* Vérifier le statut du service: <br>
+> `sudo service nom_service status`
 
+* Vérifier l'existence du sous domaine: <br>
+> `dig smtp.l2-2.ephec-ti.be` <br>
+> `dig mail.l2-2.ephec-ti.be` <br>
+
+* Vérifier les connexions SMTP dans le container: <br>
+> `sudo docker exec -it <nom_container> bash` <br>
+> `netstat -atn | grep 25`
+
+* Vérifier les options de configuration de Dovecot dans le container: <br>
+> `sudo docker exec -it <nom_container> bash` <br>
+> `dovecot -a ` <br>
+> `dovecot -n` 
+
+* Vérification de la liste d'attente de mails envoyé dans le container: <br>
+> `sudo docker exec -it <nom_container> bash`
+> `mailq`
 
 ## Erreur fréquente
 * Mailq indique `connect to alt2.gmail-smtp-in.l.google.com[2404:6800:4003:c01::1a]:25: Network is unreachable` <br><br>
