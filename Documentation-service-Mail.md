@@ -42,11 +42,8 @@ Les fichiers de configurations pour dovecot se trouve dans le répertoire /DMZ/m
 Que ce soit pour postfix ou dovecot, un fichier reprenant la totalité des logs existe pour chacun des deux services.<br>
 Pour lire le fichier nous allons souvent utiliser "tail /var/log/mail.info" afin d'afficher seulement les 10 dernières entrées du fichier de logs. Question de lisibilité.
 
-## Postfix
-Fichier logs = /var/log/mail.info
-
-## Dovecot
-Fichier logs = /var/log/dovecot.log
+* Logs Postfix: /var/log/mail.info
+* Logs Dovecot: /var/log/dovecot.log
 
 En plus de ces fichiers logs, nous pouvons utiliser les commandes suivantes:
 * Vérifier le statut du service: <br>
