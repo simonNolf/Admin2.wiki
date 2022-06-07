@@ -32,15 +32,18 @@ tout ce qui est en rapport avec le DNS interne
 ## Maintenance
 ### Mettre à jour les différents services
 installer : 
-``
-relancer le service 
-``
-commande poour lancer 
-* ``
-* ``
-mettre à jour le service : 
-1. arrêter le service
-2. mettre a jour les paquets (`apt-get update`, `apt-get upgrade`)
+`apt-get install <nom_du_service>`
+mettre à jour : 
+`service <nom_du_service> stop`
+`apt-get update`
+`apt-get upgrade`
+`service <nom_du_service> start`
 
-## Ajout d'un quelconque service
+## TroubleShooting
+
+tester la connexion au SOA interne au moyen d'un ping depuis l’intérieur et depuis l'extérieur
+
+si accessible que de l’intérieur: OK
+
+
 
