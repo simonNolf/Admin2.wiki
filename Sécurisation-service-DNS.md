@@ -27,8 +27,8 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 
 3. Génération des clé KSK et ZSK dans un fichier /etc/bind/keys/
 > `mkdir /etc/bind/keys` si le dossier n'existe pas <br>
-> `dnssec-keygen -f KSK -a RSASHA256 -b 2048 -n ZONE m1-3.ephec-ti.be`<br>
-> `dnssec-keygen -a RSASHA256 -b 2048 -n ZONE m1-3.ephec-ti.be`<br>
+> `dnssec-keygen -f KSK -a RSASHA256 -b 2048 -n ZONE l2-2.ephec-ti.be`<br>
+> `dnssec-keygen -a RSASHA256 -b 2048 -n ZONE l2-2.ephec-ti.be`<br>
 > Renommer les fichier selon la convention de nommage "l2-2.ephec-ti.be.ksk.key"
 
 4. Dans le fichier de zone db.l2-2.ephec-ti.be, ajouter les lignes suivantes:
