@@ -26,6 +26,17 @@ Les fichiers de configurations pour dovecot se trouve dans le répertoire /DMZ/m
 * Mise à jour de la base de données: <br>
 > `sudo apt update mariadb-serveur`
 
+## Ajout d'un utilisateur
+* Insertion d'un nouvel utilisateur dans le fichier user.sql: <br>
+> `INSERT INTO 'mailbox'.'users' ('id', 'username', 'password' , 'domain',  'foldermail')` <br>
+` VALUES ('3', 'exemple@l2-2.ephec-ti.be',ENCRYPT('value ', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16))),'l2-2.ephec-ti.be',   'l2-2.ephec-ti.be/exemple/');`
+   * Le code `ENCRYPT('value ', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16)))` équivaut à une génération aléatoire de mot de passe chiffré.
+
+## Départ d'un utilisateur
+* Suppression de l'utilisateur dans le fichier user.sql: <br>
+> `DELETE FROM 'mailbox'.'users'` <br>
+> `WHERE username=exemple@l2-2.ephec-ti.be`
+
 # TroubleShooting
 
 Que ce soit pour postfix ou dovecot, un fichier reprenant la totalité des logs existe pour chacun des deux services.<br>
