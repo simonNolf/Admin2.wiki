@@ -79,7 +79,7 @@ Lors d'un échange, il arrive que le serveur SIP rejette des paquets en indiquan
 * Le service semble tourner mais il est impossible de s'y connecter.
    * Vérifier que le serveur DNS est toujours actif et que la configuration pour la VoIP y est correcte 
 * Le softphone est connecté, mais il est impossible d'appelé
-   * Vérifié que le contexte de l'utilisateur correspond à celui de la redirection.
+   * Vérifier que le contexte de l'utilisateur correspond à celui de la redirection.
 
 # Sources
 * https://www.voip-info.org/asterisk-sip-type/ [1]
