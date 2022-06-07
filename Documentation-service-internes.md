@@ -24,8 +24,11 @@ définit les fichiers publics et protégés
 tout ce qui est en rapport avec le DNS interne
 
 ### [user](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user)
- * [atelier](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user/atelier) permet de créer l'utilisateur atelier
- * [atelier](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user/atelier) permet de créer l'utilisateur atelier
+ * [atelier](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user/atelier) : permet de créer l'utilisateur atelier
+ * [commerciaux](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user/commerciaux) : permet de créer l'utilisateur commerciaux
+ * [compta](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user/compta) : permet de créer l'utilisateur compta
+ * [direction](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user/direction) : permet de créer l'utilisateur direction
+ * [secretariat](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user/secretariat) : permet de créer l'utilisateur secretariat
 ## Maintenance
 ### Mettre à jour les différents services
 installer : 
