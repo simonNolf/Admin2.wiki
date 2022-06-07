@@ -33,8 +33,8 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 
 4. Dans le fichier de zone db.l2-2.ephec-ti.be, ajouter les lignes suivantes:
 
-> `$INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.zsk.key" ;`<br>
-> `$INCLUDE "/etc/bind/keys/m1-3.ephec-ti.be.ksk.key" ;`<br>
+> `$INCLUDE "/etc/bind/keys/l2-2.ephec-ti.be.zsk.key" ;`<br>
+> `$INCLUDE "/etc/bind/keys/l2-2.ephec-ti.be.ksk.key" ;`<br>
 
 5. Signer la zone, dans le répertoire /etc/bind/ exécuter la commande suivante:
 
