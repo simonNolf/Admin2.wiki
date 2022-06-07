@@ -70,6 +70,16 @@ Lors d'un échange, il arrive que le serveur SIP rejette des paquets en indiquan
 * `NotCompliant `- Le message SIP n'est pas conforme au protocole SIP.
 * `ConnectionLost: (Inbound/Outbound)` - Une connexion réseau a été perdue ou la route réseau n'est pas valide.
 
+# Erreurs Fréquentes:
+* Le service n'est pas joignable car le port 560 n'est pas ouvert.
+   * Le port 5060 doit être ouvert en TCP et en UDP dès la création du container
+* Conflit d'adressage
+   * Chaque utilisateur doit avoir une adresse SIP unique à l'intérieur du réseau. 
+   * Il est possible de retirer les adresses non utilisées dans les softphone de l'entreprise afin de ne pas avoir de conflit.
+* Le service semble tourner mais il est impossible de s'y connecter.
+   * Vérifier que le serveur DNS est toujours actif et que la configuration pour la VoIP y est correcte 
+* Le softphone est connecté, mais il est impossible d'appelé
+   * Vérifié que le contexte de l'utilisateur correspond à celui de la redirection.
 
 # Sources
 * https://www.voip-info.org/asterisk-sip-type/ [1]
