@@ -11,6 +11,10 @@ Les fichiers de configurations pour dovecot se trouve dans le répertoire /DMZ/m
 * ./dovecot/10-auth.conf contient les configurations d'authentification au service.
 * ./dovecot/dovecot-sql.conf.ext contient la configurations permettant la connexion à une base de données.
 
+La base de données dans le répertoire /DMZ/mail/db
+* ./db.sql contient le scripts de création de la table user
+* ./user.sql contient les scripts d'ajout, de suppression d'utilisateur
+
 
 # Maintenance 
 ## Mise à jour des services
