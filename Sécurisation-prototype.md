@@ -89,6 +89,8 @@ UFW (Uncomplicated Firewall) est l'interface de gestion de firewall de base de L
 
 ![image](https://user-images.githubusercontent.com/55548308/172630377-9d253881-8d11-4149-8b40-c08e7a68ab4c.png)
 
+# Gestion des secrets
+Aucune clé ni aucun mot de passe n'est publié sur notre repository GitHub. Chaque élève connait ses identifiants et a généré une paire de clé pour la connexion par clé ssh.
 
 # Sources
 * DDoS : définition, spécificités et protection. (n.d.). OVHcloud. [https://www.ovhcloud.com/fr/security/anti-ddos/ddos-definition/#:~:text=Une%20attaque%20par%20déni%20de,la%20concurrence%20ou%20le%20profit.](https://www.ovhcloud.com/fr/security/anti-ddos/ddos-definition/#:~:text=Une%20attaque%20par%20d%C3%A9ni%20de,la%20concurrence%20ou%20le%20profit.) [1]
