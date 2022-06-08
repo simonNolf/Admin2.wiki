@@ -105,4 +105,4 @@ Aucune clé ni aucun mot de passe n'est publié sur notre repository GitHub. Cha
 
 * fail2ban [Wiki ubuntu-fr]. (n.d.). accueil [Wiki ubuntu-fr]. https://doc.ubuntu-fr.org/fail2ban [6]
 
-* ufw [Wiki ubuntu-fr]. (n.d.). accueil [Wiki ubuntu-fr]. https://doc.ubuntu-fr.org/ufw [8]
+* ufw [Wiki ubuntu-fr]. (n.d.). accueil [Wiki ubuntu-fr]. https://doc.ubuntu-fr.org/ufw [7]
