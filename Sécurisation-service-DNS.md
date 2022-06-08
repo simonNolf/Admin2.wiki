@@ -52,6 +52,9 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 
 [https://mxtoolbox.com/SuperTool.aspx](https://mxtoolbox.com/SuperTool.aspx)
 
+![FHKCfpVOCS](https://user-images.githubusercontent.com/55548308/172600756-e84a8eb6-9b05-43d9-b12b-802fd672364b.png)
+
+
 # Sources
 * https://www.imperva.com/learn/application-security/dns-spoofing/ [1]
 * https://le-guide-du-secops.fr/2020/04/28/attaque-dns-spoofing-theorie-et-mise-en-pratique/ [2]
