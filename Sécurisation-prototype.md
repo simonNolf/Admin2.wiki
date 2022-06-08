@@ -34,7 +34,21 @@ SSH est un protocole de communication qui permet d'accéder à une machine dista
 Etant donné que le niveau de sécurité de cette méthode d'authentification est meilleur que l'authentification par mot de passe, cette solution a été mise en place.
 Une méthode d'authentification par clé SSH a été mise en place. Le port d'écoute par défaut de SSH (22) a été changé 
 ### Configuration
-**Insérer la config de SSH et changement de ports**
+* Générer une paire de clé ssh sur sa propre machine
+  * `ssh-keygen`
+
+* Copier sa clé publique sur le(s) VPS
+  * `ssh-copy-id -i ~/.ssh/id_rsa.pub <user>@<ipVPS>`
+
+* Se connecté par ssh sur le VPS
+  * `ssh <user>@<ipVPS:port>`
+
+* Désactivation de l'authentification par mot de passe dans le fichier /etc/ssh/sshd_config
+  * Dans la ligne correspondante, faire le changement ci-dessous
+  * `PasswordAuthentication no` 
+
+* Redémarrage du service ssh
+  * `sudo service sshd restart`
 
 ## Fail2Ban [6]
 Fail2Ban est un service Linux qui analyse les logs afin de bannir les adresses IP qui provoque des échecs de mots de passe au tout autre comportement malveillant. Lorsqu'une telle machine est détectée, le service créé une règle de blocage sur le firewall iptables, ipset, shorewall ou ufw. <br>
