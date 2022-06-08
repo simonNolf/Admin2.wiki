@@ -7,7 +7,11 @@ La répartition dans nos VPS est celle-ci :
 * VPS Simon N. : Zone Interne
 
 # Transposition du prototype dans la réalité
-Pour transposer les services dans un réseau réel, on lancerai les docker sur des serveurs séparés. Les serveur de la DMZ seraient relié au routeur de l'entreprise, Les serveurs de la Trusted Zone seraient relié au firewall de même que le réseau client. Le firewall bloquerait toute tentative d'intrusion de l'extérieur, seule la DMZ serait accéssible. Pour que les configurations soient transposable à la réalité il faut juste changé les adresses IP indiquées.
+Dans la réalité, les serveur de la DMZ seraient relié au routeur de l'entreprise, Les serveurs de la Trusted Zone seraient relié au firewall de même que le réseau client. Le firewall bloquerait toute tentative d'intrusion de l'extérieur, seule la DMZ serait accéssible.
+
+Étant donné que l'entreprise ne veut pas utiliser docker pour la mise en fonction de ses services, on peut imaginer plusieurs solution pour les mettre en place. Soit via des serveurs séparé pour chaque service permettant une meilleur indépendance entre les services. Soit par l'achat d'un serveur puissant permettant de lancer tous les services sur un même OS (pas propre) ou le subdivisé en machine virtuelle par service via proxmox, permettant un monitoring intégré des services et un coût de maintenance matériel moins élevé sur la durée.
+
+Pour que les configurations soient transposable à la réalité il faudrait à priori juste changé les adresses IP indiquées.
 
 Pour ce qui est de la limitation des choix posés par le prototypage nous n'en avons pas trouvé.
 
