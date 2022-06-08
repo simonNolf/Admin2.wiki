@@ -9,7 +9,7 @@ La répartition dans nos VPS est celle-ci :
 # Transposition du prototype dans la réalité
 Dans la réalité, les serveur de la DMZ seraient relié au routeur de l'entreprise, Les serveurs de la Trusted Zone seraient relié au firewall de même que le réseau client. Le firewall bloquerait toute tentative d'intrusion de l'extérieur, seule la DMZ serait accéssible.
 
-Étant donné que l'entreprise ne veut pas utiliser docker pour la mise en fonction de ses services, on peut imaginer plusieurs solution pour les mettre en place. Soit via des serveurs séparé pour chaque service permettant une meilleur indépendance entre les services. Soit par l'achat d'un serveur puissant permettant de lancer tous les services sur un même OS (pas propre) ou le subdivisé en machine virtuelle par service via proxmox, permettant un monitoring intégré des services et un coût de maintenance matériel moins élevé sur la durée.
+Étant donné que l'entreprise ne veut pas utiliser docker pour la mise en fonction de ses services, on peut imaginer plusieurs solution pour les mettre en place. Soit via des serveurs séparés pour chaque service permettant une meilleure indépendance entre les services. Soit par l'achat d'un serveur puissant permettant de lancer tous les services sur un même OS (pas propre) ou le subdiviser en machine virtuelle par service via proxmox, permettant un monitoring intégré des services et un coût de maintenance matérielle moins élevé sur la durée.
 
 Pour que les configurations soient transposable à la réalité il faudrait à priori juste changé les adresses IP indiquées.
 
