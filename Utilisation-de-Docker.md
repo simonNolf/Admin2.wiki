@@ -52,6 +52,20 @@ Le fichier Dockerfile va contenir les différentes instructions qui doivent êtr
    * Cette commande va renvoyer les logs du container
    * Particulièrement utile pour déterminer les raisons pour lesquelles un container ne démarre pas correctement.
 
+* `Docker inspect nomContainer`
+   * Cette commande fourni des informations détaillées sur un objet Docker (container - network - volume).
+
+# Exemple de service mis sous Docker
+Voici l'exemple du contenu d'un Dockerfile que j'ai créé afin de mettre un place un serveur web avec apache2.
+
+![image](https://user-images.githubusercontent.com/55548308/172624847-e56f0a3e-c4b2-492a-929d-134235670302.png)
+
+On peut voir sur l'image ci-dessous que le container est bien lancé pour le serveur WEB.
+
+![image](https://user-images.githubusercontent.com/55548308/172625177-934da3fa-4c8e-4792-877a-3afe2b861470.png)
+
+
+
 # Sources
 * Les bénéfices de Docker. (n.d.). Versusmind. [https://versusmind.eu/blog/les-benefices-de-docker#:~:text=Docker%20à%20l'avantage%20d,le%20déploiement%20de%20ses%20applications.](https://versusmind.eu/blog/les-benefices-de-docker#:~:text=Docker%20%C3%A0%20l'avantage%20d,le%20d%C3%A9ploiement%20de%20ses%20applications.) [1]
 
