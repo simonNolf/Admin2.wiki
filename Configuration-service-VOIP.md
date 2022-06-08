@@ -13,8 +13,10 @@ Le fichier `voicemail.conf` quand à lui contient les informations sur la config
 ce qui fonctionne : 
 * les appels de tout le monde vers tout le monde
 * l'installation d'asterisk
-* l'appel a sa boite vocale
+* l'appel d'un utilisateur à sa boite vocale
+
 ce qui ne fonctionne pas : 
-* la redirection des appele pour le directeur vers la secretaire
+
+* la redirection des appels pour le directeur vers la secrétaire.
 
 
