@@ -71,5 +71,5 @@ On peut voir sur l'image ci-dessous que le container est bien lancé pour le ser
 
 * Dockerfile Explained with Examples of all Instructions. (n.d.). Learnitguide.net. https://www.learnitguide.net/2018/06/dockerfile-explained-with-examples.html [2]
 
-* docker run. (n.d.). Docker Documentation. https://docs.docker.com/engine/reference/commandline/run/
+* docker run. (n.d.). Docker Documentation. https://docs.docker.com/engine/reference/commandline/run/ [3]
 
