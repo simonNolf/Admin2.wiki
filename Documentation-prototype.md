@@ -78,7 +78,7 @@ On peut vérifier que le docker est bien lancé avec `docker ps` et l'état des 
 
 Pour l'organisation on a utiliser discord pour se mettre au courant des avancées de chacun et s'entraider au cas où l'un d'entre nous était bloqué. On a chacun mis en place un plan de travail prévoyant quand chaque étape du projet allait être terminée permettant que chacun ait toujours du travail sans bloquer les autres. On peut retrouver la répartition du travail ici https://github.com/simonNolf/Admin2/wiki. On voit que toutes les sécurisations ce font bien après les dates de finition des configurations.
 
-Pour améliorer l'organisation du groupe on aurait dû mieux respecter le plan de travail et en cas de retard prévoir une seconde dead-line pour nous motiver à avancer et éviter de trainer.
+Pour améliorer l'organisation du groupe on aurait dû mieux respecter le plan de travail et en cas de retard prévoir une seconde dead-line pour nous motiver à avancer et éviter de trainer. On aurait aussi dû se faire des comptes rendus plus souvent en dehors des cours.
 
 
 ## Bibliographie
