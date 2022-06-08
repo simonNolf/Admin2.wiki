@@ -41,13 +41,35 @@ Fail2Ban est un service Linux qui analyse les logs afin de bannir les adresses I
 De ce fait FailT2ban permet d'augmenter le niveau de sécurité et de protéger le serveur en cas d'attaque brute force ou par déni de service. C'est pourquoi il a été mis en place.
 
 ### Configuration
-**Insérer la configuration**
+Afin de mettre en place Fail2ban, nous devons exécuter les commande suivantes sur chaque VPS.
+
+* Installation fail2ban
+  * `apt install fail2ban`
+
+* Lancement du service
+  * `systemctl start fail2ban`
+
+* Vérification de l'état du service
+  * `systemctl status fail2ban`
+
+![image](https://user-images.githubusercontent.com/55548308/172630008-5ba9ec7e-55a8-4dfe-a40c-94c6ddcb3721.png)
 
 ## UFW [7]
 UFW (Uncomplicated Firewall) est l'interface de gestion de firewall de base de Linux. Ce service permet de masquer la complexité des technologies de filtrage de paquets telles que iptables et nftables. 
 
 ### Configuration
-**Insérer la configuration**
+
+* Installation ufw
+  * `apt install ufw`
+
+* Lancement du service
+  * `systemctl start ufw`
+
+* Vérification de l'état du service
+  * `systemctl status ufw`
+
+![image](https://user-images.githubusercontent.com/55548308/172630377-9d253881-8d11-4149-8b40-c08e7a68ab4c.png)
+
 
 # Sources
 * DDoS : définition, spécificités et protection. (n.d.). OVHcloud. [https://www.ovhcloud.com/fr/security/anti-ddos/ddos-definition/#:~:text=Une%20attaque%20par%20déni%20de,la%20concurrence%20ou%20le%20profit.](https://www.ovhcloud.com/fr/security/anti-ddos/ddos-definition/#:~:text=Une%20attaque%20par%20d%C3%A9ni%20de,la%20concurrence%20ou%20le%20profit.) [1]
