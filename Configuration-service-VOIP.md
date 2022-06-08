@@ -9,3 +9,12 @@ Les informations se trouvant dans `sip.conf`concernent les informations de base 
 Ce contexte se trouve dans le fichier `extensions.conf` ainsi que tout le plan de numérotation.
 Le fichier `voicemail.conf` quand à lui contient les informations sur la configuration ainsi que les boites mail utilisateurs.
 
+## états actuels des configurations
+ce qui fonctionne : 
+* les appels de tout le monde vers tout le monde
+* l'installation d'asterisk
+* l'appel a sa boite vocale
+ce qui ne fonctionne pas : 
+* la redirection des appele pour le directeur vers la secretaire
+
+
