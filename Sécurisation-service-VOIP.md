@@ -57,7 +57,9 @@ configurer fail2ban
 permet de sécuriser le flux sip
 
 `sudo apt-get install srtp-utils` installe openssl
+
 créer les clés pour le serveur asterisk
+
 configurer les paramètres
 
 
