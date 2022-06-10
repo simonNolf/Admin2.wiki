@@ -16,24 +16,24 @@ en général :
 * test du réseau pour la sécurité
 * crypter les données
 
-*DDOS* 
+**DDOS**
 
 mise en place d'une connexion internet distincte. Changer le port par défaut peux aussi être envisageable.
 
-*SPIT*
+**SPIT**
 
 implémnter un pare-feu
 
-*Man In The Middle*
+**Man In The Middle**
 
 * éviter les services non sécurisé et les wifi publics
 * crypter de manière forte les point d'accès
 
-*vishing*
+**vishing**
 
 * ne pas donner les informationsde connexion par téléphone
 
-*écoutes*
+**écoutes**
 
 * utiliser un protocole de cryptage(SRTP)
 * sécuriser le traffic au moyen de TLS
@@ -56,10 +56,13 @@ configurer fail2ban
 ### TLS 
 permet de sécuriser le flux sip
 
-`sudo apt-get install openssl` installe openssl
+`sudo apt-get install srtp-utils` installe openssl
 créer les clés pour le serveur asterisk
 configurer les paramètres
 
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
 
+le cryptage des fluxs SIP et RTP ne fonctionne pas car on ne sait pas installer le package.
+
+![image](https://user-images.githubusercontent.com/63592563/173084181-38fc10df-9bb0-4b39-9e03-e79daebdd804.png)
