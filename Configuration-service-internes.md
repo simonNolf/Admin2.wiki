@@ -35,7 +35,7 @@ Résultats attendus:
 * `lynx www.l2-2.ephec-ti.be`
 ![image](https://user-images.githubusercontent.com/55548308/173192132-c3b13c64-d1a4-47f5-aefb-5ff1547e220c.png)
 
-* `lynx 192.168.0.3` ou `lynx intranet.woodytoys`
+* `lynx 192.168.0.3`
 ![image](https://user-images.githubusercontent.com/55548308/173192205-1ef8f48c-18df-4d9d-8cce-01783ab1d796.png)
 
 
