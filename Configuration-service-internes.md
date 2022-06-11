@@ -38,4 +38,8 @@ Résultats attendus:
 * `lynx 192.168.0.3`
 ![image](https://user-images.githubusercontent.com/55548308/173192205-1ef8f48c-18df-4d9d-8cce-01783ab1d796.png)
 
+## Accès à Samba
 
+* `smbclient \\192.168.0.4\shared -U root`
+
+![image](https://user-images.githubusercontent.com/55548308/173194896-381c1a62-90f2-4036-8ed3-278bdb645c51.png)
