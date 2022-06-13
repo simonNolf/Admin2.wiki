@@ -14,6 +14,16 @@
 * utiliser SPF(euthentifiction mail), DKIM(authentification du nom de domaine) et DMARK(informer les autres domaines de la politique d'authentifications des messages).
 
 ## Choix des contre-mesures et justification.
+Pour le SPAM, nous allons utiliser Spamassassin.
+Pour le reste, nous allons utiliser SPF, DKIM et DMARK qui permettent de tout faire.
+
+Pour installer Spamassassin, il suffit d'ajouter dans le Dockerfile 
+```
+RUN apt-get install spamassassin spamc -y
+RUN groupadd spamd
+RUN useradd -g spamd -s /usr/sbin/nologin -d /var/log/spamassassin -m spamd
+COPY spammassassin/spamassassin /etc/default/spamassassin
+```
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
 
