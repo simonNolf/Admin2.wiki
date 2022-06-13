@@ -24,6 +24,13 @@ RUN groupadd spamd
 RUN useradd -g spamd -s /usr/sbin/nologin -d /var/log/spamassassin -m spamd
 COPY spammassassin/spamassassin /etc/default/spamassassin
 ```
+Pour DKIM 
+```
+RUN apt-get install opendkim opendkim-tools -y
+RUN mkdir /etc/opendkim
+RUN opendkim-genkey -s dkimkey -d l2-2.ephec-ti.be
+RUN chown opendkim:opendkim dkimkey.private
+```
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
 
