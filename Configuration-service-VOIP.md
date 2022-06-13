@@ -9,6 +9,41 @@ Les informations se trouvant dans `sip.conf`concernent les informations de base 
 Ce contexte se trouve dans le fichier `extensions.conf` ainsi que tout le plan de numérotation.
 Le fichier `voicemail.conf` quand à lui contient les informations sur la configuration ainsi que les boites mail utilisateurs.
 
+### création des utlisateurs
+dans Users.conf
+
+```
+[123]                          ; Numéro SIP et Template utilisé
+fullname = nom_utilisateur     ; Nom complet de l'utilisateur us
+username = nom_utilisateur     ; Nom d'utilisateur
+secret=mot_de_passe            ; Mot de passe
+mailbox = 123                  ; N° de boîte vocale
+context=test                   ; Contexte de lutilisateur
+```
+
+dans extension.conf
+```
+[test]
+
+exten => 123,1,Dial(SIP/${EXTEN},40)
+exten => 123,2,Voicemail(${EXTEN}@test_vm)
+
+exten => 123,1,Answer()
+exten => 123,2,VoiceMailMain(${CALLERID(num)}@test_vm)
+
+exten => 150,1,Goto(comptabilite-contexte,${EXTEN},1)
+exten => 100,1,Goto(commerciaux-contexte,${EXTEN},1)
+exten => 250,1,Goto(hangar-contexte,${EXTEN},1)
+```
+rajouter dans tout les autres contexte
+`exten => 123,1,Goto(test,${EXTEN},1)`
+
+dans voicemail.conf
+```
+[test_vm]
+123 => code_pin,test
+```
+
 ## états actuels des configurations
 ce qui fonctionne : 
 * les appels de tout le monde vers tout le monde
