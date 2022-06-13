@@ -44,14 +44,24 @@ dans voicemail.conf
 123 => code_pin,test
 ```
 
+SOA_externe pour permettre a tout le monde de se connecter au serveur
+
+```
+sip	IN	A	176.96.231.177;
+_sip._tcp	86400	IN	SRV	10	100	5060	sip
+_sip._udp	86400	IN	SRV	10	100	5060	sip
+```
+
 ## états actuels des configurations
 ce qui fonctionne : 
 * les appels de tout le monde vers tout le monde
 * l'installation d'asterisk
 * l'appel d'un utilisateur à sa boite vocale
+* la redirection des appels vers la secretaire
+
 
 ce qui ne fonctionne pas : 
 
-* la redirection des appels pour le directeur vers la secrétaire.
+* l'appel vers l'extérieur
 
 
