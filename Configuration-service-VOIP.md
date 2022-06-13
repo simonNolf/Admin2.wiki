@@ -4,13 +4,14 @@ Pour la configuration, nous avons décidé de diviser celle-ci en 4 :
 * users.conf
 * extensions.conf
 * voicemail.conf
+
 `sip.conf` et `users.conf` peuvent être fusionné en un seul fichier `sip.conf`. Cependant, pour rendre la compréhension plus simple, nous avons choisis de les séparés.
 Les informations se trouvant dans `sip.conf`concernent les informations de base par rapport au service VOIP. Le fichier `users.conf` comprend toutes les informations relatives a chaque utilisateur, ainsi que le contexte auquel il doit se référer.
 Ce contexte se trouve dans le fichier `extensions.conf` ainsi que tout le plan de numérotation.
 Le fichier `voicemail.conf` quand à lui contient les informations sur la configuration ainsi que les boites mail utilisateurs.
 
 ### création des utlisateurs
-dans Users.conf
+dans `users.conf`
 
 ```
 [123]                          ; Numéro SIP et Template utilisé
@@ -21,7 +22,7 @@ mailbox = 123                  ; N° de boîte vocale
 context=test                   ; Contexte de lutilisateur
 ```
 
-dans extension.conf
+dans `extensions.conf`
 ```
 [test]
 
@@ -38,13 +39,13 @@ exten => 250,1,Goto(hangar-contexte,${EXTEN},1)
 rajouter dans tout les autres contexte
 `exten => 123,1,Goto(test,${EXTEN},1)`
 
-dans voicemail.conf
+dans `voicemail.conf`
 ```
 [test_vm]
 123 => code_pin,test
 ```
 
-SOA_externe pour permettre a tout le monde de se connecter au serveur
+`SOA_externe` pour permettre à tout le monde de se connecter au serveur
 
 ```
 sip	IN	A	176.96.231.177;
