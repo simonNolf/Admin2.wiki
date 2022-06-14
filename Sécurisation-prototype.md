@@ -100,7 +100,7 @@ UFW (Uncomplicated Firewall) est l'interface de gestion de firewall de base de L
 * Installation ufw
   * `apt install ufw`
 
-* Autorisation des connexion ssh
+* Autorisation des connexion ssh (à éditer dans le fichier /etc/default/ufw)
   * `sudo ufw allow ssh`
   * `sudo ufw allow 22`
   * `sudo ufw allow 80 // pour le http`
