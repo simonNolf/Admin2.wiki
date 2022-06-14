@@ -69,7 +69,8 @@ Afin de mettre en place Fail2ban, nous devons exécuter les commande suivantes s
 ![image](https://user-images.githubusercontent.com/55548308/172630008-5ba9ec7e-55a8-4dfe-a40c-94c6ddcb3721.png)
 
 Dans le fichier /etc/fail2ban/jail.conf, il faut ajouter la ligne `enabled=true` afin d'autoriser le service concerné. <br>
-Les services à autoriser sont les services qui tourne sur le serveur même. Si un service tourne sur un des autres serveurs, c'est sur l'autre serveur qu'il faut rajouter les lignes correspondantes. <br>
+Les services à autoriser sont les services qui tournent sur le serveur même. Si un service tourne sur un des autres serveurs, c'est sur l'autre serveur qu'il faut rajouter les lignes correspondantes. <br>
+
 Service à autoriser: 
 
 * SSH <br>
@@ -100,7 +101,7 @@ UFW (Uncomplicated Firewall) est l'interface de gestion de firewall de base de L
 * Installation ufw
   * `apt install ufw`
 
-* Autorisation des connexion ssh (à éditer dans le fichier /etc/default/ufw)
+* Autorisation des connexion ssh 
   * `sudo ufw allow ssh`
   * `sudo ufw allow 22` // SSH
   * `sudo ufw allow 80` //  http
