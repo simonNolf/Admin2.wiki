@@ -102,8 +102,10 @@ UFW (Uncomplicated Firewall) est l'interface de gestion de firewall de base de L
 
 * Autorisation des connexion ssh
   * `sudo ufw allow ssh`
-  * `sudo ufw deny 22`
-  * `sudo ufw allow 2222`
+  * `sudo ufw allow 22`
+  * `sudo ufw allow 80 // pour le http`
+  * `sudo ufw allow 443 // pour le https`
+  * `sudo ufw allow 53 // pour le dns`
 
 * Lancement du service
   * `sudo ufw enable`
