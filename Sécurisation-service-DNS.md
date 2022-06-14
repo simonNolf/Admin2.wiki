@@ -46,13 +46,28 @@ Dans le but de se protéger de plusieurs problèmes de sécurité liés au proto
 
 7. relancer le service
 
-> `systemctl restart bind9.service`
+> `systemctl restart bind9.service` et `service named restart`
 
 8. Vérification avec supertool
 
 [https://mxtoolbox.com/SuperTool.aspx](https://mxtoolbox.com/SuperTool.aspx)
 
 ![FHKCfpVOCS](https://user-images.githubusercontent.com/55548308/172600756-e84a8eb6-9b05-43d9-b12b-802fd672364b.png)
+
+# Debugging DNSSEC
+Le container a été reconstruit et les étapes d'implémentation de dnssec on été refaite. (Les valeurs du SOA ont été corrigées) <br>
+![image](https://user-images.githubusercontent.com/55548308/173547340-95124fe6-a48e-4cf5-82f7-94b5103c3087.png)
+
+Voici les logs après avoir implémenté dnssec: <br>
+![image](https://user-images.githubusercontent.com/55548308/173547446-8acb3537-d536-4ef0-9b62-6421a2bcf5bd.png)
+
+Suite à cette erreur, nous avons trouvé une piste de solution: https://help.directadmin.com/item.php?id=669 <br>
+
+J'ai ajouté les lignes suivantes dans le fichier named.conf.options
+ * `check-names master ignore;`
+ * `check-names slave ignore;`
+ * `check-names response ignore;` <br>
+![image](https://user-images.githubusercontent.com/55548308/173548456-a16a1fe4-6222-4048-90ed-ee6d4a0ad6d3.png)
 
 
 # Sources
