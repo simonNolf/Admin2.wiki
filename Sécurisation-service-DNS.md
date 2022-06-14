@@ -67,7 +67,18 @@ J'ai ajouté les lignes suivantes dans le fichier named.conf.options
  * `check-names master ignore;`
  * `check-names slave ignore;`
  * `check-names response ignore;` <br>
+
 ![image](https://user-images.githubusercontent.com/55548308/173548456-a16a1fe4-6222-4048-90ed-ee6d4a0ad6d3.png)
+
+Ensuite, je redémarre le service: 
+* `service named restart`
+
+Suite à ces modifications dns est activé et les valeurs du SOA <br>
+![image](https://user-images.githubusercontent.com/55548308/173549584-a9cad68c-a004-4979-97cf-4083ec358379.png)
+
+![image](https://user-images.githubusercontent.com/55548308/173549615-7683ea8d-89fc-420c-b6ee-6d4b5934e8b3.png)
+
+
 
 
 # Sources
