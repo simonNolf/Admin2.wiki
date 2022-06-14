@@ -76,7 +76,7 @@ Service à autoriser:
 ![image](https://user-images.githubusercontent.com/55548308/173525815-e5d2b193-5c47-4a2f-9f92-423cf308ac5c.png)
 
 * HTTP: APACHE <br>
-![image](https://user-images.githubusercontent.com/55548308/173526052-edfbb512-b6fd-4ef6-b5f4-dadc78ef5278.png)
+![image](https://user-images.githubusercontent.com/55548308/173526052-edfbb512-b6fd-4ef6-b5f4-dadc78ef5278.png) <br>
 _Attention, nous n'utilisons pas nginx, il ne faut donc pas l'activer_
 
 * POSTFIX <br>
