@@ -68,6 +68,30 @@ Afin de mettre en place Fail2ban, nous devons exécuter les commande suivantes s
 
 ![image](https://user-images.githubusercontent.com/55548308/172630008-5ba9ec7e-55a8-4dfe-a40c-94c6ddcb3721.png)
 
+Dans le fichier /etc/fail2ban/jail.conf, il faut ajouter la ligne `enabled=true` afin d'autoriser le service concerné. <br>
+Les services à autoriser sont les services qui tourne sur le serveur même. Si un service tourne sur un des autres serveurs, c'est sur l'autre serveur qu'il faut rajouter les lignes correspondantes. <br>
+Service à autoriser: 
+
+* SSH <br>
+![image](https://user-images.githubusercontent.com/55548308/173525815-e5d2b193-5c47-4a2f-9f92-423cf308ac5c.png)
+
+* HTTP: APACHE <br>
+![image](https://user-images.githubusercontent.com/55548308/173526052-edfbb512-b6fd-4ef6-b5f4-dadc78ef5278.png)
+_Attention, nous n'utilisons pas nginx, il ne faut donc pas l'activer_
+
+* POSTFIX <br>
+![image](https://user-images.githubusercontent.com/55548308/173526414-27a724a8-fb04-4ae0-b168-5d94ac756cdc.png)
+
+
+* Dovecot: <br>
+![image](https://user-images.githubusercontent.com/55548308/173526795-abef40aa-7409-496e-b525-511cae6869b1.png)
+
+
+* Astérisk: <br>
+![image](https://user-images.githubusercontent.com/55548308/173527026-82a34bfe-8a39-4f65-9c0d-4b26fca1c7cd.png)
+
+
+
 ## UFW [7]
 UFW (Uncomplicated Firewall) est l'interface de gestion de firewall de base de Linux. Ce service permet de masquer la complexité des technologies de filtrage de paquets telles que iptables et nftables. 
 
