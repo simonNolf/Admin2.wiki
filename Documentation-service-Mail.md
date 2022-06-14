@@ -22,13 +22,13 @@ La base de données dans le répertoire /DMZ/mail/db
 > `sudo apt update` <br>
 
 * Mise à jour de Postfix: <br>
-> `sudo apt update -y posfix postfix-mysql` <br>
+> `sudo apt upgrade -y posfix postfix-mysql` <br>
 
 * Mise à jour de Dovecot: <br>
-> `sudo apt update -y dovecot dovecot-core dovecot-imapd dovecot-mysql` 
+> `sudo apt upgrade  -y dovecot dovecot-core dovecot-imapd dovecot-mysql` 
 
 * Mise à jour de la base de données: <br>
-> `sudo apt update mariadb-serveur`
+> `sudo apt upgrade mariadb-serveur`
 
 ## Ajout d'un utilisateur
 * Insertion d'un nouvel utilisateur dans le fichier user.sql: <br>
