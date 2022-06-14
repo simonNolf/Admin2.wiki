@@ -53,6 +53,83 @@ logiciel permetant de détecter les tentatives de connexion répétée dans les 
 `sudo systemctl start fail2ban` lance le logiciel
 configurer fail2ban
 
+dans `etc/fail2ban/jail.conf`
+```
+[DEFAULT]
+bantime = 3600
+findtime = 21600
+maxretry = 3
+backend = auto
+
+...
+
+[asterisk-iptables]
+# if more than 4 attempts are made within 6 hours, ban for 24 hours
+enabled  = true
+filter   = asterisk
+action   = iptables-allports[name=ASTERISK, protocol=all]
+              sendmail[name=ASTERISK, dest=you@yourmail.co.uk, sender=fail2ban@local.local]
+logpath  = /var/log/asterisk/messages
+maxretry = 4
+findtime = 21600
+bantime = 86400
+```
+
+dans `/etc/fail2ban/filter.d/asterisk.conf`
+```
+# Fail2Ban configuration file
+#
+#
+# $Revision: 251 $
+#
+
+[INCLUDES]
+
+# Read common prefixes. If any customizations available -- read them from
+# common.local
+before = common.conf
+
+
+[Definition]
+
+#_daemon = asterisk
+
+# Option:  failregex
+# Notes.:  regex to match the password failures messages in the logfile. The
+#          host must be matched by a group named "host". The tag "<HOST>" can
+#          be used for standard IP/hostname matching and is only an alias for
+#          (?:::f{4,6}:)?(?P<host>\S+)
+# Values:  TEXT
+#
+# Asterisk 1.8 uses Host:Port format which is reflected here
+
+failregex = NOTICE.* .*: Registration from '.*' failed for '<HOST>:.*' - Wrong password
+            NOTICE.* .*: Registration from '.*' failed for '<HOST>:.*' - No matching peer found
+            NOTICE.* .*: Registration from '.*' failed for '<HOST>:.*' - No matching peer found
+            NOTICE.* .*: Registration from '.*' failed for '<HOST>:.*' - Username/auth name mismatch
+            NOTICE.* .*: Registration from '.*' failed for '<HOST>:.*' - Device does not match ACL
+            NOTICE.* .*: Registration from '.*' failed for '<HOST>:.*' - Peer is not supposed to register
+            NOTICE.* .*: Registration from '.*' failed for '<HOST>:.*' - ACL error (permit/deny)
+            NOTICE.* .*: Registration from '.*' failed for '<HOST>:.*' - Device does not match ACL
+            NOTICE.* .*: Registration from '\".*\".*' failed for '<HOST>:.*' - No matching peer found
+            NOTICE.* .*: Registration from '\".*\".*' failed for '<HOST>:.*' - Wrong password
+            NOTICE.* <HOST> failed to authenticate as '.*'$
+            NOTICE.* .*: No registration for peer '.*' \(from <HOST>\)
+            NOTICE.* .*: Host <HOST> failed MD5 authentication for '.*' (.*)
+            NOTICE.* .*: Failed to authenticate user .*@<HOST>.*
+            NOTICE.* .*: <HOST> failed to authenticate as '.*'
+            NOTICE.* .*: <HOST> tried  to authenticate with nonexistent user '.*'
+            VERBOSE.*SIP/<HOST>-.*Received incoming SIP connection from unknown peer
+   
+# Option:  ignoreregex
+# Notes.:  regex to ignore. If this regex matches, the line is ignored.
+# Values:  TEXT
+#
+ignoreregex =
+```
+
+
+
 ### TLS 
 permet de sécuriser le flux sip
 
