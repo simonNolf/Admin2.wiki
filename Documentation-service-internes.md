@@ -1,5 +1,5 @@
 ## Organisation des configurations
-chaque dossier fait référence à ce pour quoi il est créé.
+Chaque dossier fait référence à ce pour quoi il est créé.
 
 ![image](https://user-images.githubusercontent.com/63592563/172422229-653b0f3b-d69e-4b7a-a234-1f8f491349d1.png)
 
@@ -39,11 +39,19 @@ mettre à jour :
 `apt-get upgrade`
 `service <nom_du_service> start`
 
+## ajouter des éléments
+
+## supprimer des éléments
+
+## modifier élements
+
 ## TroubleShooting
 
 tester la connexion au SOA interne au moyen d'un ping depuis l’intérieur et depuis l'extérieur
 
 si accessible que de l’intérieur: OK
+
+## erreurs fréquentes
 
 
 
