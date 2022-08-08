@@ -29,6 +29,7 @@ Une attaque bruteforce sur la base de données pourrait compromettre les donnée
 # Configurations misent en place
 
 ## Man in the middle
+On a mis en place des certificats validés par Let's Encrypt.
 
 * Installer certbot grâce à la commande `apt install certbot`
 * Obtenir les certificats valides : 
