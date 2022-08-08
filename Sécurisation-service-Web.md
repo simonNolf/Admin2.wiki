@@ -32,7 +32,7 @@ Une attaque bruteforce sur la base de données pourrait compromettre les donnée
 
 * Installer certbot grâce à la commande `apt install certbot`
 * Obtenir les certificats valides : 
-![Image montrant l'obtention des certificats](https://github.com/simonNolf/Admin2/Certbot_command.png)
+![Image montrant l'obtention des certificats](https://github.com/simonNolf/Admin2/blob/main/Certbot_command.png)
 
 ## Attaque DDos
 Pour se proteger des attaques DDos on pourrait utiliser AWS Shield, une solution proposée par Amazon. Ou encore on pourrait utiliser un reverse proxy filtrant les requêtes vers notre serveur web.
