@@ -29,14 +29,23 @@ tout ce qui est en rapport avec le DNS interne
  * [compta](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user/compta) : permet de créer l'utilisateur compta
  * [direction](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user/direction) : permet de créer l'utilisateur direction
  * [secretariat](https://github.com/simonNolf/Admin2/tree/main/Trusted%20Zone/Services%20interne/user/secretariat) : permet de créer l'utilisateur secretariat
+
 ## Maintenance
+
 ### Mettre à jour les différents services
+
 installer : 
+
 `apt-get install <nom_du_service>`
+
 mettre à jour : 
+
 `service <nom_du_service> stop`
+
 `apt-get update`
+
 `apt-get upgrade`
+
 `service <nom_du_service> start`
 
 ## arrive d'un nouvel employé
@@ -46,19 +55,22 @@ création d'un nouvel utilisateur au moyen d'un dossier et d'un `Dockerfile`
 
 attribuer une ip dans le `docker-compose` dans les services
 
-```atelier2:
+```
+atelier2:
     build:
       context: ./user/atelier2
       dockerfile: Dockerfile
     networks:
       local_network:
         ipv4_address: 192.168.0.XXX
-    container_name: atelier2```
+    container_name: atelier2
+```
 
 
-ajouter également dans le network
+* Ajouter également dans le network
 
-```net_nouveau:
+```
+net_nouveau:
     ipam:
       driver: default
       config:
@@ -66,13 +78,13 @@ ajouter également dans le network
           gateway: 192.168.X.1
 ```
 
-ajouter le sous-réseau dans les  `allow-query` dans le `named.conf` du *SOA-interne*
+* Ajouter le sous-réseau dans les  `allow-query` dans le `named.conf` du **SOA-interne**
 
 `192.168.X.0/24 // nouveauNetwork`
 
-faire de même dans au nuveau du `allow-recursion` dans le `named.conf` du *resolveur*
+* Faire de même dans au niveau du `allow-recursion` dans le `named.conf` du **resolveur**
 
-Et enfin, mettre le sous-réseau dans le require du fichier `intranet.conf`
+* Et enfin, mettre le sous-réseau dans le require du fichier `intranet.conf`
 
 ### nouveau service
 
@@ -89,11 +101,11 @@ Et enfin, mettre le sous-réseau dans le require du fichier `intranet.conf`
         ipv4_address: 192.168.0.X
     container_name: nouveau_service`
 
-* Ensuite, dans le `SOA_interne` rajouter l'entrée dans le fichier de zone `db.intranet.woodytoys`
+* Ensuite, dans le **SOA_interne** rajouter l'entrée dans le fichier de zone `db.intranet.woodytoys`
 
 `NOUVEAU_SERVICE IN A 192.168.0.X`
 
-* Dans le reverse_proxy, rajouter également l'entrée
+* Dans le **reverse_proxy**, rajouter également l'entrée
 
 `X  IN  PTR nouveau_service.intranet.woodytoys.`
 
