@@ -40,13 +40,12 @@ installer :
 
 mettre à jour : 
 
-`service <nom_du_service> stop`
-
-`apt-get update`
-
-`apt-get upgrade`
-
-`service <nom_du_service> start`
+```
+service <nom_du_service> stop
+apt-get update
+apt-get upgrade
+service <nom_du_service> start
+```
 
 ## arrive d'un nouvel employé
 
