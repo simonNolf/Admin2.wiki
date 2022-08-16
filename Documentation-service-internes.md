@@ -39,11 +39,33 @@ mettre à jour :
 `apt-get upgrade`
 `service <nom_du_service> start`
 
-## ajouter des éléments
+## arrive d'un nouvel employé
 
-## supprimer des éléments
+création d'un nouvel utilisateur au moyen d'un dockerfile
+attribuer une ip dans le `docker-compose`
 
-## modifier élements
+### nouveau service
+
+*  créer le `dockerfile` ainsi que les créations du service
+
+* Ajouter les instructions de création automatique dans le `docker-compose`
+`nouveau_service:
+    build:
+      context: ./nouveau_service
+      dockerfile: Dockerfile
+    networks:
+      local_network:
+        ipv4_address: 192.168.0.X
+    container_name: nouveau_service`
+
+* Ensuite, dans le `SOA_interne` rajouter l'entrée dans le fichier de zone `db.intranet.woodytoys`
+`NOUVEAU_SERVICE IN A 192.168.X.X`
+* Dans le reverse_proxy, rajouter également l'entrée
+`X  IN  PTR nouveau_service.intranet.woodytoys.`
+
+
+
+
 
 ## TroubleShooting
 
