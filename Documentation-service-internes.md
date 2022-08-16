@@ -41,14 +41,45 @@ mettre à jour :
 
 ## arrive d'un nouvel employé
 
-création d'un nouvel utilisateur au moyen d'un dockerfile
-attribuer une ip dans le `docker-compose`
+création d'un nouvel utilisateur au moyen d'un dossier et d'un `Dockerfile`
+
+
+attribuer une ip dans le `docker-compose` dans les services
+
+```atelier2:
+    build:
+      context: ./user/atelier2
+      dockerfile: Dockerfile
+    networks:
+      local_network:
+        ipv4_address: 192.168.0.XXX
+    container_name: atelier2```
+
+
+ajouter également dans le network
+
+```net_nouveau:
+    ipam:
+      driver: default
+      config:
+        - subnet: 192.168.X.0/24
+          gateway: 192.168.X.1
+```
+
+ajouter le sous-réseau dans les  `allow-query` dans le `named.conf` du *SOA-interne*
+
+`192.168.X.0/24 // nouveauNetwork`
+
+faire de même dans au nuveau du `allow-recursion` dans le `named.conf` du *resolveur*
+
+Et enfin, mettre le sous-réseau dans le require du fichier `intranet.conf`
 
 ### nouveau service
 
-*  créer le `dockerfile` ainsi que les créations du service
+*  créer le dossier du service avec le `dockerfile` et les fichiers de configuration nécéssaire au service
 
 * Ajouter les instructions de création automatique dans le `docker-compose`
+
 `nouveau_service:
     build:
       context: ./nouveau_service
@@ -59,21 +90,36 @@ attribuer une ip dans le `docker-compose`
     container_name: nouveau_service`
 
 * Ensuite, dans le `SOA_interne` rajouter l'entrée dans le fichier de zone `db.intranet.woodytoys`
-`NOUVEAU_SERVICE IN A 192.168.X.X`
+
+`NOUVEAU_SERVICE IN A 192.168.0.X`
+
 * Dans le reverse_proxy, rajouter également l'entrée
+
 `X  IN  PTR nouveau_service.intranet.woodytoys.`
-
-
-
-
 
 ## TroubleShooting
 
-tester la connexion au SOA interne au moyen d'un ping depuis l’intérieur et depuis l'extérieur
+* vérifier l'ouverture du port 139 pour Samba
 
-si accessible que de l’intérieur: OK
+* vérifier l'accès a Samba `smbclient \\192.168.0.4\shared -U root`
+
+* vérifier l'accès au site web `lynx www.l2-2.ephec-ti.be`
+
+* problème d'accès car oubli d'une ligne dans les fichiers named.conf au niveau des `allow-recusrion, allow-query`
+
+* tester la connexion au SOA interne au moyen d'un ping depuis l’intérieur et depuis l'extérieur si accessible que de l’intérieur: OK
 
 ## erreurs fréquentes
+
+* problème d'accès car oubli d'une ligne dans les fichiers named.conf au niveau des `allow-recusrion, allow-query`
+
+* mauvaise allocation de volumes
+
+* oubli de mettre en ligne le service bind9
+
+* le partage des fichiers samba n'est pas correct
+
+* ... 
 
 
 
