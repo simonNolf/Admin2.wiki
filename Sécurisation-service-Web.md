@@ -23,8 +23,11 @@ Une attaque DDos vise à ralentir voir stopper un service en le submergeant de r
 ## Injection SQL
 Les injection SQL sont des attaques très courantes et qui peuvent être destructrice si elles ne sont pas contrées. Heureusement il est relativement facile de s'en protéger grâce à des fonctions php comme `prepare()` et `bind_param()`.
 
+## Infos sur la base de données
+Les mots de passes de notre base de données ne peuvent pas être mis sur github. Pour éviter cela on peut utiliser les docker secrets.
+
 ## Base de données accéssible par Internet
-Une attaque bruteforce sur la base de données pourrait compromettre les données de l'entreprise. C'est pourquoi il faut restreindre l'accès à la base de données le plus possible. On peut faire cela par la mise en place d'un firewall au niveau de la zone trusted, où se trouve la base de données.
+Une attaque bruteforce sur la base de données pourrait compromettre les données de l'entreprise. C'est pourquoi il faut restreindre l'accès à la base de données le plus possible. On peut faire cela par la mise en place d'un firewall au niveau de la trusted zone, où se trouve la base de données.
 
 # Configurations misent en place
 
@@ -47,10 +50,18 @@ $stmt->bind_param("si", $nom, $prix);                     # "si" indique le type
 $stmt->execute();					  # Execute la requête SQL
 ```
 
+## Infos sur la base de données
+
+* Création de fichiers textes contenant les mots de passe.
+* Utiliser des secrets dans docker-compose en indiquant le chemin vers les fichiers txt.
+* Supprimer les fichier textes.
+![Image des secrets dans le docker-compose.yml](secrets_docker-compose.png) 
+
+
 ## Base de données accéssible par Internet
 * Passer la base de données dans la Trusted Zone (server 176.96.231.179)
 * Paramètres par défault `sudo ufw default deny incoming` `sudo ufw default allow outgoing`
-* Ouvrir les ports utiles `sudo ufw allow 22` `sudo ufw allow from 176.96.231.179 to any port 3306` `sudo ufw allow from 127.0.0.1 to any port 3306`
+* Ouvrir les ports utiles `sudo ufw allow from 188.166.60.206 to any port 3306` `sudo ufw allow from 127.0.0.1 to any port 3306`
 * Lancer le firewall `sudo ufw enable`
 
 # Source
