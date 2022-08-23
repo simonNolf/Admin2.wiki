@@ -6,9 +6,9 @@
 - [x] Le texte détaille et justifie les contre-mesures qui ont été mises en place
 - [x] Le texte présente les configurations des contre-mesures mises en place
 - [x] Les deux sites publics ne sont accessibles qu’en HTTPS avec des certificats valides
-- [ ] Les fichiers des sites web sont adéquatement protégés (configuration des utilisateurs, droits d’accès etc.)
+- [x] Les fichiers des sites web sont adéquatement protégés (configuration des utilisateurs, droits d’accès etc.)
 - [ ] La base de données n’est pas accessible, à part par l’administrateur et par le site web.
-- [ ] Les permissions d’accès du serveur web à la base de données sont minimales
+- [x] Les permissions d’accès du serveur web à la base de données sont minimales
 - [x] Les formulaires du site dynamique sont sécurisés (SQL Injection etc.)
 - [ ] L'étudiant démontre qu'il comprend bien les concepts mis en oeuvre dans cette étape. 
 
