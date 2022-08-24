@@ -208,14 +208,23 @@ Dans sip.conf :
 Rajouter ces lignes de code
 
 ```
-[general] tlsenable=yes tlsbindaddr=0.0.0.0 tlscertfile=/etc/asterisk/keys/asterisk.pem tlscafile=/etc/asterisk/keys/ca.crt tlscipher=ALL tlsclientmethod=tlsv1
+[general] 
+tlsenable=yes 
+tlsbindaddr=0.0.0.0 
+tlscertfile=/etc/asterisk/keys/asterisk.pem 
+tlscafile=/etc/asterisk/keys/ca.crt tlscipher=ALL 
+tlsclientmethod=tlsv1
 ```
 
 Dans users.conf :
 
 
 ```
-[200]: identifiant sip fullname ="" (à voir si l'utilisateur en a besoin) username = atelier : Nom du poste client secret="password" (mot de passe à déterminer) mailbox = 200 : Numéro de boîte vocale context=dept_1 : Contexte utilisateur
+[200]: identifiant sip fullname ="" (à voir si l'utilisateur en a besoin) 
+username = atelier : Nom du poste client 
+secret="coucou" (mot de passe à déterminer) 
+mailbox = 200 : Numéro de boîte vocale 
+context=dept_1 : Contexte utilisateur
 ```
 
 Jusqu'à ici, ceci sont les éléments de configuration basique d'un utilisateur sip
