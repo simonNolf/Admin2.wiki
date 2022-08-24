@@ -1,17 +1,3 @@
-# Validations
-
-- [x] L’analyse de sécurité est bien rédigée (clarté, mise en page, orthographe)
-- [x] Le texte liste les risques de sécurité auxquels le service est vulnérable
-- [x] Sur base des risques identifiés, le texte liste les contre-mesures possibles pour sécuriser le service
-- [x] Le texte détaille et justifie les contre-mesures qui ont été mises en place
-- [x] Le texte présente les configurations des contre-mesures mises en place
-- [x] Les deux sites publics ne sont accessibles qu’en HTTPS avec des certificats valides
-- [x] Les fichiers des sites web sont adéquatement protégés (configuration des utilisateurs, droits d’accès etc.)
-- [ ] La base de données n’est pas accessible, à part par l’administrateur et par le site web.
-- [x] Les permissions d’accès du serveur web à la base de données sont minimales
-- [x] Les formulaires du site dynamique sont sécurisés (SQL Injection etc.)
-- [ ] L'étudiant démontre qu'il comprend bien les concepts mis en oeuvre dans cette étape. 
-
 # Risques de sécurité et contre-mesures
 
 ## Man in the middle
