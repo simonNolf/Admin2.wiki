@@ -214,7 +214,8 @@ Rajouter ces lignes de code
 Dans users.conf :
 
 
-```[150](https://github.com/Derrevale/Projet-Admin-II/wiki/default_template) : identifiant sip fullname ="" (à voir si l'utilisateur en a besoin) username = atelier : Nom du poste client secret="password" (mot de passe à déterminer) mailbox = 150 : Numéro de boîte vocale context=dept_1 : Contexte utilisateur
+```
+[200]: identifiant sip fullname ="" (à voir si l'utilisateur en a besoin) username = atelier : Nom du poste client secret="password" (mot de passe à déterminer) mailbox = 200 : Numéro de boîte vocale context=dept_1 : Contexte utilisateur
 ```
 
 Jusqu'à ici, ceci sont les éléments de configuration basique d'un utilisateur sip
