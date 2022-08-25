@@ -41,7 +41,8 @@ $stmt->execute();					  # Execute la requête SQL
 * Création de fichiers textes contenant les mots de passe.
 * Utiliser des secrets dans docker-compose en indiquant le chemin vers les fichiers txt.
 * Supprimer les fichier textes.
-![Image des secrets dans le docker-compose.yml](secrets_docker-compose.png) 
+
+![Image des secrets dans le docker-compose.yml](https://github.com/simonNolf/Admin2/blob/main/secrets_docker-compose.png) 
 
 
 ## Base de données accéssible par Internet
