@@ -24,6 +24,19 @@ RUN groupadd spamd
 RUN useradd -g spamd -s /usr/sbin/nologin -d /var/log/spamassassin -m spamd
 COPY spammassassin/spamassassin /etc/default/spamassassin
 ```
+ensuite, démarrer le service 
+
+`service spamassassin start`
+
+* se rendre ensuite dans la configuration de postfix et éditer le fichier `/etc/postfix/master.cf`
+> ajouter les lignes suivanes a la fin du fichier
+```
+spamassassin unix - n n - - pipe user=spamd argv=/usr/bin/spamc -f -e
+/usr/sbin/sendmail -oi -f sender{recipient}
+```
+> redémarrer Postfix
+`service postfix restart`
+
 Pour DKIM 
 ```
 RUN apt-get install opendkim opendkim-tools -y
