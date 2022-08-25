@@ -11,7 +11,7 @@
 * utiliser fail2ban afin d'éviter le DDOS et donc limiter les machines pouvant se connecter.
 * mettre à jour régulièrement le service.
 * vérifier le reverse DNS
-* utiliser SPF(euthentifiction mail), DKIM(authentification du nom de domaine) et DMARK(informer les autres domaines de la politique d'authentifications des messages).
+* utiliser SPF(authentifiction mail), DKIM(authentification du nom de domaine) et DMARK(informer les autres domaines de la politique d'authentifications des messages).
 
 ## Choix des contre-mesures et justification.
 Pour le SPAM, nous allons utiliser Spamassassin.
