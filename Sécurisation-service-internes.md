@@ -92,7 +92,8 @@ Inclure les clés dans le fichier de zone `db.intranet.woodytoys` avec `$INCLUDE
 $INCLUDE "/etc/bind/keys/intranet.woodytoys.zsk.key";`.
 
 Signer la zone avec la commande `dnssec-signzone -A -3 23e41d951dc1d750 -N INCREMENT -o intranet.woodytoys -t ../db.intranet.woodytoys`.
-Je reçois l'erreur ```
+Je reçois l'erreur 
+```
 dnssec-signzone: warning: dns_dnssec_keylistfromrdataset: error reading ./Kintranet.woodytoys.+008+47659.private: file not found
 dnssec-signzone: warning: dns_dnssec_keylistfromrdataset: error reading ./Kintranet.woodytoys.+008+19274.private: file not found
 DNSKEY is not signed (keys offline or inactive?)
@@ -105,5 +106,5 @@ Signatures unsuccessfully verified:          0
 Signing time in seconds:                 0.008
 Signatures per second:                   0.000
 Runtime in seconds:                      0.020
-```.
+```
 
