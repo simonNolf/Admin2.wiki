@@ -76,3 +76,34 @@ On redirige les requêtes http en https et on active le ssl tout en indiquant le
 * Ajouter des utilisateurs systèmes avec la commande `useradd -p <mot de passe> <nom>`.
 * Atrribuer un groupe aux utilisateurs avec la commande `usermod -aG <nom groupe> <nom utilisateur>`.
 * Ajouter les droits d'accès à certains groupes/utilisateurs avec les instructions `read list = ` et `write list =` dans le smb.conf.
+
+
+# À approfondir
+## DNSSec sur le SOA interne
+Dans les options du named.conf, rajouter : 
+```
+dnssec-enable yes;
+dnssec-validation yes;
+dnssec-lookaside auto;
+```
+Ensuite, dans le dossier `/etc/bind/keys`, créer les clés de zones `dnssec-keygen -f KSK -a RSASHA256 -b 2048 -n ZONE intranet.woodytoys` et clés `dnssec-keygen -a RSASHA256 -b 2048 -n ZONE intranet.woodytoys`.
+
+Inclure les clés dans le fichier de zone `db.intranet.woodytoys` avec `$INCLUDE "/etc/bind/keys/intranet.woodytoys.ksk.key";
+$INCLUDE "/etc/bind/keys/intranet.woodytoys.zsk.key";`.
+
+Signer la zone avec la commande `dnssec-signzone -A -3 23e41d951dc1d750 -N INCREMENT -o intranet.woodytoys -t ../db.intranet.woodytoys`.
+Je reçois l'erreur ```
+dnssec-signzone: warning: dns_dnssec_keylistfromrdataset: error reading ./Kintranet.woodytoys.+008+47659.private: file not found
+dnssec-signzone: warning: dns_dnssec_keylistfromrdataset: error reading ./Kintranet.woodytoys.+008+19274.private: file not found
+DNSKEY is not signed (keys offline or inactive?)
+Zone verification failed (failure)
+Signatures generated:                        0
+Signatures retained:                         0
+Signatures dropped:                          0
+Signatures successfully verified:            0
+Signatures unsuccessfully verified:          0
+Signing time in seconds:                 0.008
+Signatures per second:                   0.000
+Runtime in seconds:                      0.020
+```.
+
