@@ -108,3 +108,4 @@ Signatures per second:                   0.000
 Runtime in seconds:                      0.020
 ```
 
+Sinon la commande est sensé générer un fichier de zone signé et il suffit juste de faire pointer la zone vers le fichier signé dans le `named.conf`.
